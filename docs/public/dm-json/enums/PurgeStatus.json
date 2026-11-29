@@ -6,12 +6,16 @@
     "en" : "Initial"
   }, {
     "id" : "Planning",
-    "ar" : "في فترة التخطيط",
+    "ar" : "تخطيط",
     "en" : "Planning"
   }, {
-    "id" : "Purging"
+    "id" : "Purging",
+    "ar" : "جاري الحذف",
+    "en" : "Purging"
   }, {
-    "id" : "CleaningUp"
+    "id" : "CleaningUp",
+    "ar" : "جاري التنظيف",
+    "en" : "Cleaning up"
   }, {
     "id" : "Finished",
     "ar" : "منتهي",

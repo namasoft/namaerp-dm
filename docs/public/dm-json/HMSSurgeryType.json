@@ -683,7 +683,9 @@
     "column" : "taxAuthorityItem_id",
     "ar" : "الصنف المرسل لمصلحة الضرائب",
     "en" : "Tax Authority Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "taxPlan",
     "column" : "taxPlan_id",
@@ -893,7 +895,9 @@
       "column" : "item_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.item.itemCode",
       "column" : "itemCode",

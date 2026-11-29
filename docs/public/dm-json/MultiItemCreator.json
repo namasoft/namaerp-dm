@@ -1368,7 +1368,9 @@
     }, {
       "id" : "lines.generatedItem",
       "column" : "generatedItem_id",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "lines.id",
       "column" : "id",

@@ -490,7 +490,9 @@
     "column" : "shippingItem_id",
     "ar" : "صنف الشحن",
     "en" : "Shipping Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "systemGeneratedCodePrefix",
     "column" : "systemGeneratedCodePrefix",

@@ -1104,7 +1104,9 @@
       "column" : "invItem_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "costListBloodDetails.priority",
       "column" : "priority",
@@ -1767,7 +1769,9 @@
       "column" : "invItem_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "costListPharmacyDetails.priority",
       "column" : "priority",
@@ -2886,7 +2890,9 @@
       "column" : "invItem_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "costListSupplyDetails.priority",
       "column" : "priority",

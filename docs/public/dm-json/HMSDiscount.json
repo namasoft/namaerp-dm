@@ -1068,7 +1068,9 @@
       "column" : "invItem_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "bloodDiscountLines.priority",
       "column" : "priority",
@@ -1659,7 +1661,9 @@
       "column" : "invItem_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "pharmacyDiscountLines.priority",
       "column" : "priority",
@@ -2658,7 +2662,9 @@
       "column" : "invItem_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "supplyDiscountLines.priority",
       "column" : "priority",

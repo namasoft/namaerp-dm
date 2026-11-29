@@ -543,7 +543,9 @@
       "column" : "invoice_id",
       "ar" : "الفاتورة",
       "en" : "Invoice",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "NamaPOSSalesInvoice",
+      "refPath" : "/modules/namapos/NamaPOSSalesInvoice.html"
     }, {
       "id" : "lines.lineNumber",
       "column" : "lineNumber",

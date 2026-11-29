@@ -3,7 +3,9 @@
   "values" : [ {
     "id" : "Capital"
   }, {
-    "id" : "Status"
+    "id" : "Status",
+    "ar" : "الحالة",
+    "en" : "Status"
   }, {
     "id" : "Profit"
   }, {

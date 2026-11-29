@@ -627,7 +627,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "excludedItems.itemClass1",
       "column" : "itemClass1_id",
@@ -1010,7 +1012,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "includedItems.itemClass1",
       "column" : "itemClass1_id",

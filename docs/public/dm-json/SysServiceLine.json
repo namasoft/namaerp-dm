@@ -74,7 +74,9 @@
     "column" : "finishedItem_id",
     "ar" : "الصنف النهائي",
     "en" : "Finished Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "freeItem",
     "column" : "freeItem",
@@ -188,7 +190,9 @@
     "column" : "serviceItem_id",
     "ar" : "صنف الخدمة",
     "en" : "Service Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "showInSalesInvoice",
     "column" : "showInSalesInvoice",

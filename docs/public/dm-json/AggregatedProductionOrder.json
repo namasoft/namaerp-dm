@@ -300,7 +300,9 @@
     "column" : "fromItem_id",
     "ar" : "من صنف",
     "en" : "From Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "fromLegalEntity",
     "column" : "fromLegalEntity_id",
@@ -605,7 +607,9 @@
     "column" : "toItem_id",
     "ar" : "إلى صنف",
     "en" : "To Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "toLegalEntity",
     "column" : "toLegalEntity_id",
@@ -739,7 +743,9 @@
       "column" : "item_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.item.itemCode",
       "column" : "itemCode",
@@ -887,7 +893,9 @@
       "column" : "rootItem_id",
       "ar" : "صنف السطر الأب",
       "en" : "Root Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.routing",
       "column" : "routing_id",
@@ -1031,7 +1039,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "finalRawMaterialLines.item.itemCode",
       "column" : "itemCode",
@@ -1222,7 +1232,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "manufacturedMaterials.item.itemCode",
       "column" : "itemCode",
@@ -1402,7 +1414,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "requiredQuantities.item.itemCode",
       "column" : "itemCode",

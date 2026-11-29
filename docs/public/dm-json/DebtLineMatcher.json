@@ -7,7 +7,9 @@
   "fields" : [ {
     "id" : "creditLine",
     "column" : "creditLine_id",
-    "type" : ""
+    "type" : "",
+    "refTo" : "DebtLine",
+    "refPath" : "/modules/system-tables/DebtLine.html"
   }, {
     "id" : "creditValueDate",
     "column" : "creditValueDate",
@@ -15,7 +17,9 @@
   }, {
     "id" : "debitLine",
     "column" : "debitLine_id",
-    "type" : ""
+    "type" : "",
+    "refTo" : "DebtLine",
+    "refPath" : "/modules/system-tables/DebtLine.html"
   }, {
     "id" : "debitValueDate",
     "column" : "debitValueDate",

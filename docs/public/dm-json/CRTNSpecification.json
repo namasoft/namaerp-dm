@@ -322,7 +322,9 @@
     "column" : "item_id",
     "ar" : "الصنف",
     "en" : "Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "joinType",
     "column" : "joinType_id",
@@ -815,7 +817,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "firstProductionStage.itemClass1",
       "column" : "itemClass1_id",
@@ -1007,7 +1011,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "secondProductionStage.itemClass1",
       "column" : "itemClass1_id",
@@ -1162,7 +1168,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "thirdProductionStage.itemClass1",
       "column" : "itemClass1_id",

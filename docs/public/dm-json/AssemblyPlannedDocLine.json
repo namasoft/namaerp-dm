@@ -13,7 +13,9 @@
     "column" : "affectOnlyCostOfItem_id",
     "ar" : "التأثير فقط على تكلفة الصنف المجمع",
     "en" : "Affect Only Cost Of Assembled Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "allowOverdraft",
     "column" : "allowOverdraft",
@@ -209,7 +211,9 @@
     "column" : "item_id",
     "ar" : "الصنف",
     "en" : "Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item.itemCode",
     "column" : "itemCode",

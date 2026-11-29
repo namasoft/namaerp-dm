@@ -485,7 +485,9 @@
     "column" : "salesInvoice_id",
     "ar" : "فاتورة المبيعات",
     "en" : "Sales Invoice",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "SalesInvoice",
+    "refPath" : "/modules/supplychain-sales/SalesInvoice.html"
   }, {
     "id" : "salesInvoiceID",
     "column" : "salesInvoiceID",
@@ -604,7 +606,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.itemCost",
       "column" : "itemCost",

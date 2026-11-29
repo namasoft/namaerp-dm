@@ -663,61 +663,81 @@
     "column" : "item1_id",
     "ar" : "الصنف الأول",
     "en" : "Item1",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item10",
     "column" : "item10_id",
     "ar" : "الصنف العاشر",
     "en" : "Item10",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item2",
     "column" : "item2_id",
     "ar" : "الصنف الثاني",
     "en" : "Item2",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item3",
     "column" : "item3_id",
     "ar" : "الصنف الثالث",
     "en" : "Item3",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item4",
     "column" : "item4_id",
     "ar" : "الصنف الرابع",
     "en" : "Item4",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item5",
     "column" : "item5_id",
     "ar" : "الصنف الخامس",
     "en" : "Item5",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item6",
     "column" : "item6_id",
     "ar" : "الصنف السادس",
     "en" : "Item6",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item7",
     "column" : "item7_id",
     "ar" : "الصنف السابع",
     "en" : "Item7",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item8",
     "column" : "item8_id",
     "ar" : "الصنف الثامن",
     "en" : "Item8",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "item9",
     "column" : "item9_id",
     "ar" : "الصنف التاسع",
     "en" : "Item9",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "joBarcode",
     "column" : "joBarcode",
@@ -3523,7 +3543,9 @@
       "column" : "item_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.item.itemCode",
       "column" : "itemCode",
@@ -6146,7 +6168,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "joOperations.itemCost",
       "column" : "itemCost",
@@ -6672,7 +6696,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "productCosts.itemCost",
       "column" : "itemCost",

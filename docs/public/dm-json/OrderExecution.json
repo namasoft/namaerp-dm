@@ -296,7 +296,9 @@
     "column" : "fromItem_id",
     "ar" : "من صنف",
     "en" : "From Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "fromJobOrder",
     "column" : "fromJobOrder_id",
@@ -800,7 +802,9 @@
     "column" : "toItem_id",
     "ar" : "إلى صنف",
     "en" : "To Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "toJobOrder",
     "column" : "toJobOrder_id",
@@ -1073,7 +1077,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.itemCost",
       "column" : "itemCost",
@@ -1269,7 +1275,9 @@
       "column" : "serviceItem_id",
       "ar" : "صنف الخدمة",
       "en" : "Service Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.serviceItemBOM",
       "column" : "serviceItemBOM_id",
@@ -1420,7 +1428,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "orderMaterialLines.itemNumber",
       "column" : "itemNumber",
@@ -1552,7 +1562,9 @@
       "column" : "serviceItem_id",
       "ar" : "صنف الخدمة",
       "en" : "Service Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     } ]
   }, {
     "id" : "resLines",

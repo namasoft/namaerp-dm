@@ -47,7 +47,9 @@
     "column" : "assemblyItem_id",
     "ar" : "صنف مجمع",
     "en" : "Assembly Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "assemblyProcess1",
     "column" : "assemblyProcess1_id",
@@ -1302,7 +1304,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "coProds.item.itemCode",
       "column" : "itemCode",
@@ -1799,7 +1803,9 @@
       "column" : "affectOnlyCostOfItem_id",
       "ar" : "التأثير فقط على تكلفة الصنف المجمع",
       "en" : "Affect Only Cost Of Assembled Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.allowOverdraft",
       "column" : "allowOverdraft",
@@ -1993,7 +1999,9 @@
       "column" : "item_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.item.itemCode",
       "column" : "itemCode",
@@ -2541,31 +2549,41 @@
       "column" : "distributeCostOnItem_id",
       "ar" : "قصر التوزيع على الصنف",
       "en" : "Distribute Cost On Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "lines.distributeCostOnItem2",
       "column" : "distributeCostOnItem2_id",
       "ar" : "قصر التوزيع على الصنف 2",
       "en" : "Distribute Cost On Item 2",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "lines.distributeCostOnItem3",
       "column" : "distributeCostOnItem3_id",
       "ar" : "قصر التوزيع على الصنف 3",
       "en" : "Distribute Cost On Item 3",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "lines.distributeCostOnItem4",
       "column" : "distributeCostOnItem4_id",
       "ar" : "قصر التوزيع على الصنف 4",
       "en" : "Distribute Cost On Item 4",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "lines.distributeCostOnItem5",
       "column" : "distributeCostOnItem5_id",
       "ar" : "قصر التوزيع على الصنف 5",
       "en" : "Distribute Cost On Item 5",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "lines.expenseItem",
       "column" : "expenseItem_id",

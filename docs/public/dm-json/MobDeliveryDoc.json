@@ -790,7 +790,9 @@
       "column" : "salesInvoice_id",
       "ar" : "فاتورة المبيعات",
       "en" : "Sales Invoice",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "SalesInvoice",
+      "refPath" : "/modules/supplychain-sales/SalesInvoice.html"
     }, {
       "id" : "details.salesMan",
       "column" : "salesMan_id",

@@ -53,7 +53,9 @@
     "column" : "item_id",
     "ar" : "الصنف",
     "en" : "Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "specificDimensions.activePerc",
     "column" : "activePerc",

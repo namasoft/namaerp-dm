@@ -1,12 +1,20 @@
 {
   "enum" : "PurgeBatchPhase",
   "values" : [ {
-    "id" : "Plan"
+    "id" : "Plan",
+    "ar" : "التخطيط",
+    "en" : "Plan"
   }, {
-    "id" : "Doc"
+    "id" : "Doc",
+    "ar" : "المستندات",
+    "en" : "Documents"
   }, {
-    "id" : "Module"
+    "id" : "Module",
+    "ar" : "الوحدات",
+    "en" : "Modules"
   }, {
-    "id" : "Cleanup"
+    "id" : "Cleanup",
+    "ar" : "التنظيف",
+    "en" : "Cleanup"
   } ]
 }

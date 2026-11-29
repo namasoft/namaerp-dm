@@ -506,7 +506,9 @@
     "column" : "serviceItem_id",
     "ar" : "صنف الخدمة",
     "en" : "Service Item",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "InvItem",
+    "refPath" : "/modules/supplychain/InvItem.html"
   }, {
     "id" : "systemGeneratedCodePrefix",
     "column" : "systemGeneratedCodePrefix",
@@ -620,7 +622,9 @@
       "column" : "material_id",
       "ar" : "مادة خام",
       "en" : "Material",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "materials.materialQty.baseQty.uom",
       "column" : "baseUom_id",

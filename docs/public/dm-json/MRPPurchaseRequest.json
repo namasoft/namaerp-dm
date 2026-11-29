@@ -561,7 +561,9 @@
       "column" : "finishedProductItem_id",
       "ar" : "المنتج النهائي | صنف",
       "en" : "Finished Product | Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "detailLines.finishedProduct.itemCode",
       "column" : "finishedProductItemCode",
@@ -701,7 +703,9 @@
       "column" : "itemItem_id",
       "ar" : "الصنف المطلوب | صنف",
       "en" : "Purchased Item | Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "detailLines.item.itemCode",
       "column" : "itemItemCode",
@@ -1001,7 +1005,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "purchaseLines.item.itemCode",
       "column" : "itemCode",

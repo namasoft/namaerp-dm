@@ -871,7 +871,9 @@
       "column" : "item_id",
       "ar" : "الصنف",
       "en" : "Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.itemCost",
       "column" : "itemCost",
@@ -1035,7 +1037,9 @@
       "column" : "serviceItem_id",
       "ar" : "صنف الخدمة",
       "en" : "Service Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.serviceQty.baseQty.uom",
       "column" : "serviceQtyBaseUom_id",

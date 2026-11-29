@@ -1,46 +1,88 @@
 {
   "enum" : "PurgeInfoType",
   "values" : [ {
-    "id" : "DeleteDocs"
+    "id" : "DeleteDocs",
+    "ar" : "تم حذف المستندات",
+    "en" : "Documents deleted"
   }, {
-    "id" : "ArchiveAndDeleteDocs"
+    "id" : "ArchiveAndDeleteDocs",
+    "ar" : "تمت أرشفة المستندات وحذفها",
+    "en" : "Documents archived and deleted"
   }, {
-    "id" : "MarkDocsPurged"
+    "id" : "MarkDocsPurged",
+    "ar" : "تم تعليم المستندات كمحذوفة",
+    "en" : "Documents marked as purged"
   }, {
-    "id" : "CreatePurgeJournalEntries"
+    "id" : "CreatePurgeJournalEntries",
+    "ar" : "تم إنشاء قيود الأرصدة المجمعة",
+    "en" : "Roll-up journals created"
   }, {
-    "id" : "PurgeLedgerTransReqLines"
+    "id" : "PurgeLedgerTransReqLines",
+    "ar" : "تم حذف حركات الأستاذ",
+    "en" : "Ledger transactions purged"
   }, {
-    "id" : "PurgeDimensionBalances"
+    "id" : "PurgeDimensionBalances",
+    "ar" : "تم حذف أرصدة المحددات",
+    "en" : "Dimension balances purged"
   }, {
-    "id" : "PurgeDebtAges"
+    "id" : "PurgeDebtAges",
+    "ar" : "تم حذف أعمار الديون",
+    "en" : "Debt ages purged"
   }, {
-    "id" : "PurgeDebtLineMatchers"
+    "id" : "PurgeDebtLineMatchers",
+    "ar" : "تم حذف مطابقات الديون",
+    "en" : "Debt matchings purged"
   }, {
-    "id" : "PurgeUnMatchedManualLines"
+    "id" : "PurgeUnMatchedManualLines",
+    "ar" : "تم حذف سطور الديون اليدوية غير المطابقة",
+    "en" : "Unmatched manual debt lines purged"
   }, {
-    "id" : "PurgeAllManualLines"
+    "id" : "PurgeAllManualLines",
+    "ar" : "تم حذف سطور الديون اليدوية",
+    "en" : "Manual debt lines purged"
   }, {
-    "id" : "CreateStockIssuesAndReceipts"
+    "id" : "CreateStockIssuesAndReceipts",
+    "ar" : "تم إنشاء سندات توريد الأرصدة المجمعة",
+    "en" : "Roll-up stock receipts created"
   }, {
-    "id" : "PurgeQtyTransLines"
+    "id" : "PurgeQtyTransLines",
+    "ar" : "تم حذف حركات الكميات",
+    "en" : "Quantity transactions purged"
   }, {
-    "id" : "PurgeCostTransLines"
+    "id" : "PurgeCostTransLines",
+    "ar" : "تم حذف حركات التكلفة",
+    "en" : "Cost transactions purged"
   }, {
-    "id" : "PurgeReservationTransLines"
+    "id" : "PurgeReservationTransLines",
+    "ar" : "تم حذف حركات الحجز",
+    "en" : "Reservation transactions purged"
   }, {
-    "id" : "PurgeStockAges"
+    "id" : "PurgeStockAges",
+    "ar" : "تم حذف أعمار المخزون",
+    "en" : "Stock ages purged"
   }, {
-    "id" : "PurgeStockAgesMatchers"
+    "id" : "PurgeStockAgesMatchers",
+    "ar" : "تم حذف مطابقات أعمار المخزون",
+    "en" : "Stock ages matchings purged"
   }, {
-    "id" : "PurgeCreateStockAgesTrans"
+    "id" : "PurgeCreateStockAgesTrans",
+    "ar" : "تم إنشاء أعمار المخزون المجمعة",
+    "en" : "Roll-up stock ages created"
   }, {
-    "id" : "PurgeRelinkNewPurgeStockReceiptTrans"
+    "id" : "PurgeRelinkNewPurgeStockReceiptTrans",
+    "ar" : "تمت مطابقة إجماليات التكلفة الجارية مع الأرصدة المجمعة",
+    "en" : "Cost running totals aligned with the roll-up"
   }, {
-    "id" : "PurgeFifoCostMatchers"
+    "id" : "PurgeFifoCostMatchers",
+    "ar" : "تم حذف مطابقات تكلفة الوارد أولا",
+    "en" : "FIFO cost matchings purged"
   }, {
-    "id" : "PurgeCreateJournalLedgerTrans"
+    "id" : "PurgeCreateJournalLedgerTrans",
+    "ar" : "تم ترحيل قيود الأرصدة المجمعة إلى الأستاذ",
+    "en" : "Roll-up journals posted to the ledger"
   }, {
-    "id" : "CutoffPin"
+    "id" : "CutoffPin",
+    "ar" : "تم تثبيت تاريخ القطع",
+    "en" : "Cut-off date pinned"
   } ]
 }

@@ -239,7 +239,9 @@
     "column" : "createdReturnInv_id",
     "ar" : "فاتورة المردودات المنشأة من نقاط البيع",
     "en" : "Created Return Sales From POS",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "NamaPOSSalesReturn",
+    "refPath" : "/modules/namapos/NamaPOSSalesReturn.html"
   }, {
     "id" : "createdReturnInvCode",
     "column" : "createdReturnInvCode",
@@ -251,7 +253,9 @@
     "column" : "createdSalesInv_id",
     "ar" : "فاتورة المبيعات المنشأة من نقاط البيع",
     "en" : "Created Sales Invoice From POS",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "NamaPOSSalesInvoice",
+    "refPath" : "/modules/namapos/NamaPOSSalesInvoice.html"
   }, {
     "id" : "createdSalesInvCode",
     "column" : "createdSalesInvCode",
@@ -1376,7 +1380,9 @@
     "column" : "salesInvoice_id",
     "ar" : "فاتورة المبيعات المستبدلة من نقاط البيع",
     "en" : "Replaced Sales Invoice From POS",
-    "type" : "Reference"
+    "type" : "Reference",
+    "refTo" : "NamaPOSSalesInvoice",
+    "refPath" : "/modules/namapos/NamaPOSSalesInvoice.html"
   }, {
     "id" : "salesMan",
     "column" : "salesMan_id",
@@ -2003,7 +2009,9 @@
       "column" : "item_id",
       "ar" : " الصنف",
       "en" : " Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.item.itemCode",
       "column" : "itemCode",

@@ -608,13 +608,17 @@
       "column" : "mainItem_id",
       "ar" : "الصنف الأساسي",
       "en" : "Main Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     }, {
       "id" : "details.serviceItem",
       "column" : "serviceItem_id",
       "ar" : "التشغيلة",
       "en" : "Service Item",
-      "type" : "Reference"
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
     } ]
   }, {
     "id" : "relatedOperations",
