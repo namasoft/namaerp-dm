@@ -392,6 +392,12 @@
     "type" : "Text",
     "feature" : "scLot"
   }, {
+    "id" : "fromTime",
+    "column" : "fromTime",
+    "ar" : "من وقت",
+    "en" : "From-Time",
+    "type" : "Time"
+  }, {
     "id" : "id",
     "column" : "id",
     "type" : "ID"
@@ -725,5 +731,11 @@
     "en" : "To Lot Id",
     "type" : "Text",
     "feature" : "scLot"
+  }, {
+    "id" : "toTime",
+    "column" : "toTime",
+    "ar" : "إلى وقت",
+    "en" : "To-Time",
+    "type" : "Time"
   } ]
 }

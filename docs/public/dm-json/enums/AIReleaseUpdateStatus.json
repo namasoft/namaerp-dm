@@ -1,0 +1,36 @@
+{
+  "enum" : "AIReleaseUpdateStatus",
+  "values" : [ {
+    "id" : "Scheduled",
+    "ar" : "مجدول",
+    "en" : "Scheduled"
+  }, {
+    "id" : "Starting",
+    "ar" : "جاري البدء",
+    "en" : "Starting"
+  }, {
+    "id" : "Updating",
+    "ar" : "جاري التحديث",
+    "en" : "Updating"
+  }, {
+    "id" : "Succeeded",
+    "ar" : "نجح",
+    "en" : "Succeeded"
+  }, {
+    "id" : "AlreadyUpToDate",
+    "ar" : "محدث بالفعل",
+    "en" : "Already Up To Date"
+  }, {
+    "id" : "Failed",
+    "ar" : "فشل",
+    "en" : "Failed"
+  }, {
+    "id" : "Missed",
+    "ar" : "فات موعده",
+    "en" : "Missed"
+  }, {
+    "id" : "Cancelled",
+    "ar" : "ملغي",
+    "en" : "Cancelled"
+  } ]
+}

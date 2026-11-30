@@ -298,6 +298,12 @@
     "en" : "From Date",
     "type" : "Date"
   }, {
+    "id" : "fromTime",
+    "column" : "fromTime",
+    "ar" : "من وقت",
+    "en" : "From-Time",
+    "type" : "Time"
+  }, {
     "id" : "id",
     "column" : "id",
     "type" : "ID"
@@ -407,6 +413,12 @@
     "ar" : "إلى تاريخ",
     "en" : "To Date",
     "type" : "Date"
+  }, {
+    "id" : "toTime",
+    "column" : "toTime",
+    "ar" : "إلى وقت",
+    "en" : "To-Time",
+    "type" : "Time"
   }, {
     "id" : "totalValue",
     "column" : "totalValue",

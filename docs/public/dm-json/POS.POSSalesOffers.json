@@ -279,6 +279,12 @@
       "en" : "From Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "coupons.fromTime",
+      "column" : "fromTime",
+      "ar" : "من وقت",
+      "en" : "From-Time",
+      "type" : "DateAndTime"
+    }, {
       "id" : "coupons.id",
       "column" : "id",
       "type" : "ID"
@@ -339,6 +345,12 @@
       "column" : "toDate",
       "ar" : "إلى تاريخ",
       "en" : "To Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "coupons.toTime",
+      "column" : "toTime",
+      "ar" : "إلى وقت",
+      "en" : "To-Time",
       "type" : "DateAndTime"
     } ]
   }, {
@@ -1181,6 +1193,12 @@
       "en" : "From Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "freeItems.fromTime",
+      "column" : "fromTime",
+      "ar" : "من وقت",
+      "en" : "From-Time",
+      "type" : "DateAndTime"
+    }, {
       "id" : "freeItems.id",
       "column" : "id",
       "type" : "ID"
@@ -1478,6 +1496,12 @@
       "ar" : "إلى تاريخ",
       "en" : "To Date",
       "type" : "DateAndTime"
+    }, {
+      "id" : "freeItems.toTime",
+      "column" : "toTime",
+      "ar" : "إلى وقت",
+      "en" : "To-Time",
+      "type" : "DateAndTime"
     } ]
   }, {
     "id" : "invDiscountLines",
@@ -1542,6 +1566,12 @@
       "column" : "fromDate",
       "ar" : "من تاريخ",
       "en" : "From Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "invDiscountLines.fromTime",
+      "column" : "fromTime",
+      "ar" : "من وقت",
+      "en" : "From-Time",
       "type" : "DateAndTime"
     }, {
       "id" : "invDiscountLines.id",
@@ -1684,6 +1714,12 @@
       "column" : "toDate",
       "ar" : "إلى تاريخ",
       "en" : "To Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "invDiscountLines.toTime",
+      "column" : "toTime",
+      "ar" : "إلى وقت",
+      "en" : "To-Time",
       "type" : "DateAndTime"
     } ]
   }, {
@@ -1851,6 +1887,12 @@
       "en" : "From Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "invOffersLines.fromTime",
+      "column" : "fromTime",
+      "ar" : "من وقت",
+      "en" : "From-Time",
+      "type" : "DateAndTime"
+    }, {
       "id" : "invOffersLines.id",
       "column" : "id",
       "type" : "ID"
@@ -1985,6 +2027,12 @@
       "column" : "toDate",
       "ar" : "إلى تاريخ",
       "en" : "To Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "invOffersLines.toTime",
+      "column" : "toTime",
+      "ar" : "إلى وقت",
+      "en" : "To-Time",
       "type" : "DateAndTime"
     } ]
   }, {
@@ -2126,6 +2174,12 @@
       "column" : "fromDate",
       "ar" : "من تاريخ",
       "en" : "From Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "itemsCountOffers.fromTime",
+      "column" : "fromTime",
+      "ar" : "من وقت",
+      "en" : "From-Time",
       "type" : "DateAndTime"
     }, {
       "id" : "itemsCountOffers.id",
@@ -2396,6 +2450,12 @@
       "column" : "toDate",
       "ar" : "إلى تاريخ",
       "en" : "To Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "itemsCountOffers.toTime",
+      "column" : "toTime",
+      "ar" : "إلى وقت",
+      "en" : "To-Time",
       "type" : "DateAndTime"
     } ]
   } ]

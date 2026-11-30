@@ -2051,6 +2051,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [AIChatMessage](https://dm.namasoft.com/dm-json/AIChatMessage.json): AI Chat Message
 - [AIChatSession](https://dm.namasoft.com/dm-json/AIChatSession.json): AI Chat Session
 - [AIEmbeddingFile](https://dm.namasoft.com/dm-json/AIEmbeddingFile.json): AI Embedding File
+- [AIReleaseUpdateSchedule](https://dm.namasoft.com/dm-json/AIReleaseUpdateSchedule.json): AI Release Update Schedule
 - [AUFilePhaseLine](https://dm.namasoft.com/dm-json/AUFilePhaseLine.json): AU File Phase Line
 - [ActionsHistory](https://dm.namasoft.com/dm-json/ActionsHistory.json): Actions History
 - [AdditionalCostLine](https://dm.namasoft.com/dm-json/AdditionalCostLine.json): Additional Cost Line

@@ -1,0 +1,131 @@
+{
+  "entity" : "AIReleaseUpdateSchedule",
+  "table" : "AIReleaseUpdateSchedule",
+  "module" : "system-tables",
+  "en" : "AI Release Update Schedule",
+  "page" : "https://dm.namasoft.com/modules/system-tables/AIReleaseUpdateSchedule.html",
+  "fields" : [ {
+    "id" : "cancelledAt",
+    "column" : "cancelledAt",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "cancelledBy",
+    "column" : "cancelledBy_id",
+    "ar" : "ألغي بواسطة",
+    "en" : "Cancelled By",
+    "type" : "Reference",
+    "refTo" : "NaMaUser",
+    "refPath" : "/modules/system-tables/NaMaUser.html"
+  }, {
+    "id" : "createdAt",
+    "column" : "createdAt",
+    "ar" : "تاريخ الإنشاء",
+    "en" : "Created At",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "customerName",
+    "column" : "customerName",
+    "ar" : "اسم العميل",
+    "en" : "Customer Name",
+    "type" : "Text"
+  }, {
+    "id" : "finishedAt",
+    "column" : "finishedAt",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "lastMessage",
+    "column" : "lastMessage",
+    "type" : "BigText"
+  }, {
+    "id" : "licenceId",
+    "column" : "licenceId",
+    "ar" : "معرف الترخيص",
+    "en" : "Licence Id",
+    "type" : "Text"
+  }, {
+    "id" : "mcpClient",
+    "column" : "mcpClient",
+    "type" : "Text"
+  }, {
+    "id" : "nextCheckAt",
+    "column" : "nextCheckAt",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "releaseAfterUpdate",
+    "column" : "releaseAfterUpdate",
+    "ar" : "الإصدار بعد التحديث",
+    "en" : "Release After Update",
+    "type" : "Text"
+  }, {
+    "id" : "releaseBeforeUpdate",
+    "column" : "releaseBeforeUpdate",
+    "ar" : "الإصدار قبل التحديث",
+    "en" : "Release Before Update",
+    "type" : "Text"
+  }, {
+    "id" : "remoteLoginId",
+    "column" : "remoteLoginId",
+    "ar" : "اسم الدخول على خادم العميل",
+    "en" : "Remote Login Id",
+    "type" : "Text"
+  }, {
+    "id" : "requestedBy",
+    "column" : "requestedBy_id",
+    "ar" : "تم الطلب بواسطة",
+    "en" : "Requested By",
+    "type" : "Reference",
+    "refTo" : "NaMaUser",
+    "refPath" : "/modules/system-tables/NaMaUser.html"
+  }, {
+    "id" : "scheduledAt",
+    "column" : "scheduledAt",
+    "ar" : "موعد التنفيذ",
+    "en" : "Scheduled At",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "serverAddress",
+    "column" : "serverAddress",
+    "ar" : "عنوان الخادم",
+    "en" : "Server Address",
+    "type" : "Text"
+  }, {
+    "id" : "siteCode",
+    "column" : "siteCode",
+    "ar" : "كود الموقع",
+    "en" : "Site Code",
+    "type" : "Text"
+  }, {
+    "id" : "siteDescription",
+    "column" : "siteDescription",
+    "ar" : "وصف الموقع",
+    "en" : "Site Description",
+    "type" : "Text"
+  }, {
+    "id" : "startedAt",
+    "column" : "startedAt",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "status",
+    "column" : "status",
+    "ar" : "الحالة",
+    "en" : "Status",
+    "type" : "Enum",
+    "enum" : "AIReleaseUpdateStatus"
+  }, {
+    "id" : "tasksAtStart",
+    "column" : "tasksAtStart",
+    "type" : "BigText"
+  }, {
+    "id" : "timeZone",
+    "column" : "timeZone",
+    "type" : "Text"
+  }, {
+    "id" : "usersAtStart",
+    "column" : "usersAtStart",
+    "type" : "Integer"
+  } ]
+}
