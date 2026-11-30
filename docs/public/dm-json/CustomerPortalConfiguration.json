@@ -478,6 +478,12 @@
     "column" : "sector_id",
     "type" : "ID"
   }, {
+    "id" : "showInvoiceBranch",
+    "column" : "showInvoiceBranch",
+    "ar" : "عرض فرع الفاتورة",
+    "en" : "Show Invoice Branch",
+    "type" : "Boolean"
+  }, {
     "id" : "showItemImages",
     "column" : "showItemImages",
     "ar" : "عرض صور الأصناف",

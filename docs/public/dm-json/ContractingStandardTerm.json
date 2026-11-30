@@ -1301,6 +1301,12 @@
     "refTo" : "TaxPlan",
     "refPath" : "/modules/basic/TaxPlan.html"
   }, {
+    "id" : "totalCost",
+    "column" : "totalCost",
+    "ar" : "إجمالي التكلفة",
+    "en" : "Total Cost",
+    "type" : "Decimal"
+  }, {
     "id" : "type",
     "column" : "type",
     "ar" : "النوع",
