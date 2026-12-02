@@ -2356,6 +2356,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [SFDARSDIncomingDispatch](https://dm.namasoft.com/dm-json/SFDARSDIncomingDispatch.json): SFDA RSD Incoming Dispatch / شحنة واردة من مورد (تتبع الأدوية)
 - [SFDARSDLineError](https://dm.namasoft.com/dm-json/SFDARSDLineError.json): SFDA RSD Line Result / نتيجة تتبع الأدوية على مستوى الصنف
 - [SFDARSDReportTask](https://dm.namasoft.com/dm-json/SFDARSDReportTask.json): SFDARSD Report Task
+- [SIBankEmployee](https://dm.namasoft.com/dm-json/SIBankEmployee.json): Bank Employee / موظف بنك
 - [SIInsurancePolicyEntry](https://dm.namasoft.com/dm-json/SIInsurancePolicyEntry.json): SI Insurance Policy Entry
 - [SISalesInvGeneratedDocsLine](https://dm.namasoft.com/dm-json/SISalesInvGeneratedDocsLine.json): SI Sales Inv Generated Docs Line
 - [STCLoyaltyPointsRewardEntry](https://dm.namasoft.com/dm-json/STCLoyaltyPointsRewardEntry.json): STC Loyalty Points Reward Entry

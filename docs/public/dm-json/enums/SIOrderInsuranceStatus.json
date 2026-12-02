@@ -1,0 +1,20 @@
+{
+  "enum" : "SIOrderInsuranceStatus",
+  "values" : [ {
+    "id" : "InsuranceByCustomer",
+    "ar" : "تأمين طرف العميل",
+    "en" : "Insurance By Customer"
+  }, {
+    "id" : "WithoutInsurance",
+    "ar" : "بدون تأمين",
+    "en" : "Without Insurance"
+  }, {
+    "id" : "InsuranceByCompany",
+    "ar" : "تأمين طرف الشركة",
+    "en" : "Insurance By Company"
+  }, {
+    "id" : "InsuranceByBank",
+    "ar" : "تأمين طرف البنك",
+    "en" : "Insurance By Bank"
+  } ]
+}

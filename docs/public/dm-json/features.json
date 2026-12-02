@@ -48264,6 +48264,15 @@
     "fields" : [ {
       "entity" : "InvItem",
       "field" : "subjectToRSD"
+    }, {
+      "entity" : "PurchaseInvoice",
+      "field" : "details.rsdSupplierGLN"
+    }, {
+      "entity" : "SIPurchaseInvoice",
+      "field" : "details.rsdSupplierGLN"
+    }, {
+      "entity" : "StockReceipt",
+      "field" : "details.rsdSupplierGLN"
     } ]
   }, {
     "id" : "measuresOfShapes",

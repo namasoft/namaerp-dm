@@ -8,6 +8,25 @@
   "enPlural" : "Car Sales Order Documents",
   "page" : "https://dm.namasoft.com/modules/srvcenter-subitems/SISalesOrder.html",
   "fields" : [ {
+    "id" : "adminFeesAmount",
+    "column" : "adminFeesAmount",
+    "ar" : "مبلغ المصاريف الإدارية",
+    "en" : "Administrative Fees Amount",
+    "type" : "Decimal"
+  }, {
+    "id" : "adminFeesType",
+    "column" : "adminFeesType",
+    "ar" : "نوع المصاريف الإدارية",
+    "en" : "Administrative Fees Type",
+    "type" : "Enum",
+    "enum" : "ValueType"
+  }, {
+    "id" : "adminFeesValue",
+    "column" : "adminFeesValue",
+    "ar" : "قيمة المصاريف الإدارية",
+    "en" : "Administrative Fees Value",
+    "type" : "Decimal"
+  }, {
     "id" : "allowEditingHdrTaxInDetails",
     "column" : "allowEditingHdrTaxInDetails",
     "ar" : "السماح بتعديل ضريبة الفاتورة في السطر",
@@ -104,6 +123,20 @@
     "ar" : "Boolean 5",
     "en" : "Boolean 5",
     "type" : "Boolean"
+  }, {
+    "id" : "bankPrice",
+    "column" : "bankPrice",
+    "ar" : "سعر البنك",
+    "en" : "Bank Price",
+    "type" : "Decimal"
+  }, {
+    "id" : "bankQuotation",
+    "column" : "bankQuotation_id",
+    "ar" : "عرض سعر البنك",
+    "en" : "Bank Quotation",
+    "type" : "Reference",
+    "refTo" : "SIInstallmentQuotation",
+    "refPath" : "/modules/srvcenter-insurance-and-installments/SIInstallmentQuotation.html"
   }, {
     "id" : "billingAddress.address1",
     "column" : "blAddress1",
@@ -239,11 +272,31 @@
     "en" : "Cancelled From Doc",
     "type" : "Genericreference"
   }, {
+    "id" : "carDeliveryMethod",
+    "column" : "carDeliveryMethod",
+    "ar" : "تسليم السيارة",
+    "en" : "Car Delivery",
+    "type" : "Enum",
+    "enum" : "SICarDeliveryMethod"
+  }, {
     "id" : "carInsurancePrice",
     "column" : "carInsurancePrice",
     "ar" : "سعر تأمين السيارة",
     "en" : "Car Insurance Price",
     "type" : "Decimal"
+  }, {
+    "id" : "certificateLinked",
+    "column" : "certificateLinked",
+    "ar" : "ربط الشهادة",
+    "en" : "Certificate Linked",
+    "type" : "Boolean"
+  }, {
+    "id" : "chequesStatus",
+    "column" : "chequesStatus",
+    "ar" : "موقف الشيكات",
+    "en" : "Cheques Status",
+    "type" : "Enum",
+    "enum" : "SIChequesStatus"
   }, {
     "id" : "code",
     "column" : "code",
@@ -452,6 +505,18 @@
     "id" : "departmentId",
     "column" : "department_id",
     "type" : "ID"
+  }, {
+    "id" : "depositCertificateValue",
+    "column" : "depositCertificateValue",
+    "ar" : "قيمة شهادة الوديعة",
+    "en" : "Deposit Certificate Value",
+    "type" : "Decimal"
+  }, {
+    "id" : "depositFinancingValue",
+    "column" : "depositFinancingValue",
+    "ar" : "قيمة تمويل الوديعة",
+    "en" : "Deposit Financing Value",
+    "type" : "Decimal"
   }, {
     "id" : "description1",
     "column" : "description1",
@@ -792,6 +857,13 @@
     "ar" : "الوثيقة",
     "en" : "Policy",
     "type" : "Genericreference"
+  }, {
+    "id" : "insuranceStatus",
+    "column" : "insuranceStatus",
+    "ar" : "حالة التأمين",
+    "en" : "Insurance Status",
+    "type" : "Enum",
+    "enum" : "SIOrderInsuranceStatus"
   }, {
     "id" : "invTransReqId",
     "column" : "invTransReqId",
@@ -1316,6 +1388,12 @@
     "type" : "Reference",
     "refTo" : "CSHOpenShift",
     "refPath" : "/modules/accounting-cashier/CSHOpenShift.html"
+  }, {
+    "id" : "otherAdminFees",
+    "column" : "otherAdminFees",
+    "ar" : "مصاريف إدارية أخرى",
+    "en" : "Other Administrative Fees",
+    "type" : "Decimal"
   }, {
     "id" : "parentCode",
     "column" : "parentCode",

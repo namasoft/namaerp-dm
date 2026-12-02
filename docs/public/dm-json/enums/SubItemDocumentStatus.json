@@ -1,0 +1,16 @@
+{
+  "enum" : "SubItemDocumentStatus",
+  "values" : [ {
+    "id" : "DocumentNotDelivered",
+    "ar" : "لم يتم التسليم",
+    "en" : "Not Delivered"
+  }, {
+    "id" : "DocumentReceived",
+    "ar" : "تم الاستلام",
+    "en" : "Received"
+  }, {
+    "id" : "DocumentNotUsed",
+    "ar" : "لا يوجد استخدام",
+    "en" : "Not Used"
+  } ]
+}

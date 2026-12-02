@@ -106,6 +106,85 @@
     "column" : "analysisSet_id",
     "type" : "ID"
   }, {
+    "id" : "bankFollowUp.banStatus",
+    "column" : "bankFollowUpBanStatus",
+    "ar" : "حالة الحظر",
+    "en" : "Ban Status",
+    "type" : "Enum",
+    "enum" : "SIQuotationBanStatus"
+  }, {
+    "id" : "bankFollowUp.bank",
+    "column" : "bankFollowUpBank_id",
+    "ar" : "البنك",
+    "en" : "Bank",
+    "type" : "Reference",
+    "refTo" : "Bank",
+    "refPath" : "/modules/accounting-banks/Bank.html"
+  }, {
+    "id" : "bankFollowUp.bankApprovalDate",
+    "column" : "bankFollowUpBankApprovalDate",
+    "ar" : "تاريخ موافقة البنك",
+    "en" : "Bank Approval Date",
+    "type" : "Date"
+  }, {
+    "id" : "bankFollowUp.bankEmployee",
+    "column" : "bankFollowUpBankEmployee_id",
+    "ar" : "موظف البنك",
+    "en" : "Bank Employee",
+    "type" : "Reference",
+    "refTo" : "SIBankEmployee",
+    "refPath" : "/modules/system-tables/SIBankEmployee.html"
+  }, {
+    "id" : "bankFollowUp.bankPrice",
+    "column" : "bankFollowUpBankPrice",
+    "ar" : "سعر البنك",
+    "en" : "Bank Price",
+    "type" : "Decimal"
+  }, {
+    "id" : "bankFollowUp.bankReplyDate",
+    "column" : "bankFollowUpBankReplyDate",
+    "ar" : "تاريخ رد البنك",
+    "en" : "Bank Reply Date",
+    "type" : "Date"
+  }, {
+    "id" : "bankFollowUp.bankResponseReceived",
+    "column" : "bnkFllwUpBnkResponseReceived",
+    "ar" : "وصول جواب البنك",
+    "en" : "Bank Response Received",
+    "type" : "Boolean"
+  }, {
+    "id" : "bankFollowUp.car",
+    "column" : "bankFollowUpCar_id",
+    "ar" : "السيارة",
+    "en" : "Car",
+    "type" : "Reference",
+    "refTo" : "SubItem",
+    "refPath" : "/modules/srvcenter-subitems/SubItem.html"
+  }, {
+    "id" : "bankFollowUp.financingAmount",
+    "column" : "bankFollowUpFinancingAmount",
+    "ar" : "قيمة التمويل",
+    "en" : "Financing Amount",
+    "type" : "Decimal"
+  }, {
+    "id" : "bankFollowUp.financingPercent",
+    "column" : "bankFollowUpFinancingPercent",
+    "ar" : "نسبة التمويل",
+    "en" : "Financing Percent",
+    "type" : "Decimal"
+  }, {
+    "id" : "bankFollowUp.installmentMonths",
+    "column" : "bankFollowUpInstallmentMonths",
+    "ar" : "مدة التقسيط بالشهر",
+    "en" : "Installment Period In Months",
+    "type" : "Integer"
+  }, {
+    "id" : "bankFollowUp.monthlyInstallmentAmount",
+    "column" : "bnkFllwUpMnthlyInstllmntAmunt",
+    "ar" : "قيمة القسط الشهري",
+    "en" : "Monthly Installment Amount",
+    "type" : "Decimal"
+  }, {
     "id" : "book",
     "column" : "book_id",
     "ar" : "الدفتر",
@@ -195,6 +274,27 @@
     "type" : "Reference",
     "refTo" : "Customer",
     "refPath" : "/modules/basic/Customer.html"
+  }, {
+    "id" : "customerFollowUp.customerReply",
+    "column" : "customerFollowUpCustomerReply",
+    "ar" : "رد العميل",
+    "en" : "Customer Reply",
+    "type" : "Enum",
+    "enum" : "SIQuotationCustomerReply"
+  }, {
+    "id" : "customerFollowUp.nextFollowUpDate",
+    "column" : "custmrFllwUpNextFollowUpDate",
+    "ar" : "تاريخ المتابعة القادمة",
+    "en" : "Next Follow Up Date",
+    "type" : "Date"
+  }, {
+    "id" : "customerFollowUp.receivedFromQuotation",
+    "column" : "custmrFllwUpRcvdFrmQutton_id",
+    "ar" : "استلام من عرض سعر آخر",
+    "en" : "Received From Another Quotation",
+    "type" : "Reference",
+    "refTo" : "SIInstallmentQuotation",
+    "refPath" : "/modules/srvcenter-insurance-and-installments/SIInstallmentQuotation.html"
   }, {
     "id" : "customerMobileNumber",
     "column" : "customerMobileNumber",
@@ -634,6 +734,12 @@
     "type" : "Reference",
     "refTo" : "ReceiptPaper",
     "refPath" : "/modules/basic/ReceiptPaper.html"
+  }, {
+    "id" : "salesOrder",
+    "columns" : [ "salesOrderActualCode", " salesOrderCode", " salesOrderEntityType", " salesOrderId" ],
+    "ar" : "أمر البيع",
+    "en" : "Sales Order",
+    "type" : "Genericreference"
   }, {
     "id" : "sector",
     "column" : "sector_id",

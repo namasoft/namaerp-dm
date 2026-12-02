@@ -1,0 +1,12 @@
+{
+  "enum" : "SICarDeliveryMethod",
+  "values" : [ {
+    "id" : "TrustReceipt",
+    "ar" : "إيصال أمانة",
+    "en" : "Trust Receipt"
+  }, {
+    "id" : "BankLetter",
+    "ar" : "خطاب بنك",
+    "en" : "Bank Letter"
+  } ]
+}

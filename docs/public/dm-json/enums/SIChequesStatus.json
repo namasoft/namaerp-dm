@@ -1,0 +1,12 @@
+{
+  "enum" : "SIChequesStatus",
+  "values" : [ {
+    "id" : "ChequesAvailable",
+    "ar" : "متوفر",
+    "en" : "Available"
+  }, {
+    "id" : "ChequesNotAvailable",
+    "ar" : "غير متوفر",
+    "en" : "Not Available"
+  } ]
+}

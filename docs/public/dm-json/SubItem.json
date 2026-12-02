@@ -164,6 +164,13 @@
     "column" : "b9",
     "type" : "Boolean"
   }, {
+    "id" : "bankApprovalLetterStatus",
+    "column" : "bankApprovalLetterStatus",
+    "ar" : "خطاب موافقة البنك",
+    "en" : "Bank Approval Letter",
+    "type" : "Enum",
+    "enum" : "SubItemDocumentStatus"
+  }, {
     "id" : "bodyType",
     "column" : "bodyType",
     "ar" : "نوع الهيكل",
@@ -418,6 +425,13 @@
     "column" : "department_id",
     "type" : "ID"
   }, {
+    "id" : "depositChequeStatus",
+    "column" : "depositChequeStatus",
+    "ar" : "شيك الوديعة",
+    "en" : "Deposit Cheque",
+    "type" : "Enum",
+    "enum" : "SubItemDocumentStatus"
+  }, {
     "id" : "description1",
     "column" : "description1",
     "ar" : "الوصف 1",
@@ -462,6 +476,12 @@
     "en" : "Document File Status",
     "type" : "Enum",
     "enum" : "DocumentFileStatus"
+  }, {
+    "id" : "documentsSent",
+    "column" : "documentsSent",
+    "ar" : "تم الإرسال",
+    "en" : "Sent",
+    "type" : "Boolean"
   }, {
     "id" : "draftCreated",
     "column" : "draftCreated",
@@ -609,6 +629,13 @@
     "column" : "indexInParent",
     "type" : "Integer"
   }, {
+    "id" : "insurancePolicyStatus",
+    "column" : "insurancePolicyStatus",
+    "ar" : "وثيقة التأمين",
+    "en" : "Insurance Policy",
+    "type" : "Enum",
+    "enum" : "SubItemDocumentStatus"
+  }, {
     "id" : "invItem",
     "column" : "invItem_id",
     "ar" : " الصنف",
@@ -728,6 +755,13 @@
     "id" : "legalEntityId",
     "column" : "legalEntity_id",
     "type" : "ID"
+  }, {
+    "id" : "licenseStatus",
+    "column" : "licenseStatus",
+    "ar" : "الرخصة",
+    "en" : "License",
+    "type" : "Enum",
+    "enum" : "SubItemDocumentStatus"
   }, {
     "id" : "literCapacity",
     "column" : "literCapacity",
@@ -1251,6 +1285,13 @@
     "ar" : "طلب خطاب المرور",
     "en" : "Traffic Letter Request",
     "type" : "Genericreference"
+  }, {
+    "id" : "trafficLetterStatus",
+    "column" : "trafficLetterStatus",
+    "ar" : "خطاب المرور",
+    "en" : "Traffic Letter",
+    "type" : "Enum",
+    "enum" : "SubItemDocumentStatus"
   }, {
     "id" : "trafficLtrStamping",
     "column" : "trafficLtrStamping",

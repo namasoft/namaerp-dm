@@ -2536,6 +2536,13 @@
       "type" : "Text",
       "feature" : "scRevisions"
     }, {
+      "id" : "details.rsdSupplierGLN",
+      "column" : "rsdSupplierGLN",
+      "ar" : "رقم GLN للمورد في رصد",
+      "en" : "RSD Supplier GLN",
+      "type" : "Text",
+      "feature" : "m:supplychain-ksa-rsd"
+    }, {
       "id" : "details.satisfiedQty",
       "column" : "satisfiedQty",
       "ar" : "نفذت",

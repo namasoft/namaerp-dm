@@ -144,6 +144,30 @@
     "en" : "Delete Actions History",
     "type" : "Boolean"
   }, {
+    "id" : "deleteAttendanceLines",
+    "column" : "deleteAttendanceLines",
+    "ar" : "حذف سطور الحضور والانصراف",
+    "en" : "Delete Attendance Lines",
+    "type" : "Boolean"
+  }, {
+    "id" : "deleteIntegrationQueues",
+    "column" : "deleteIntegrationQueues",
+    "ar" : "حذف طلبات الربط مع المتجر الإلكتروني المنفذة",
+    "en" : "Delete Executed E-Commerce Integration Requests",
+    "type" : "Boolean"
+  }, {
+    "id" : "deleteReportLog",
+    "column" : "deleteReportLog",
+    "ar" : "حذف لوج تشغيل التقارير",
+    "en" : "Delete Report Run Log",
+    "type" : "Boolean"
+  }, {
+    "id" : "deleteSettledRewardPoints",
+    "column" : "deleteSettledRewardPoints",
+    "ar" : "حذف نقاط المكافأة المنتهية أو المستبدلة بالكامل",
+    "en" : "Delete Expired Or Fully Redeemed Reward Points",
+    "type" : "Boolean"
+  }, {
     "id" : "deleteVersionHistory",
     "column" : "deleteVersionHistory",
     "ar" : "حذف النسخ السابقة",
@@ -515,6 +539,12 @@
     "type" : "Reference",
     "refTo" : "DocumentTerm",
     "refPath" : "/modules/basic/DocumentTerm.html"
+  }, {
+    "id" : "supplementaryRun",
+    "column" : "supplementaryRun",
+    "ar" : "تشغيل تكميلي لفترة تم حذفها (المستندات وجداول النظام فقط)",
+    "en" : "Supplementary Run For A Purged Period (documents and system tables only)",
+    "type" : "Boolean"
   }, {
     "id" : "systemGeneratedCodePrefix",
     "column" : "systemGeneratedCodePrefix",

@@ -1749,6 +1749,12 @@
       "en" : "description5",
       "type" : "Text"
     }, {
+      "id" : "extraInfo.gln",
+      "column" : "gln",
+      "ar" : "رقم الموقع العالمي",
+      "en" : "GLN",
+      "type" : "Text"
+    }, {
       "id" : "extraInfo.id",
       "column" : "id",
       "type" : "ID"

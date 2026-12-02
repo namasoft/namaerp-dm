@@ -1,0 +1,12 @@
+{
+  "enum" : "SIQuotationBanStatus",
+  "values" : [ {
+    "id" : "HasBan",
+    "ar" : "يوجد حظر",
+    "en" : "Has Ban"
+  }, {
+    "id" : "WithoutBan",
+    "ar" : "بدون حظر",
+    "en" : "Without Ban"
+  } ]
+}

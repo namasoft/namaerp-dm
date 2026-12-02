@@ -1,0 +1,32 @@
+{
+  "enum" : "SIQuotationCustomerReply",
+  "values" : [ {
+    "id" : "Accepted",
+    "ar" : "مقبول",
+    "en" : "Accepted"
+  }, {
+    "id" : "UnderFollowUp",
+    "ar" : "متابعة",
+    "en" : "Under Follow Up"
+  }, {
+    "id" : "ReceivedFromAnotherBank",
+    "ar" : "استلام من بنك آخر",
+    "en" : "Received From Another Bank"
+  }, {
+    "id" : "ReceivedFromAnotherShowroom",
+    "ar" : "استلام من معرض آخر",
+    "en" : "Received From Another Showroom"
+  }, {
+    "id" : "PaidInCash",
+    "ar" : "تم الدفع كاش",
+    "en" : "Paid In Cash"
+  }, {
+    "id" : "ReceivedFromAnotherDeal",
+    "ar" : "تم الاستلام من Deal آخر",
+    "en" : "Received From Another Deal"
+  }, {
+    "id" : "Cancellation",
+    "ar" : "إلغاء",
+    "en" : "Cancellation"
+  } ]
+}

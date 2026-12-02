@@ -356,6 +356,13 @@
     "column" : "parentCode",
     "type" : "Text"
   }, {
+    "id" : "policy",
+    "column" : "policy",
+    "ar" : "السياسة",
+    "en" : "Policy",
+    "type" : "Enum",
+    "enum" : "CriteriaApplicationPolicy"
+  }, {
     "id" : "preventUsage",
     "column" : "preventUsage",
     "ar" : "منع الاستعمال",
@@ -478,6 +485,27 @@
     "type" : "ID"
   } ],
   "details" : [ {
+    "id" : "applyOn",
+    "table" : "UserFieldFilterApplyOn",
+    "joinColumn" : "userFieldFilter_id",
+    "ar" : "قائمة المختارين",
+    "en" : "Selected Group",
+    "fields" : [ {
+      "id" : "applyOn.applyOn",
+      "columns" : [ "applyOnActualCode", " applyOnCode", " applyOnEntityType", " applyOnId" ],
+      "ar" : "قائمة المختارين",
+      "en" : "Selected Group",
+      "type" : "Genericreference"
+    }, {
+      "id" : "applyOn.id",
+      "column" : "id",
+      "type" : "ID"
+    }, {
+      "id" : "applyOn.lineNumber",
+      "column" : "lineNumber",
+      "type" : "Integer"
+    } ]
+  }, {
     "id" : "lines",
     "table" : "UserFieldFilterLine",
     "joinColumn" : "userFieldFilter_id",
