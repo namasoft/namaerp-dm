@@ -3972,6 +3972,16 @@
     "module" : "system-tables",
     "en" : "Customer Keyword Template Line"
   }, {
+    "name" : "CustomerPortalAssociation",
+    "table" : "CustomerPortalAssociation",
+    "module" : "basic-customer-portal",
+    "ar" : "ربط عملاء بوابة العملاء",
+    "en" : "Customer Portal Association",
+    "details" : [ {
+      "id" : "details",
+      "table" : "CustomerPortalAssociationLine"
+    } ]
+  }, {
     "name" : "CustomerPortalConfiguration",
     "table" : "CustomerPortalConfiguration",
     "module" : "basic-customer-portal",
@@ -18961,7 +18971,7 @@
   }, {
     "name" : "SIBankEmployee",
     "table" : "SIBankEmployee",
-    "module" : "system-tables",
+    "module" : "srvcenter-insurance-and-installments",
     "ar" : "موظف بنك",
     "en" : "Bank Employee"
   }, {
@@ -20164,7 +20174,11 @@
     "table" : "SecurityProfile",
     "module" : "basic",
     "ar" : "ملف الصلاحيات",
-    "en" : "Security Profile"
+    "en" : "Security Profile",
+    "details" : [ {
+      "id" : "systemTablesAccess",
+      "table" : "SystemTableSecurityLine"
+    } ]
   }, {
     "name" : "SecurityProfileTransfer",
     "table" : "SecurityProfileTransfer",

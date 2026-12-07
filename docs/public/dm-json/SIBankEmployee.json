@@ -1,12 +1,12 @@
 {
   "entity" : "SIBankEmployee",
   "table" : "SIBankEmployee",
-  "module" : "system-tables",
+  "module" : "srvcenter-insurance-and-installments",
   "ar" : "موظف بنك",
   "arPlural" : "موظفين البنوك",
   "en" : "Bank Employee",
   "enPlural" : "Bank Employees",
-  "page" : "https://dm.namasoft.com/modules/system-tables/SIBankEmployee.html",
+  "page" : "https://dm.namasoft.com/modules/srvcenter-insurance-and-installments/SIBankEmployee.html",
   "fields" : [ {
     "id" : "analysisSet",
     "column" : "analysisSet_id",

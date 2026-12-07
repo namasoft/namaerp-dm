@@ -42,6 +42,12 @@
     "en" : "Order Date",
     "type" : "Date"
   }, {
+    "id" : "originDocType",
+    "column" : "originDocType",
+    "ar" : "نوع المستند الأصل",
+    "en" : "Origin Document Type",
+    "type" : "EntityType"
+  }, {
     "id" : "pickedQty",
     "column" : "pickedQty",
     "ar" : "الكمية المجهزة",

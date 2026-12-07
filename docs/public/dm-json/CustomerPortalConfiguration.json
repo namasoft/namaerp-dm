@@ -8,6 +8,12 @@
   "enPlural" : "Customer Portal Configurations",
   "page" : "https://dm.namasoft.com/modules/basic-customer-portal/CustomerPortalConfiguration.html",
   "fields" : [ {
+    "id" : "allowMultiplePrimaryCustomers",
+    "column" : "allowMultiplePrimaryCustomers",
+    "ar" : "السماح بتعدد العملاء الرئيسيين للعميل المرتبط في نفس الفترة",
+    "en" : "Allow Multiple Primary Customers For Associated Customer In Same Period",
+    "type" : "Boolean"
+  }, {
     "id" : "analysisSet",
     "column" : "analysisSet_id",
     "ar" : "المجموعة التحليلية",

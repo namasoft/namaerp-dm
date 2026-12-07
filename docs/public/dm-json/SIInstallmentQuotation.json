@@ -133,7 +133,7 @@
     "en" : "Bank Employee",
     "type" : "Reference",
     "refTo" : "SIBankEmployee",
-    "refPath" : "/modules/system-tables/SIBankEmployee.html"
+    "refPath" : "/modules/srvcenter-insurance-and-installments/SIBankEmployee.html"
   }, {
     "id" : "bankFollowUp.bankPrice",
     "column" : "bankFollowUpBankPrice",

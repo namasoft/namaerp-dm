@@ -720,5 +720,52 @@
     "ar" : "مطالعة التقارير النظامية",
     "en" : "View System Reports",
     "type" : "Boolean"
+  } ],
+  "details" : [ {
+    "id" : "systemTablesAccess",
+    "table" : "SystemTableSecurityLine",
+    "joinColumn" : "securityProfile_id",
+    "ar" : "صلاحيات جداول النظام",
+    "en" : "System Tables Access",
+    "fields" : [ {
+      "id" : "systemTablesAccess.allowDisallow",
+      "column" : "allowDisallow",
+      "ar" : "سماح - منع",
+      "en" : "Allow - Disallow",
+      "type" : "Enum",
+      "enum" : "SecurityApplicationType"
+    }, {
+      "id" : "systemTablesAccess.hiddenFields",
+      "column" : "hiddenFields",
+      "ar" : "حقول مخفية",
+      "en" : "Hidden Fields",
+      "type" : "Text"
+    }, {
+      "id" : "systemTablesAccess.id",
+      "column" : "id",
+      "type" : "ID"
+    }, {
+      "id" : "systemTablesAccess.lineNumber",
+      "column" : "lineNumber",
+      "type" : "Integer"
+    }, {
+      "id" : "systemTablesAccess.remarks",
+      "column" : "remarks",
+      "ar" : "ملاحظات",
+      "en" : "Description",
+      "type" : "Text"
+    }, {
+      "id" : "systemTablesAccess.tableName",
+      "column" : "tableName",
+      "ar" : "اسم الجدول",
+      "en" : "Table Name",
+      "type" : "Text"
+    }, {
+      "id" : "systemTablesAccess.viewSensitiveFields",
+      "column" : "viewSensitiveFields",
+      "ar" : "عرض الحقول الحساسة",
+      "en" : "View Sensitive Fields",
+      "type" : "Boolean"
+    } ]
   } ]
 }
