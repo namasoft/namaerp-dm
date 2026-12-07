@@ -1620,6 +1620,32 @@
       "en" : "Invoice Value | greater than or equal",
       "type" : "Decimal"
     }, {
+      "id" : "invDiscountLines.offerApplyRules.code",
+      "column" : "code",
+      "ar" : "الكود",
+      "en" : "Code",
+      "type" : "Text"
+    }, {
+      "id" : "invDiscountLines.offerApplyRules.namaEntityType",
+      "column" : "namaEntityType",
+      "type" : "Text"
+    }, {
+      "id" : "invDiscountLines.offerApplyRules.namaGenRefId",
+      "column" : "namaGenRefId",
+      "type" : "ID"
+    }, {
+      "id" : "invDiscountLines.offerApplyRules.name1",
+      "column" : "name1",
+      "ar" : "الاسم العربي",
+      "en" : "Name1",
+      "type" : "Text"
+    }, {
+      "id" : "invDiscountLines.offerApplyRules.name2",
+      "column" : "name2",
+      "ar" : "الاسم الإنجليزي",
+      "en" : "Name2",
+      "type" : "Text"
+    }, {
       "id" : "invDiscountLines.priceClassifier1",
       "column" : "priceClassifier1_id",
       "ar" : "محدد سعر 1",

@@ -5,6 +5,12 @@
   "en" : "POS Pricing Range Included Item Line",
   "page" : "https://dm.namasoft.com/modules/pos-app/POS.POSPricingRangeIncludedItemLine.html",
   "fields" : [ {
+    "id" : "activePerc",
+    "column" : "activePerc",
+    "ar" : "النسبة الفعالة",
+    "en" : "Active Percentage",
+    "type" : "Text"
+  }, {
     "id" : "brand",
     "column" : "brand_id",
     "ar" : "الماركة",
@@ -56,6 +62,12 @@
     "id" : "id",
     "column" : "id",
     "type" : "ID"
+  }, {
+    "id" : "inactivePerc",
+    "column" : "inactivePerc",
+    "ar" : "النسبة الغير فعالة",
+    "en" : "Inactive Percentage",
+    "type" : "Text"
   }, {
     "id" : "item",
     "column" : "item_id",
@@ -167,6 +179,38 @@
     "column" : "itemSizeClassificationId",
     "type" : "ID"
   }, {
+    "id" : "locator.code",
+    "column" : "locatorCode",
+    "ar" : "الكود",
+    "en" : "Code",
+    "type" : "Text"
+  }, {
+    "id" : "locator.namaEntityType",
+    "column" : "locatorType",
+    "type" : "Text"
+  }, {
+    "id" : "locator.namaGenRefId",
+    "column" : "locatorId",
+    "type" : "ID"
+  }, {
+    "id" : "locator.name1",
+    "column" : "locatorName1",
+    "ar" : "الاسم العربي",
+    "en" : "Name1",
+    "type" : "Text"
+  }, {
+    "id" : "locator.name2",
+    "column" : "locatorName2",
+    "ar" : "الاسم الإنجليزي",
+    "en" : "Name2",
+    "type" : "Text"
+  }, {
+    "id" : "measures",
+    "column" : "measures",
+    "ar" : "الأبعاد",
+    "en" : "Measures",
+    "type" : "Text"
+  }, {
     "id" : "pricingRange",
     "column" : "posPricingRange",
     "type" : "Reference",
@@ -225,6 +269,58 @@
     "column" : "sizeName",
     "ar" : "اسم المقاس",
     "en" : "Size Name",
+    "type" : "Text"
+  }, {
+    "id" : "subItem.code",
+    "column" : "subItemCode",
+    "ar" : "الكود",
+    "en" : "Code",
+    "type" : "Text"
+  }, {
+    "id" : "subItem.namaEntityType",
+    "column" : "subItemType",
+    "type" : "Text"
+  }, {
+    "id" : "subItem.namaGenRefId",
+    "column" : "subItemId",
+    "type" : "ID"
+  }, {
+    "id" : "subItem.name1",
+    "column" : "subItemName1",
+    "ar" : "الاسم العربي",
+    "en" : "Name1",
+    "type" : "Text"
+  }, {
+    "id" : "subItem.name2",
+    "column" : "subItemName2",
+    "ar" : "الاسم الإنجليزي",
+    "en" : "Name2",
+    "type" : "Text"
+  }, {
+    "id" : "warehouse.code",
+    "column" : "warehouseCode",
+    "ar" : "الكود",
+    "en" : "Code",
+    "type" : "Text"
+  }, {
+    "id" : "warehouse.namaEntityType",
+    "column" : "warehouseType",
+    "type" : "Text"
+  }, {
+    "id" : "warehouse.namaGenRefId",
+    "column" : "warehouseId",
+    "type" : "ID"
+  }, {
+    "id" : "warehouse.name1",
+    "column" : "warehouseName1",
+    "ar" : "الاسم العربي",
+    "en" : "Name1",
+    "type" : "Text"
+  }, {
+    "id" : "warehouse.name2",
+    "column" : "warehouseName2",
+    "ar" : "الاسم الإنجليزي",
+    "en" : "Name2",
     "type" : "Text"
   } ]
 }

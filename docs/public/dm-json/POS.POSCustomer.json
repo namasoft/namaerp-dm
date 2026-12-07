@@ -95,6 +95,10 @@
     "refTo" : "POS.POSCustomerClass",
     "refPath" : "/modules/pos-app/POS.POSCustomerClass.html"
   }, {
+    "id" : "customerClass1Id",
+    "column" : "customerClass1Id",
+    "type" : "ID"
+  }, {
     "id" : "customerClass2",
     "column" : "customerClass2_id",
     "ar" : "فئة عميل 2",
@@ -102,6 +106,14 @@
     "type" : "Reference",
     "refTo" : "POS.POSCustomerClass2",
     "refPath" : "/modules/pos-app/POS.POSCustomerClass2.html"
+  }, {
+    "id" : "customerClass3Id",
+    "column" : "customerClass3Id",
+    "type" : "ID"
+  }, {
+    "id" : "customerClass4Id",
+    "column" : "customerClass4Id",
+    "type" : "ID"
   }, {
     "id" : "date1",
     "column" : "date1",
