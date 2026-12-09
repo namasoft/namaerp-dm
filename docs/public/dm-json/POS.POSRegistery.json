@@ -434,6 +434,18 @@
     "refTo" : "POS.PosPoleDisplaySpecs",
     "refPath" : "/modules/pos-app/POS.PosPoleDisplaySpecs.html"
   }, {
+    "id" : "posScreenLayout",
+    "column" : "posScreenLayout",
+    "ar" : "نوع شاشة البيع",
+    "en" : "Sales Screen Type",
+    "type" : "Text"
+  }, {
+    "id" : "posStartupScreen",
+    "column" : "posStartupScreen",
+    "ar" : "الشاشة عند تسجيل الدخول",
+    "en" : "Screen At Sign-In",
+    "type" : "Text"
+  }, {
     "id" : "preventUsage",
     "column" : "preventUsage",
     "ar" : "منع الاستعمال",

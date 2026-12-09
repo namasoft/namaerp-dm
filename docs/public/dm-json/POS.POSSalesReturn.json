@@ -612,6 +612,10 @@
     "refTo" : "POS.POSReturnReason",
     "refPath" : "/modules/pos-app/POS.POSReturnReason.html"
   }, {
+    "id" : "returnedQtyCountedOnInvoice",
+    "column" : "returnedQtyCountedOnInvoice",
+    "type" : "Boolean"
+  }, {
     "id" : "salesMan",
     "column" : "salesMan_id",
     "ar" : "مندوب المبيعات",

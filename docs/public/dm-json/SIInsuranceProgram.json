@@ -292,6 +292,12 @@
     "column" : "id",
     "type" : "ID"
   }, {
+    "id" : "inActive",
+    "column" : "inActive",
+    "ar" : "غير نشط",
+    "en" : "Inactive",
+    "type" : "Boolean"
+  }, {
     "id" : "indexInParent",
     "column" : "indexInParent",
     "type" : "Integer"

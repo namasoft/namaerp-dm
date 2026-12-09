@@ -507,6 +507,18 @@
     "en" : "Number 5",
     "type" : "Decimal"
   }, {
+    "id" : "newPolicyDiscount.percentage",
+    "column" : "newPolicyDiscountPercentage",
+    "ar" : "النسبة",
+    "en" : "Percentage",
+    "type" : "Decimal"
+  }, {
+    "id" : "newPolicyDiscount.value",
+    "column" : "newPolicyDiscountValue",
+    "ar" : "القيمة",
+    "en" : "Value",
+    "type" : "Decimal"
+  }, {
     "id" : "newValue",
     "column" : "newValue",
     "ar" : "القيمة الجديدة",
@@ -899,10 +911,34 @@
       "refTo" : "SICustomerInsurancePolicy",
       "refPath" : "/modules/srvcenter-insurance-and-installments/SICustomerInsurancePolicy.html"
     }, {
+      "id" : "details.newPolicyDiscount.percentage",
+      "column" : "newPolicyDiscountPercentage",
+      "ar" : "النسبة",
+      "en" : "Percentage",
+      "type" : "Decimal"
+    }, {
+      "id" : "details.newPolicyDiscount.value",
+      "column" : "newPolicyDiscountValue",
+      "ar" : "القيمة",
+      "en" : "Value",
+      "type" : "Decimal"
+    }, {
       "id" : "details.newValue",
       "column" : "newValue",
       "ar" : "القيمة الجديدة",
       "en" : "New Value",
+      "type" : "Decimal"
+    }, {
+      "id" : "details.oldPolicyDiscount.percentage",
+      "column" : "oldPolicyDiscountPercentage",
+      "ar" : "النسبة",
+      "en" : "Percentage",
+      "type" : "Decimal"
+    }, {
+      "id" : "details.oldPolicyDiscount.value",
+      "column" : "oldPolicyDiscountValue",
+      "ar" : "القيمة",
+      "en" : "Value",
       "type" : "Decimal"
     }, {
       "id" : "details.oldValue",

@@ -1,0 +1,12 @@
+{
+  "enum" : "POSScreenLayout",
+  "values" : [ {
+    "id" : "RetailLayout",
+    "ar" : "التجزئة",
+    "en" : "Retail"
+  }, {
+    "id" : "RestaurantLayout",
+    "ar" : "المطاعم والمقاهي",
+    "en" : "Restaurants And Cafes"
+  } ]
+}

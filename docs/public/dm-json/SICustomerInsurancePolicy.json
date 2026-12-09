@@ -465,6 +465,36 @@
     "refTo" : "LargeData",
     "refPath" : "/modules/system-tables/LargeData.html"
   }, {
+    "id" : "money.discount.percentage",
+    "column" : "moneyDiscountPercentage",
+    "ar" : "الخصم | النسبة",
+    "en" : "Discount| Percentage",
+    "type" : "Decimal"
+  }, {
+    "id" : "money.discount.value",
+    "column" : "moneyDiscountValue",
+    "ar" : "الخصم | القيمة",
+    "en" : "Discount | Value",
+    "type" : "Decimal"
+  }, {
+    "id" : "money.paid",
+    "column" : "moneyPaid",
+    "ar" : "القيمة المدفوعة",
+    "en" : "Paid",
+    "type" : "Decimal"
+  }, {
+    "id" : "money.policyValueBeforeDiscount",
+    "column" : "mnyPolicyValueBeforeDiscount",
+    "ar" : "قيمة الوثيقة قبل التخفيض",
+    "en" : "Policy Value Before Discount",
+    "type" : "Decimal"
+  }, {
+    "id" : "money.remaining",
+    "column" : "moneyRemaining",
+    "ar" : "المتبقي",
+    "en" : "Remaining",
+    "type" : "Decimal"
+  }, {
     "id" : "n1",
     "column" : "n1",
     "ar" : "رقم 1",

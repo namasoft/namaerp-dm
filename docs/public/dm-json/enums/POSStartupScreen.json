@@ -1,0 +1,12 @@
+{
+  "enum" : "POSStartupScreen",
+  "values" : [ {
+    "id" : "ClassicPOSScreen",
+    "ar" : "الشاشة الكلاسيكية",
+    "en" : "Classic Screen"
+  }, {
+    "id" : "NewPOSScreen",
+    "ar" : "الشاشة الجديدة",
+    "en" : "New Screen"
+  } ]
+}

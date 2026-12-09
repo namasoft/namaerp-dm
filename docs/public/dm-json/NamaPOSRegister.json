@@ -804,11 +804,25 @@
     "column" : "posReplacementCriteria",
     "type" : "Text"
   }, {
+    "id" : "posScreenLayout",
+    "column" : "posScreenLayout",
+    "ar" : "نوع شاشة البيع",
+    "en" : "Sales Screen Type",
+    "type" : "Enum",
+    "enum" : "POSScreenLayout"
+  }, {
     "id" : "posSerialNumber",
     "column" : "posSerialNumber",
     "ar" : "POS Serial Number",
     "en" : "POS Serial Number",
     "type" : "Text"
+  }, {
+    "id" : "posStartupScreen",
+    "column" : "posStartupScreen",
+    "ar" : "الشاشة عند تسجيل الدخول",
+    "en" : "Screen At Sign-In",
+    "type" : "Enum",
+    "enum" : "POSStartupScreen"
   }, {
     "id" : "preventUsage",
     "column" : "preventUsage",
