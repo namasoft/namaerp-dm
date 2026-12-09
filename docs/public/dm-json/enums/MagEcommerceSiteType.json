@@ -44,5 +44,13 @@
     "id" : "AmazonSandboxAPI",
     "ar" : "أمازون (تجريبي)",
     "en" : "Amazon (Sandbox)"
+  }, {
+    "id" : "NoonMarketplace",
+    "ar" : "نون",
+    "en" : "noon"
+  }, {
+    "id" : "Juthor",
+    "ar" : "Juthor",
+    "en" : "Juthor"
   } ]
 }

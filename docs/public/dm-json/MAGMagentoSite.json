@@ -743,6 +743,18 @@
     "en" : "Ignore Error If No Item Matches SKU",
     "type" : "Boolean"
   }, {
+    "id" : "noonContractCodes",
+    "column" : "noonContractCodes",
+    "ar" : "أكواد عقود نون",
+    "en" : "Noon Contract Codes",
+    "type" : "Text"
+  }, {
+    "id" : "noonPrivateKey",
+    "column" : "noonPrivateKey",
+    "ar" : "المفتاح الخاص لنون",
+    "en" : "Noon Private Key",
+    "type" : "BigText"
+  }, {
     "id" : "orderComparedStatuses",
     "column" : "orderComparedStatuses",
     "ar" : "نقل فقط الأوامر التي حالتها إحدى التالي",
