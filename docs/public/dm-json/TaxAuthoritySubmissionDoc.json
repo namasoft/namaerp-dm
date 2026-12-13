@@ -837,6 +837,12 @@
       "en" : "Select",
       "type" : "Boolean"
     }, {
+      "id" : "toSubmitLines.signed",
+      "column" : "signed",
+      "ar" : "تم التوقيع",
+      "en" : "Signed",
+      "type" : "Boolean"
+    }, {
       "id" : "toSubmitLines.statusInTaxAuthority",
       "column" : "statusInTaxAuthority",
       "ar" : "حالة المستند بمصلحة الضرائب",

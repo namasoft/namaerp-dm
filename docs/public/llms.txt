@@ -575,6 +575,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [ContractingMaterialIssue](https://dm.namasoft.com/dm-json/ContractingMaterialIssue.json): Contracting Material Issue / صرف خامات مقاولات
 - [ContractingMaterialIssueReq](https://dm.namasoft.com/dm-json/ContractingMaterialIssueReq.json): Contracting Material Issue Req / طلب صرف خامات مقاولات
 - [ContractingMaterialReturn](https://dm.namasoft.com/dm-json/ContractingMaterialReturn.json): Contracting Material Return / رد خامات مقاولات
+- [ContractingMaterialsQuotation](https://dm.namasoft.com/dm-json/ContractingMaterialsQuotation.json): Contracting Materials Quotation / عرض سعر خامات مقاولات
 - [ContractingOffer](https://dm.namasoft.com/dm-json/ContractingOffer.json): Contracting Offer / عرض سعر المقاولات
 - [ContractingPhase](https://dm.namasoft.com/dm-json/ContractingPhase.json): Contracting Phase / مرحلة مقاولة
 - [ContractingPhasesGroup](https://dm.namasoft.com/dm-json/ContractingPhasesGroup.json): Phases Group / مجموعة مراحل

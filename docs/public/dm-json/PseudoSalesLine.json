@@ -1123,19 +1123,19 @@
     "id" : "specialDiscount1",
     "column" : "specialDiscount1",
     "ar" : "الخصم 1 الخاص",
-    "en" : "Special Discount",
+    "en" : "Special Discount 1",
     "type" : "Decimal"
   }, {
     "id" : "specialDiscount2",
     "column" : "specialDiscount2",
     "ar" : "الخصم 2 الخاص",
-    "en" : "Special Add. Discount1",
+    "en" : "Special Add. Discount 2",
     "type" : "Decimal"
   }, {
     "id" : "specialDiscount3",
     "column" : "specialDiscount3",
     "ar" : "الخصم 3 الخاص",
-    "en" : "Special Add. Discount2",
+    "en" : "Special Add. Discount 3",
     "type" : "Decimal"
   }, {
     "id" : "specificDimensions.activePerc",

@@ -329,6 +329,12 @@
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.totalPaymentMethodShare"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.totalPaymentMethods"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.totalPaymentMethodShare"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.totalPaymentMethods"
     }, {
@@ -9038,6 +9044,12 @@
       "entity" : "ContractingMaterialReturn",
       "field" : "details.specificDimensions.inactivePerc"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.specificDimensions.activePerc"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.specificDimensions.inactivePerc"
+    }, {
       "entity" : "ContractingOffer",
       "field" : "contractors.specificDimensions.activePerc"
     }, {
@@ -11149,6 +11161,24 @@
     }, {
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount1.value"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount1"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount1Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount1.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount1.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount1.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount1.value"
     }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount1"
@@ -15563,6 +15593,24 @@
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount2.value"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount2"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount2Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount2.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount2.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount2.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount2.value"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount2"
     }, {
@@ -19976,6 +20024,24 @@
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount3.value"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount3"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount3Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount3.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount3.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount3.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount3.value"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount3"
     }, {
@@ -23732,6 +23798,24 @@
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount4.value"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount4"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount4Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount4.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount4.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount4.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount4.value"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount4"
     }, {
@@ -27451,6 +27535,24 @@
     }, {
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount5.value"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount5"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount5Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount5.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount5.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount5.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount5.value"
     }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount5"
@@ -31172,6 +31274,24 @@
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount6.value"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount6"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount6Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount6.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount6.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount6.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount6.value"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount6"
     }, {
@@ -34892,6 +35012,24 @@
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount7.value"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount7"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount7Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount7.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount7.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount7.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount7.value"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount7"
     }, {
@@ -38611,6 +38749,24 @@
     }, {
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.discount8.value"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterDiscount8"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.discount8Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount8.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount8.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount8.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.discount8.value"
     }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "money.afterDiscount8"
@@ -43551,6 +43707,9 @@
       "field" : "issueDate"
     }, {
       "entity" : "ContractingMaterialReturn",
+      "field" : "issueDate"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
       "field" : "issueDate"
     }, {
       "entity" : "ContractingOffer",
@@ -48658,6 +48817,15 @@
       "entity" : "ContractingMaterialReturn",
       "field" : "details.quantity.quantity.secondQty.uom"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.baseQty.uom"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.quantity.primeQty.uom"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.quantity.secondQty.uom"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "details.quantity.baseQty.uom"
     }, {
@@ -52930,6 +53098,9 @@
       "entity" : "ContractingMaterialReturn",
       "field" : "details.retestDate"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.retestDate"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "details.retestDate"
     }, {
@@ -54125,6 +54296,15 @@
       "field" : "details.productionDate"
     }, {
       "entity" : "ContractingMaterialReturn",
+      "field" : "details.specificDimensions.lotId"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.expiryDate"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.productionDate"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
       "field" : "details.specificDimensions.lotId"
     }, {
       "entity" : "ContractingOffer",
@@ -56952,6 +57132,27 @@
       "field" : "details.quantity.measures.width"
     }, {
       "entity" : "ContractingMaterialReturn",
+      "field" : "details.specificDimensions.measures"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.calculationFormula"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.measureQty"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.measures.clippedLength1"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.measures.length"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.measures.text"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.measures.width"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
       "field" : "details.specificDimensions.measures"
     }, {
       "entity" : "ContractingOffer",
@@ -62925,6 +63126,9 @@
       "entity" : "ContractingMaterialReturn",
       "field" : "details.specificDimensions.box"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.specificDimensions.box"
+    }, {
       "entity" : "ContractingOffer",
       "field" : "contractors.specificDimensions.box"
     }, {
@@ -64153,6 +64357,12 @@
       "field" : "details.revisionName"
     }, {
       "entity" : "ContractingMaterialReturn",
+      "field" : "details.specificDimensions.revisionId"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.revisionName"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
       "field" : "details.specificDimensions.revisionId"
     }, {
       "entity" : "ContractingOffer",
@@ -66550,6 +66760,87 @@
     }, {
       "entity" : "ContractingBudgetExecution",
       "field" : "executions.price.tax4.value"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "allowEditingHdrTaxInDetails"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "modifiableTax"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterHTaxValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.afterTaxValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.tax1Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.tax2Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.tax3Per"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.tax3Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.tax4Per"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "money.tax4Total"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "taxable"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax1.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax1.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax1.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax1.value"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax2.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax2.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax2.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax2.value"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax3.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax3.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax3.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax3.value"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax4.afterValue"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax4.maxNormalPercent"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax4.percentage"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.price.tax4.value"
     }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "allowEditingHdrTaxInDetails"
@@ -85572,6 +85863,9 @@
       "entity" : "ContractingMaterialReturn",
       "field" : "details.quantity.quantity.secondQty.value"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.quantity.secondQty.value"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "details.quantity.quantity.secondQty.value"
     }, {
@@ -86786,6 +87080,12 @@
       "field" : "details.specificDimensions.serialNumber"
     }, {
       "entity" : "ContractingMaterialReturn",
+      "field" : "details.warrantyCode"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.specificDimensions.serialNumber"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
       "field" : "details.warrantyCode"
     }, {
       "entity" : "ContractingOffer",
@@ -88862,6 +89162,21 @@
       "field" : "details.specificDimensions.size"
     }, {
       "entity" : "ContractingMaterialReturn",
+      "field" : "details.theSize"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.colorName"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.sizeName"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.specificDimensions.color"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.specificDimensions.size"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
       "field" : "details.theSize"
     }, {
       "entity" : "ContractingOffer",
@@ -92745,6 +93060,9 @@
       "entity" : "ContractingMaterialReturn",
       "field" : "details.specificDimensions.subItem"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.specificDimensions.subItem"
+    }, {
       "entity" : "ContractingOffer",
       "field" : "contractors.specificDimensions.subItem"
     }, {
@@ -93798,6 +94116,9 @@
       "entity" : "ContractingMaterialReturn",
       "field" : "details.quantity.measures.height"
     }, {
+      "entity" : "ContractingMaterialsQuotation",
+      "field" : "details.quantity.measures.height"
+    }, {
       "entity" : "ContractingPurchaseOrder",
       "field" : "details.quantity.measures.height"
     }, {
@@ -94651,6 +94972,9 @@
       "field" : "details.specificDimensions.secondSerial"
     }, {
       "entity" : "ContractingMaterialReturn",
+      "field" : "details.specificDimensions.secondSerial"
+    }, {
+      "entity" : "ContractingMaterialsQuotation",
       "field" : "details.specificDimensions.secondSerial"
     }, {
       "entity" : "ContractingOffer",

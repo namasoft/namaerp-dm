@@ -279,6 +279,12 @@
       "en" : "From Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "coupons.fromDateStartTime",
+      "column" : "fromDateStartTime",
+      "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+      "en" : "Start Time (First Day Only)",
+      "type" : "DateAndTime"
+    }, {
       "id" : "coupons.fromTime",
       "column" : "fromTime",
       "ar" : "من وقت",
@@ -345,6 +351,12 @@
       "column" : "toDate",
       "ar" : "إلى تاريخ",
       "en" : "To Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "coupons.toDateEndTime",
+      "column" : "toDateEndTime",
+      "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+      "en" : "End Time (Last Day Only)",
       "type" : "DateAndTime"
     }, {
       "id" : "coupons.toTime",
@@ -528,6 +540,12 @@
       "column" : "fromDate",
       "ar" : "من تاريخ",
       "en" : "From Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "details.fromDateStartTime",
+      "column" : "fromDateStartTime",
+      "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+      "en" : "Start Time (First Day Only)",
       "type" : "DateAndTime"
     }, {
       "id" : "details.fromTime",
@@ -892,6 +910,12 @@
       "en" : "To Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "details.toDateEndTime",
+      "column" : "toDateEndTime",
+      "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+      "en" : "End Time (Last Day Only)",
+      "type" : "DateAndTime"
+    }, {
       "id" : "details.toTime",
       "column" : "toTime",
       "ar" : "الوقـت | إلى",
@@ -1191,6 +1215,12 @@
       "column" : "fromDate",
       "ar" : "من تاريخ",
       "en" : "From Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "freeItems.fromDateStartTime",
+      "column" : "fromDateStartTime",
+      "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+      "en" : "Start Time (First Day Only)",
       "type" : "DateAndTime"
     }, {
       "id" : "freeItems.fromTime",
@@ -1497,6 +1527,12 @@
       "en" : "To Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "freeItems.toDateEndTime",
+      "column" : "toDateEndTime",
+      "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+      "en" : "End Time (Last Day Only)",
+      "type" : "DateAndTime"
+    }, {
       "id" : "freeItems.toTime",
       "column" : "toTime",
       "ar" : "إلى وقت",
@@ -1566,6 +1602,12 @@
       "column" : "fromDate",
       "ar" : "من تاريخ",
       "en" : "From Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "invDiscountLines.fromDateStartTime",
+      "column" : "fromDateStartTime",
+      "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+      "en" : "Start Time (First Day Only)",
       "type" : "DateAndTime"
     }, {
       "id" : "invDiscountLines.fromTime",
@@ -1742,6 +1784,12 @@
       "en" : "To Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "invDiscountLines.toDateEndTime",
+      "column" : "toDateEndTime",
+      "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+      "en" : "End Time (Last Day Only)",
+      "type" : "DateAndTime"
+    }, {
       "id" : "invDiscountLines.toTime",
       "column" : "toTime",
       "ar" : "إلى وقت",
@@ -1913,6 +1961,12 @@
       "en" : "From Date",
       "type" : "DateAndTime"
     }, {
+      "id" : "invOffersLines.fromDateStartTime",
+      "column" : "fromDateStartTime",
+      "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+      "en" : "Start Time (First Day Only)",
+      "type" : "DateAndTime"
+    }, {
       "id" : "invOffersLines.fromTime",
       "column" : "fromTime",
       "ar" : "من وقت",
@@ -2053,6 +2107,12 @@
       "column" : "toDate",
       "ar" : "إلى تاريخ",
       "en" : "To Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "invOffersLines.toDateEndTime",
+      "column" : "toDateEndTime",
+      "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+      "en" : "End Time (Last Day Only)",
       "type" : "DateAndTime"
     }, {
       "id" : "invOffersLines.toTime",
@@ -2200,6 +2260,12 @@
       "column" : "fromDate",
       "ar" : "من تاريخ",
       "en" : "From Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "itemsCountOffers.fromDateStartTime",
+      "column" : "fromDateStartTime",
+      "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+      "en" : "Start Time (First Day Only)",
       "type" : "DateAndTime"
     }, {
       "id" : "itemsCountOffers.fromTime",
@@ -2476,6 +2542,12 @@
       "column" : "toDate",
       "ar" : "إلى تاريخ",
       "en" : "To Date",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "itemsCountOffers.toDateEndTime",
+      "column" : "toDateEndTime",
+      "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+      "en" : "End Time (Last Day Only)",
       "type" : "DateAndTime"
     }, {
       "id" : "itemsCountOffers.toTime",

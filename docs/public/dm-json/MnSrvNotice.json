@@ -804,57 +804,57 @@
   }, {
     "id" : "money.discount1Total",
     "column" : "discount1Total",
-    "ar" : "إجمالي الخصم",
-    "en" : "Discount Total",
+    "ar" : "إجمالي خصم 1",
+    "en" : "Discount 1 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount1"
   }, {
     "id" : "money.discount2Total",
     "column" : "discount2Total",
     "ar" : "إجمالي خصم 2",
-    "en" : "Discount 1 Total",
+    "en" : "Discount 2 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount2"
   }, {
     "id" : "money.discount3Total",
     "column" : "discount3Total",
     "ar" : "إجمالي خصم 3",
-    "en" : "Discount 2 Total",
+    "en" : "Discount 3 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount3"
   }, {
     "id" : "money.discount4Total",
     "column" : "discount4Total",
     "ar" : "إجمالي خصم 4",
-    "en" : "Discount 3 Total",
+    "en" : "Discount 4 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount4"
   }, {
     "id" : "money.discount5Total",
     "column" : "discount5Total",
     "ar" : "إجمالي خصم 5",
-    "en" : "Discount 4 Total",
+    "en" : "Discount 5 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount5"
   }, {
     "id" : "money.discount6Total",
     "column" : "discount6Total",
     "ar" : "إجمالي خصم 6",
-    "en" : "Discount 5 Total",
+    "en" : "Discount 6 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount6"
   }, {
     "id" : "money.discount7Total",
     "column" : "discount7Total",
     "ar" : "إجمالي خصم 7",
-    "en" : "Discount 6 Total",
+    "en" : "Discount 7 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount7"
   }, {
     "id" : "money.discount8Total",
     "column" : "discount8Total",
     "ar" : "إجمالي خصم 8",
-    "en" : "Discount 7 Total",
+    "en" : "Discount 8 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount8"
   }, {
@@ -1355,57 +1355,57 @@
   }, {
     "id" : "rspMoney.discount1Total",
     "column" : "rspDiscount1Total",
-    "ar" : "إجمالي الخصم",
-    "en" : "Discount Total",
+    "ar" : "إجمالي خصم 1",
+    "en" : "Discount 1 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount1"
   }, {
     "id" : "rspMoney.discount2Total",
     "column" : "rspDiscount2Total",
     "ar" : "إجمالي خصم 2",
-    "en" : "Discount 1 Total",
+    "en" : "Discount 2 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount2"
   }, {
     "id" : "rspMoney.discount3Total",
     "column" : "rspDiscount3Total",
     "ar" : "إجمالي خصم 3",
-    "en" : "Discount 2 Total",
+    "en" : "Discount 3 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount3"
   }, {
     "id" : "rspMoney.discount4Total",
     "column" : "rspDiscount4Total",
     "ar" : "إجمالي خصم 4",
-    "en" : "Discount 3 Total",
+    "en" : "Discount 4 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount4"
   }, {
     "id" : "rspMoney.discount5Total",
     "column" : "rspDiscount5Total",
     "ar" : "إجمالي خصم 5",
-    "en" : "Discount 4 Total",
+    "en" : "Discount 5 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount5"
   }, {
     "id" : "rspMoney.discount6Total",
     "column" : "rspDiscount6Total",
     "ar" : "إجمالي خصم 6",
-    "en" : "Discount 5 Total",
+    "en" : "Discount 6 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount6"
   }, {
     "id" : "rspMoney.discount7Total",
     "column" : "rspDiscount7Total",
     "ar" : "إجمالي خصم 7",
-    "en" : "Discount 6 Total",
+    "en" : "Discount 7 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount7"
   }, {
     "id" : "rspMoney.discount8Total",
     "column" : "rspDiscount8Total",
     "ar" : "إجمالي خصم 8",
-    "en" : "Discount 7 Total",
+    "en" : "Discount 8 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount8"
   }, {
@@ -1678,57 +1678,57 @@
   }, {
     "id" : "spMoney.discount1Total",
     "column" : "spDiscount1Total",
-    "ar" : "إجمالي الخصم",
-    "en" : "Discount Total",
+    "ar" : "إجمالي خصم 1",
+    "en" : "Discount 1 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount1"
   }, {
     "id" : "spMoney.discount2Total",
     "column" : "spDiscount2Total",
     "ar" : "إجمالي خصم 2",
-    "en" : "Discount 1 Total",
+    "en" : "Discount 2 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount2"
   }, {
     "id" : "spMoney.discount3Total",
     "column" : "spDiscount3Total",
     "ar" : "إجمالي خصم 3",
-    "en" : "Discount 2 Total",
+    "en" : "Discount 3 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount3"
   }, {
     "id" : "spMoney.discount4Total",
     "column" : "spDiscount4Total",
     "ar" : "إجمالي خصم 4",
-    "en" : "Discount 3 Total",
+    "en" : "Discount 4 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount4"
   }, {
     "id" : "spMoney.discount5Total",
     "column" : "spDiscount5Total",
     "ar" : "إجمالي خصم 5",
-    "en" : "Discount 4 Total",
+    "en" : "Discount 5 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount5"
   }, {
     "id" : "spMoney.discount6Total",
     "column" : "spDiscount6Total",
     "ar" : "إجمالي خصم 6",
-    "en" : "Discount 5 Total",
+    "en" : "Discount 6 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount6"
   }, {
     "id" : "spMoney.discount7Total",
     "column" : "spDiscount7Total",
     "ar" : "إجمالي خصم 7",
-    "en" : "Discount 6 Total",
+    "en" : "Discount 7 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount7"
   }, {
     "id" : "spMoney.discount8Total",
     "column" : "spDiscount8Total",
     "ar" : "إجمالي خصم 8",
-    "en" : "Discount 7 Total",
+    "en" : "Discount 8 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount8"
   }, {
@@ -1975,57 +1975,57 @@
   }, {
     "id" : "srvMoney.discount1Total",
     "column" : "srvDiscount1Total",
-    "ar" : "إجمالي الخصم",
-    "en" : "Discount Total",
+    "ar" : "إجمالي خصم 1",
+    "en" : "Discount 1 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount1"
   }, {
     "id" : "srvMoney.discount2Total",
     "column" : "srvDiscount2Total",
     "ar" : "إجمالي خصم 2",
-    "en" : "Discount 1 Total",
+    "en" : "Discount 2 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount2"
   }, {
     "id" : "srvMoney.discount3Total",
     "column" : "srvDiscount3Total",
     "ar" : "إجمالي خصم 3",
-    "en" : "Discount 2 Total",
+    "en" : "Discount 3 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount3"
   }, {
     "id" : "srvMoney.discount4Total",
     "column" : "srvDiscount4Total",
     "ar" : "إجمالي خصم 4",
-    "en" : "Discount 3 Total",
+    "en" : "Discount 4 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount4"
   }, {
     "id" : "srvMoney.discount5Total",
     "column" : "srvDiscount5Total",
     "ar" : "إجمالي خصم 5",
-    "en" : "Discount 4 Total",
+    "en" : "Discount 5 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount5"
   }, {
     "id" : "srvMoney.discount6Total",
     "column" : "srvDiscount6Total",
     "ar" : "إجمالي خصم 6",
-    "en" : "Discount 5 Total",
+    "en" : "Discount 6 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount6"
   }, {
     "id" : "srvMoney.discount7Total",
     "column" : "srvDiscount7Total",
     "ar" : "إجمالي خصم 7",
-    "en" : "Discount 6 Total",
+    "en" : "Discount 7 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount7"
   }, {
     "id" : "srvMoney.discount8Total",
     "column" : "srvDiscount8Total",
     "ar" : "إجمالي خصم 8",
-    "en" : "Discount 7 Total",
+    "en" : "Discount 8 Total",
     "type" : "Decimal",
     "feature" : "additionalDiscount8"
   }, {

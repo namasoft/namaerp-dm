@@ -11,13 +11,13 @@
     "id" : "altCode",
     "column" : "altCode",
     "ar" : "الرمز الإنجليزي",
-    "en" : "Arabic Symbol",
+    "en" : "English Symbol",
     "type" : "Text"
   }, {
     "id" : "code",
     "column" : "code",
     "ar" : "الرمز العربي",
-    "en" : "English Symbol",
+    "en" : "Arabic Symbol",
     "type" : "Text"
   }, {
     "id" : "colorCode",

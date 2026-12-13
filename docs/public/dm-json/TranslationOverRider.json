@@ -328,6 +328,24 @@
     "en" : "Name2",
     "type" : "Text"
   }, {
+    "id" : "name3",
+    "column" : "name3",
+    "ar" : "الاسم 3",
+    "en" : "Name 3",
+    "type" : "Text"
+  }, {
+    "id" : "name4",
+    "column" : "name4",
+    "ar" : "الاسم 4",
+    "en" : "Name 4",
+    "type" : "Text"
+  }, {
+    "id" : "name5",
+    "column" : "name5",
+    "ar" : "الاسم 5",
+    "en" : "Name 5",
+    "type" : "Text"
+  }, {
     "id" : "parentCode",
     "column" : "parentCode",
     "type" : "Text"
@@ -518,6 +536,42 @@
       "id" : "translations.id",
       "column" : "id",
       "type" : "ID"
+    }, {
+      "id" : "translations.lang3",
+      "column" : "lang3",
+      "ar" : "اللغة 3",
+      "en" : "Language 3",
+      "type" : "Text"
+    }, {
+      "id" : "translations.lang4",
+      "column" : "lang4",
+      "ar" : "اللغة 4",
+      "en" : "Language 4",
+      "type" : "Text"
+    }, {
+      "id" : "translations.lang5",
+      "column" : "lang5",
+      "ar" : "اللغة 5",
+      "en" : "Language 5",
+      "type" : "Text"
+    }, {
+      "id" : "translations.lang6",
+      "column" : "lang6",
+      "ar" : "اللغة 6",
+      "en" : "Language 6",
+      "type" : "Text"
+    }, {
+      "id" : "translations.lang7",
+      "column" : "lang7",
+      "ar" : "اللغة 7",
+      "en" : "Language 7",
+      "type" : "Text"
+    }, {
+      "id" : "translations.lang8",
+      "column" : "lang8",
+      "ar" : "اللغة 8",
+      "en" : "Language 8",
+      "type" : "Text"
     }, {
       "id" : "translations.lineID",
       "column" : "lineID",

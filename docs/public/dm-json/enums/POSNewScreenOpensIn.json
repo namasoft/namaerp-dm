@@ -1,0 +1,12 @@
+{
+  "enum" : "POSNewScreenOpensIn",
+  "values" : [ {
+    "id" : "DesktopApp",
+    "ar" : "تطبيق سطح المكتب",
+    "en" : "Desktop App"
+  }, {
+    "id" : "WebBrowser",
+    "ar" : "متصفح الإنترنت",
+    "en" : "Web Browser"
+  } ]
+}

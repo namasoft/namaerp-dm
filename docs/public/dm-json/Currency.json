@@ -11,7 +11,7 @@
     "id" : "altCode",
     "column" : "altCode",
     "ar" : "الرمز الإنجليزي",
-    "en" : "Arabic Symbol",
+    "en" : "English Symbol",
     "type" : "Text"
   }, {
     "id" : "analysisSet",
@@ -43,7 +43,7 @@
     "id" : "code",
     "column" : "code",
     "ar" : "الرمز العربي",
-    "en" : "English Symbol",
+    "en" : "Arabic Symbol",
     "type" : "Text"
   }, {
     "id" : "colorCode",
@@ -368,6 +368,24 @@
     "column" : "name2",
     "ar" : "الاسم الإنجليزي",
     "en" : "Name2",
+    "type" : "Text"
+  }, {
+    "id" : "name3",
+    "column" : "name3",
+    "ar" : "الاسم 3",
+    "en" : "Name 3",
+    "type" : "Text"
+  }, {
+    "id" : "name4",
+    "column" : "name4",
+    "ar" : "الاسم 4",
+    "en" : "Name 4",
+    "type" : "Text"
+  }, {
+    "id" : "name5",
+    "column" : "name5",
+    "ar" : "الاسم 5",
+    "en" : "Name 5",
     "type" : "Text"
   }, {
     "id" : "parentCode",

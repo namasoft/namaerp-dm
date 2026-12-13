@@ -213,6 +213,13 @@
     "en" : "Entity Type",
     "type" : "EntityType"
   }, {
+    "id" : "evaluationElementKind",
+    "column" : "evaluationElementKind",
+    "ar" : "نوع العنصر",
+    "en" : "Element Kind",
+    "type" : "Enum",
+    "enum" : "EvaluationElementKind"
+  }, {
     "id" : "externalEvalRate",
     "column" : "externalEvalRate",
     "ar" : "نقاط العنصر",
@@ -358,6 +365,24 @@
     "column" : "name2",
     "ar" : "الاسم الإنجليزي",
     "en" : "Name2",
+    "type" : "Text"
+  }, {
+    "id" : "name3",
+    "column" : "name3",
+    "ar" : "الاسم 3",
+    "en" : "Name 3",
+    "type" : "Text"
+  }, {
+    "id" : "name4",
+    "column" : "name4",
+    "ar" : "الاسم 4",
+    "en" : "Name 4",
+    "type" : "Text"
+  }, {
+    "id" : "name5",
+    "column" : "name5",
+    "ar" : "الاسم 5",
+    "en" : "Name 5",
     "type" : "Text"
   }, {
     "id" : "parentCode",

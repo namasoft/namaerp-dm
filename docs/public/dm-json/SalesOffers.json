@@ -359,6 +359,12 @@
     "en" : "From Date",
     "type" : "Date"
   }, {
+    "id" : "fromDateStartTime",
+    "column" : "fromDateStartTime",
+    "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+    "en" : "Start Time (First Day Only)",
+    "type" : "Time"
+  }, {
     "id" : "fromTime",
     "column" : "fromTime",
     "ar" : "من وقت",
@@ -488,6 +494,24 @@
     "column" : "name2",
     "ar" : "الاسم الإنجليزي",
     "en" : "Name2",
+    "type" : "Text"
+  }, {
+    "id" : "name3",
+    "column" : "name3",
+    "ar" : "الاسم 3",
+    "en" : "Name 3",
+    "type" : "Text"
+  }, {
+    "id" : "name4",
+    "column" : "name4",
+    "ar" : "الاسم 4",
+    "en" : "Name 4",
+    "type" : "Text"
+  }, {
+    "id" : "name5",
+    "column" : "name5",
+    "ar" : "الاسم 5",
+    "en" : "Name 5",
     "type" : "Text"
   }, {
     "id" : "parentCode",
@@ -823,6 +847,12 @@
     "en" : "To Date",
     "type" : "Date"
   }, {
+    "id" : "toDateEndTime",
+    "column" : "toDateEndTime",
+    "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+    "en" : "End Time (Last Day Only)",
+    "type" : "Time"
+  }, {
     "id" : "toTime",
     "column" : "toTime",
     "ar" : "إلى وقت",
@@ -973,6 +1003,12 @@
       "en" : "From Date",
       "type" : "Date"
     }, {
+      "id" : "coupons.fromDateStartTime",
+      "column" : "fromDateStartTime",
+      "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+      "en" : "Start Time (First Day Only)",
+      "type" : "Time"
+    }, {
       "id" : "coupons.fromTime",
       "column" : "fromTime",
       "ar" : "من وقت",
@@ -1025,6 +1061,12 @@
       "ar" : "إلى تاريخ",
       "en" : "To Date",
       "type" : "Date"
+    }, {
+      "id" : "coupons.toDateEndTime",
+      "column" : "toDateEndTime",
+      "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+      "en" : "End Time (Last Day Only)",
+      "type" : "Time"
     }, {
       "id" : "coupons.toTime",
       "column" : "toTime",

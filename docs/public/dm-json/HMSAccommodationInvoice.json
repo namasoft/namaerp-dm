@@ -837,14 +837,14 @@
   }, {
     "id" : "pricesTotal.discount1Total",
     "column" : "discount1Total",
-    "ar" : "إجمالي الخصم",
-    "en" : "Discount Total",
+    "ar" : "إجمالي خصم 1",
+    "en" : "Discount 1 Total",
     "type" : "Decimal"
   }, {
     "id" : "pricesTotal.discount2Total",
     "column" : "discount2Total",
     "ar" : "إجمالي خصم 2",
-    "en" : "Discount 1 Total",
+    "en" : "Discount 2 Total",
     "type" : "Decimal"
   }, {
     "id" : "pricesTotal.insuranceDueAmountTotal",
@@ -1004,14 +1004,14 @@
   }, {
     "id" : "servicesTotal.discount1Total",
     "column" : "servDiscount1Total",
-    "ar" : "إجمالي الخصم",
-    "en" : "Discount Total",
+    "ar" : "إجمالي خصم 1",
+    "en" : "Discount 1 Total",
     "type" : "Decimal"
   }, {
     "id" : "servicesTotal.discount2Total",
     "column" : "servDiscount2Total",
     "ar" : "إجمالي خصم 2",
-    "en" : "Discount 1 Total",
+    "en" : "Discount 2 Total",
     "type" : "Decimal"
   }, {
     "id" : "servicesTotal.insuranceDueAmountTotal",
@@ -1094,14 +1094,14 @@
   }, {
     "id" : "suppliesTotal.discount1Total",
     "column" : "supDiscount1Total",
-    "ar" : "إجمالي الخصم",
-    "en" : "Discount Total",
+    "ar" : "إجمالي خصم 1",
+    "en" : "Discount 1 Total",
     "type" : "Decimal"
   }, {
     "id" : "suppliesTotal.discount2Total",
     "column" : "supDiscount2Total",
     "ar" : "إجمالي خصم 2",
-    "en" : "Discount 1 Total",
+    "en" : "Discount 2 Total",
     "type" : "Decimal"
   }, {
     "id" : "suppliesTotal.insuranceDueAmountTotal",

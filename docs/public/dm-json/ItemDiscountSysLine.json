@@ -172,6 +172,12 @@
     "en" : "From Date",
     "type" : "Date"
   }, {
+    "id" : "fromDateStartTime",
+    "column" : "fromDateStartTime",
+    "ar" : "وقت البدء (تعمل مع أول يوم فقط)",
+    "en" : "Start Time (First Day Only)",
+    "type" : "Time"
+  }, {
     "id" : "fromLotId",
     "column" : "fromLotId",
     "ar" : "من شحنة",
@@ -555,6 +561,12 @@
     "ar" : "إلى تاريخ",
     "en" : "To Date",
     "type" : "Date"
+  }, {
+    "id" : "toDateEndTime",
+    "column" : "toDateEndTime",
+    "ar" : "وقت الانتهاء (تعمل مع آخر يوم فقط)",
+    "en" : "End Time (Last Day Only)",
+    "type" : "Time"
   }, {
     "id" : "toLotId",
     "column" : "toLotId",

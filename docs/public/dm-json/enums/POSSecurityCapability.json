@@ -388,5 +388,9 @@
     "id" : "CanShowCustomerUnusedCoupons",
     "ar" : "إمكانية عرض قسائم العميل غير المستخدمة",
     "en" : "Can Show Customer Unused Coupons"
+  }, {
+    "id" : "CanOpenNewPOSScreen",
+    "ar" : "إمكانية فتح شاشة نقاط البيع الجديدة",
+    "en" : "Can Open New POS Screen"
   } ]
 }

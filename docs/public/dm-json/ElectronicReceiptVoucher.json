@@ -437,7 +437,7 @@
     "id" : "invoicesRemaining",
     "column" : "invoicesRemaining",
     "ar" : " القيمة المتبقية",
-    "en" : " @invoicesRemaining",
+    "en" : " Remaining Value",
     "type" : "Decimal"
   }, {
     "id" : "invoicesTotal",

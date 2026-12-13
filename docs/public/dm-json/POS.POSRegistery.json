@@ -404,6 +404,18 @@
     "en" : "Name2",
     "type" : "Text"
   }, {
+    "id" : "newPOSScreenBrowser",
+    "column" : "newPOSScreenBrowser",
+    "ar" : "متصفح الشاشة الجديدة",
+    "en" : "New Screen Browser",
+    "type" : "Text"
+  }, {
+    "id" : "newPOSScreenOpensIn",
+    "column" : "newPOSScreenOpensIn",
+    "ar" : "فتح الشاشة الجديدة في",
+    "en" : "New Screen Opens In",
+    "type" : "Text"
+  }, {
     "id" : "openDrawerCmd",
     "column" : "openDrawerCmd",
     "ar" : "أمر فتح الدرج",
