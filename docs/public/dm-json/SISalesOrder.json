@@ -124,6 +124,12 @@
     "en" : "Boolean 5",
     "type" : "Boolean"
   }, {
+    "id" : "bankFinancingDownPayment",
+    "column" : "bankFinancingDownPayment",
+    "ar" : "الدفعة المقدمة للتمويل البنكي",
+    "en" : "Bank Financing Down Payment",
+    "type" : "Decimal"
+  }, {
     "id" : "bankPrice",
     "column" : "bankPrice",
     "ar" : "سعر البنك",
@@ -506,10 +512,48 @@
     "column" : "department_id",
     "type" : "ID"
   }, {
+    "id" : "depositAdminFeesAmount",
+    "column" : "depositAdminFeesAmount",
+    "ar" : "مبلغ المصاريف الإدارية للوديعة",
+    "en" : "Deposit Administrative Fees Amount",
+    "type" : "Decimal"
+  }, {
+    "id" : "depositAdminFeesType",
+    "column" : "depositAdminFeesType",
+    "ar" : "نوع المصاريف الإدارية للوديعة",
+    "en" : "Deposit Administrative Fees Type",
+    "type" : "Enum",
+    "enum" : "ValueType"
+  }, {
+    "id" : "depositAdminFeesValue",
+    "column" : "depositAdminFeesValue",
+    "ar" : "قيمة المصاريف الإدارية للوديعة",
+    "en" : "Deposit Administrative Fees Value",
+    "type" : "Decimal"
+  }, {
     "id" : "depositCertificateValue",
     "column" : "depositCertificateValue",
     "ar" : "قيمة شهادة الوديعة",
     "en" : "Deposit Certificate Value",
+    "type" : "Decimal"
+  }, {
+    "id" : "depositDownPayment",
+    "column" : "depositDownPayment",
+    "ar" : "الدفعة المقدمة للوديعة",
+    "en" : "Deposit Down Payment",
+    "type" : "Decimal"
+  }, {
+    "id" : "depositFinancingType",
+    "column" : "depositFinancingType",
+    "ar" : "نوع قيمة تمويل الوديعة",
+    "en" : "Deposit Financing Type",
+    "type" : "Enum",
+    "enum" : "ValueType"
+  }, {
+    "id" : "depositFinancingTypeValue",
+    "column" : "depositFinancingTypeValue",
+    "ar" : "نسبة / قيمة تمويل الوديعة",
+    "en" : "Deposit Financing Percentage / Value",
     "type" : "Decimal"
   }, {
     "id" : "depositFinancingValue",
@@ -1395,6 +1439,12 @@
     "en" : "Other Administrative Fees",
     "type" : "Decimal"
   }, {
+    "id" : "otherDepositAdminFees",
+    "column" : "otherDepositAdminFees",
+    "ar" : "مصاريف إدارية أخرى للوديعة",
+    "en" : "Other Deposit Administrative Fees",
+    "type" : "Decimal"
+  }, {
     "id" : "parentCode",
     "column" : "parentCode",
     "type" : "Text"
@@ -1632,6 +1682,18 @@
     "type" : "Reference",
     "refTo" : "Employee",
     "refPath" : "/modules/basic/Employee.html"
+  }, {
+    "id" : "salesmanIncentiveCommission",
+    "column" : "salesmanIncentiveCommission",
+    "ar" : "عمولة حافز البياع",
+    "en" : "Salesman Incentive Commission",
+    "type" : "Decimal"
+  }, {
+    "id" : "salesmanIncentivePercentage",
+    "column" : "salesmanIncentivePercentage",
+    "ar" : "نسبة حافز البياع",
+    "en" : "Salesman Incentive Percentage",
+    "type" : "Decimal"
   }, {
     "id" : "sameShipingAddress",
     "column" : "sameShipingAddress",

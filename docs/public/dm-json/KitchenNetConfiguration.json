@@ -287,6 +287,12 @@
     "en" : "Entity Type",
     "type" : "EntityType"
   }, {
+    "id" : "fieldsComputedWhenAddingNewCustomer",
+    "column" : "fieldsComputedWhenAddingNewCustomer",
+    "ar" : "الحقول المحسوبة عند اضافة عميل جديد من التطبيق",
+    "en" : "Fields Computed When Adding A New Customer from app",
+    "type" : "BigText"
+  }, {
     "id" : "firstAuthor",
     "column" : "firstAuthor_id",
     "ar" : "منشئ السجل",
