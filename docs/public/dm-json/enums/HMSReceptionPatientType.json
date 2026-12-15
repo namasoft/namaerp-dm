@@ -1,0 +1,12 @@
+{
+  "enum" : "HMSReceptionPatientType",
+  "values" : [ {
+    "id" : "HospitalAffiliated",
+    "ar" : "تابع للمستشفى",
+    "en" : "Hospital Affiliated"
+  }, {
+    "id" : "DoctorAffiliated",
+    "ar" : "تابع لطبيب",
+    "en" : "Doctor Affiliated"
+  } ]
+}

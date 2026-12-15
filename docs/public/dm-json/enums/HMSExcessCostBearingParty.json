@@ -1,0 +1,16 @@
+{
+  "enum" : "HMSExcessCostBearingParty",
+  "values" : [ {
+    "id" : "Patient",
+    "ar" : "المريض",
+    "en" : "Patient"
+  }, {
+    "id" : "InsuranceCompany",
+    "ar" : "شركة تأمين",
+    "en" : "Insurance Company"
+  }, {
+    "id" : "SharedBetweenPatientAndInsurance",
+    "ar" : "مشاركة بين المريض وجهة التأمين",
+    "en" : "Shared Between Patient And Insurance"
+  } ]
+}

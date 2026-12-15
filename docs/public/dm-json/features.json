@@ -9374,6 +9374,12 @@
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.specificDimensions.inactivePerc"
     }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.activePerc"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.inactivePerc"
+    }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.specificDimensions.activePerc"
     }, {
@@ -44252,6 +44258,9 @@
       "entity" : "HMSPatientHealthStatus",
       "field" : "issueDate"
     }, {
+      "entity" : "HMSPatientReception",
+      "field" : "issueDate"
+    }, {
       "entity" : "HMSPharmacyInvoice",
       "field" : "issueDate"
     }, {
@@ -44292,6 +44301,9 @@
       "field" : "issueDate"
     }, {
       "entity" : "HMSSurgeryPackageInvoice",
+      "field" : "issueDate"
+    }, {
+      "entity" : "HMSSurgeryRecord",
       "field" : "issueDate"
     }, {
       "entity" : "HMSSurgeryReq",
@@ -49177,6 +49189,15 @@
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.quantity.quantity.secondQty.uom"
     }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.baseQty.uom"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.quantity.primeQty.uom"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.quantity.secondQty.uom"
+    }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.quantity.baseQty.uom"
     }, {
@@ -53215,6 +53236,9 @@
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.retestDate"
     }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.retestDate"
+    }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.retestDate"
     }, {
@@ -54702,6 +54726,15 @@
     }, {
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.specificDimensions.lotId"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.expiryDate"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.productionDate"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.lotId"
     }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.expiryDate"
@@ -57985,6 +58018,27 @@
     }, {
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.specificDimensions.measures"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.calculationFormula"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.measureQty"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.measures.clippedLength1"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.measures.length"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.measures.text"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.measures.width"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.measures"
     }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.calculationFormula"
@@ -63291,6 +63345,9 @@
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.specificDimensions.box"
     }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.box"
+    }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.specificDimensions.box"
     }, {
@@ -64631,6 +64688,12 @@
     }, {
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.specificDimensions.revisionId"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.revisionName"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.revisionId"
     }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.revisionName"
@@ -85995,6 +86058,9 @@
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.quantity.quantity.secondQty.value"
     }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.quantity.secondQty.value"
+    }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.quantity.quantity.secondQty.value"
     }, {
@@ -87366,6 +87432,12 @@
     }, {
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.warrantyCode"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.serialNumber"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.warrantyCode"
     }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.specificDimensions.serialNumber"
@@ -89817,6 +89889,21 @@
     }, {
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.theSize"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.colorName"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.sizeName"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.color"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.size"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.theSize"
     }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.colorName"
@@ -93225,6 +93312,9 @@
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.specificDimensions.subItem"
     }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.subItem"
+    }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.specificDimensions.subItem"
     }, {
@@ -94230,6 +94320,9 @@
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.quantity.measures.height"
     }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.quantity.measures.height"
+    }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.quantity.measures.height"
     }, {
@@ -95150,6 +95243,9 @@
     }, {
       "entity" : "HMSSurgeryInvoice",
       "field" : "details.specificDimensions.secondSerial"
+    }, {
+      "entity" : "HMSSurgeryRecord",
+      "field" : "supplyLines.specificDimensions.secondSerial"
     }, {
       "entity" : "HMSSurgeryType",
       "field" : "details.specificDimensions.secondSerial"

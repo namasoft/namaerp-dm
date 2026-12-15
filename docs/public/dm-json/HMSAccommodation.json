@@ -1493,5 +1493,75 @@
     "id" : "viewCapabilityId",
     "column" : "viewCapability_id",
     "type" : "ID"
+  } ],
+  "details" : [ {
+    "id" : "medicineLines",
+    "table" : "HMSAccommodationMedicineLine",
+    "joinColumn" : "hMSAccommodation_id",
+    "ar" : "الأدوية والمستلزمات الطبية",
+    "en" : "Medicines And Medical Supplies",
+    "fields" : [ {
+      "id" : "medicineLines.dosage",
+      "column" : "dosage",
+      "ar" : "الجرعة",
+      "en" : "Dosage",
+      "type" : "Text"
+    }, {
+      "id" : "medicineLines.id",
+      "column" : "id",
+      "type" : "ID"
+    }, {
+      "id" : "medicineLines.issueTime",
+      "column" : "issueTime",
+      "ar" : "وقت الصرف",
+      "en" : "Issue Time",
+      "type" : "DateAndTime"
+    }, {
+      "id" : "medicineLines.issued",
+      "column" : "issued",
+      "ar" : "تم صرفه",
+      "en" : "Issued",
+      "type" : "Boolean"
+    }, {
+      "id" : "medicineLines.item",
+      "column" : "item_id",
+      "ar" : "الصنف",
+      "en" : "Item",
+      "type" : "Reference",
+      "refTo" : "InvItem",
+      "refPath" : "/modules/supplychain/InvItem.html"
+    }, {
+      "id" : "medicineLines.lineNumber",
+      "column" : "lineNumber",
+      "type" : "Integer"
+    }, {
+      "id" : "medicineLines.quantity",
+      "column" : "quantity",
+      "ar" : "الكمية",
+      "en" : "Quantity",
+      "type" : "Decimal"
+    }, {
+      "id" : "medicineLines.remarks",
+      "column" : "remarks",
+      "ar" : "ملاحظات",
+      "en" : "Description",
+      "type" : "BigText"
+    }, {
+      "id" : "medicineLines.surgeryRecord",
+      "column" : "surgeryRecord_id",
+      "ar" : "سجل إجراء عملية",
+      "en" : "Surgery Record",
+      "type" : "Reference",
+      "refTo" : "HMSSurgeryRecord",
+      "refPath" : "/modules/hms/HMSSurgeryRecord.html"
+    }, {
+      "id" : "medicineLines.uom",
+      "column" : "uom_id",
+      "ar" : "الوحدة",
+      "en" : "Unit",
+      "type" : "Reference",
+      "refTo" : "UOM",
+      "refPath" : "/modules/supplychain/UOM.html"
+    } ]
   } ]
 }

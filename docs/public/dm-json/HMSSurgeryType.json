@@ -8,6 +8,18 @@
   "enPlural" : "Surgery Types",
   "page" : "https://dm.namasoft.com/modules/hms/HMSSurgeryType.html",
   "fields" : [ {
+    "id" : "accommodationDaysAfterSurgery",
+    "column" : "accommodationDaysAfterSurgery",
+    "ar" : "أيام الإقامة بعد العملية",
+    "en" : "Accommodation Days After Surgery",
+    "type" : "Integer"
+  }, {
+    "id" : "accommodationDaysBeforeSurgery",
+    "column" : "accommodationDaysBeforeSurgery",
+    "ar" : "أيام الإقامة قبل العملية",
+    "en" : "Accommodation Days Before Surgery",
+    "type" : "Integer"
+  }, {
     "id" : "analysisSet",
     "column" : "analysisSet_id",
     "ar" : "المجموعة التحليلية",
@@ -846,6 +858,13 @@
       "en" : "Empty Weight",
       "type" : "Decimal"
     }, {
+      "id" : "details.excessCostBearingParty",
+      "column" : "excessCostBearingParty",
+      "ar" : "الطرف المتحمل للتكلفة الزائدة",
+      "en" : "Excess Cost Bearing Party",
+      "type" : "Enum",
+      "enum" : "HMSExcessCostBearingParty"
+    }, {
       "id" : "details.expiryDate",
       "column" : "expiryDate",
       "ar" : "تواريخ الصلاحية | الانتهاء",
@@ -943,6 +962,18 @@
       "column" : "masterRowId",
       "type" : "ID"
     }, {
+      "id" : "details.maxCost",
+      "column" : "maxCost",
+      "ar" : "الحد الأقصى للتكلفة",
+      "en" : "Max Cost",
+      "type" : "Decimal"
+    }, {
+      "id" : "details.maxQuantity",
+      "column" : "maxQuantity",
+      "ar" : "أقصى كمية",
+      "en" : "Max Quantity",
+      "type" : "Decimal"
+    }, {
       "id" : "details.medicalSpecialty",
       "column" : "medicalSpecialty_id",
       "ar" : "التخصص الطبي",
@@ -950,6 +981,13 @@
       "type" : "Reference",
       "refTo" : "HMSMedicalSpecialty",
       "refPath" : "/modules/hms/HMSMedicalSpecialty.html"
+    }, {
+      "id" : "details.medicineIssueLocation",
+      "column" : "medicineIssueLocation",
+      "ar" : "مكان صرف الدواء",
+      "en" : "Medicine Issue Location",
+      "type" : "Enum",
+      "enum" : "HMSMedicineIssueLocation"
     }, {
       "id" : "details.n1",
       "column" : "n1",

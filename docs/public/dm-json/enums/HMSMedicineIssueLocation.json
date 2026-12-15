@@ -1,0 +1,12 @@
+{
+  "enum" : "HMSMedicineIssueLocation",
+  "values" : [ {
+    "id" : "SurgeryRoom",
+    "ar" : "غرفة العمليات",
+    "en" : "Surgery Room"
+  }, {
+    "id" : "AccommodationRoom",
+    "ar" : "غرفة الإقامة",
+    "en" : "Accommodation Room"
+  } ]
+}

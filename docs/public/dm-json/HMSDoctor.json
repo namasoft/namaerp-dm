@@ -358,6 +358,12 @@
     "en" : "Entity Type",
     "type" : "EntityType"
   }, {
+    "id" : "externalDoctor",
+    "column" : "externalDoctor",
+    "ar" : "طبيب خارجي",
+    "en" : "External Doctor",
+    "type" : "Boolean"
+  }, {
     "id" : "firstAuthor",
     "column" : "firstAuthor_id",
     "ar" : "منشئ السجل",

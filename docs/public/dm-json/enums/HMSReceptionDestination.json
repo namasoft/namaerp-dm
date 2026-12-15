@@ -1,0 +1,20 @@
+{
+  "enum" : "HMSReceptionDestination",
+  "values" : [ {
+    "id" : "Clinics",
+    "ar" : "العيادات",
+    "en" : "Clinics"
+  }, {
+    "id" : "Surgeries",
+    "ar" : "العمليات الجراحية",
+    "en" : "Surgeries"
+  }, {
+    "id" : "LabTests",
+    "ar" : "التحاليل الطبية",
+    "en" : "Laboratory Tests"
+  }, {
+    "id" : "MedicalServices",
+    "ar" : "الخدمات الطبية",
+    "en" : "Medical Services"
+  } ]
+}

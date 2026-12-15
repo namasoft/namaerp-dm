@@ -997,6 +997,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [HMSPatientClass](https://dm.namasoft.com/dm-json/HMSPatientClass.json): Patient Classification / فئة مريض
 - [HMSPatientDiagnosis](https://dm.namasoft.com/dm-json/HMSPatientDiagnosis.json): Patient Diagnosis / سند تشخيص مريض
 - [HMSPatientHealthStatus](https://dm.namasoft.com/dm-json/HMSPatientHealthStatus.json): Patient Health Status / الحالة الصحية للمريض
+- [HMSPatientReception](https://dm.namasoft.com/dm-json/HMSPatientReception.json): Patient Reception / استقبال المريض
 - [HMSPharmacy](https://dm.namasoft.com/dm-json/HMSPharmacy.json): Pharmacy / صيدلية
 - [HMSPharmacyInvoice](https://dm.namasoft.com/dm-json/HMSPharmacyInvoice.json): Pharmacy Invoice / فاتورة صيدلية
 - [HMSPharmacyReturn](https://dm.namasoft.com/dm-json/HMSPharmacyReturn.json): Pharmacy Return / مردودات صيدليات
@@ -1026,6 +1027,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [HMSSurgeryInvoice](https://dm.namasoft.com/dm-json/HMSSurgeryInvoice.json): Surgery Invoice / فاتورة عملية جراحية
 - [HMSSurgeryPackage](https://dm.namasoft.com/dm-json/HMSSurgeryPackage.json): Surgery Package Deal / اتفاق عملية
 - [HMSSurgeryPackageInvoice](https://dm.namasoft.com/dm-json/HMSSurgeryPackageInvoice.json): Surgery Package Invoice / فاتورة اتفاق عملية
+- [HMSSurgeryRecord](https://dm.namasoft.com/dm-json/HMSSurgeryRecord.json): Surgery Record / سجل إجراء عملية
 - [HMSSurgeryReq](https://dm.namasoft.com/dm-json/HMSSurgeryReq.json): Surgery Request / طلب عملية جراحية
 - [HMSSurgeryReservation](https://dm.namasoft.com/dm-json/HMSSurgeryReservation.json): Surgery Reservation / حجز عملية جراحية
 - [HMSSurgeryType](https://dm.namasoft.com/dm-json/HMSSurgeryType.json): Surgery Type / نوع عملية جراحية

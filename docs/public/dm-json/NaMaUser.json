@@ -943,6 +943,12 @@
     "en" : "Prevent Access To Instant Chat",
     "type" : "Boolean"
   }, {
+    "id" : "settings.preventDashboardExport",
+    "column" : "preventDashboardExport",
+    "ar" : "منع تصدير اللوحات لأي صيغة",
+    "en" : "Prevent Dashboard Export",
+    "type" : "Boolean"
+  }, {
     "id" : "settings.preventEssLogin",
     "column" : "preventEssLogin",
     "ar" : "منع من الدخول إلى تطبيق (ESS)",

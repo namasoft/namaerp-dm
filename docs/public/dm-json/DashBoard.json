@@ -428,6 +428,12 @@
     "refTo" : "LargeData",
     "refPath" : "/modules/system-tables/LargeData.html"
   }, {
+    "id" : "preventDashboardExport",
+    "column" : "preventDashboardExport",
+    "ar" : "منع تصدير اللوحات لأي صيغة",
+    "en" : "Prevent Dashboard Export",
+    "type" : "Boolean"
+  }, {
     "id" : "preventUsage",
     "column" : "preventUsage",
     "ar" : "منع الاستعمال",

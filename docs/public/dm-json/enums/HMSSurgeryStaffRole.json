@@ -1,0 +1,28 @@
+{
+  "enum" : "HMSSurgeryStaffRole",
+  "values" : [ {
+    "id" : "Surgeon",
+    "ar" : "الجراح",
+    "en" : "Surgeon"
+  }, {
+    "id" : "AssistantSurgeon",
+    "ar" : "مساعد الجراح",
+    "en" : "Assistant Surgeon"
+  }, {
+    "id" : "Anesthesiologist",
+    "ar" : "طبيب التخدير",
+    "en" : "Anesthesiologist"
+  }, {
+    "id" : "Nurse",
+    "ar" : "ممرض",
+    "en" : "Nurse"
+  }, {
+    "id" : "Technician",
+    "ar" : "فني",
+    "en" : "Technician"
+  }, {
+    "id" : "Other",
+    "ar" : "أخرى",
+    "en" : "Other"
+  } ]
+}
