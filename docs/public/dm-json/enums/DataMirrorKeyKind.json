@@ -1,0 +1,16 @@
+{
+  "enum" : "DataMirrorKeyKind",
+  "values" : [ {
+    "id" : "NamaId",
+    "ar" : "معرف نما",
+    "en" : "Nama ID"
+  }, {
+    "id" : "Code",
+    "ar" : " الكود",
+    "en" : " Code"
+  }, {
+    "id" : "RegistryInteger",
+    "ar" : "رقم من سجل الأرقام",
+    "en" : "Integer From Id Registry"
+  } ]
+}

@@ -1,0 +1,35 @@
+{
+  "entity" : "DataMirrorIdRegistry",
+  "table" : "DataMirrorIdRegistry",
+  "module" : "system-tables",
+  "ar" : "سجل أرقام مرآة البيانات",
+  "arPlural" : "سجل أرقام مرآة البيانات",
+  "en" : "Data Mirror Id Registry",
+  "enPlural" : "Data Mirror Id Registry",
+  "page" : "https://dm.namasoft.com/modules/system-tables/DataMirrorIdRegistry.html",
+  "fields" : [ {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "integerId",
+    "column" : "integerId",
+    "ar" : "المعرف الرقمي",
+    "en" : "Integer ID",
+    "type" : "Long"
+  }, {
+    "id" : "mirrorTarget",
+    "column" : "mirrorTarget_id",
+    "ar" : "وجهة مرآة البيانات",
+    "en" : "Data Mirror Target",
+    "type" : "Reference",
+    "refTo" : "DataMirrorTarget",
+    "refPath" : "/modules/integrations/DataMirrorTarget.html"
+  }, {
+    "id" : "record",
+    "columns" : [ "recordActualCode", " recordCode", " recordEntityType", " recordId" ],
+    "ar" : "السجل",
+    "en" : "Record",
+    "type" : "Genericreference"
+  } ]
+}

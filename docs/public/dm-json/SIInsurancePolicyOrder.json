@@ -42,6 +42,14 @@
     "en" : "Branch ID",
     "type" : "ID"
   }, {
+    "id" : "broker",
+    "column" : "broker_id",
+    "ar" : "وسيط",
+    "en" : "Broker",
+    "type" : "Reference",
+    "refTo" : "Supplier",
+    "refPath" : "/modules/basic/Supplier.html"
+  }, {
     "id" : "cancelledBy",
     "column" : "cancelledBy_id",
     "ar" : "ألغي بواسطة",
@@ -248,6 +256,12 @@
     "type" : "Reference",
     "refTo" : "FiscalYear",
     "refPath" : "/modules/basic/FiscalYear.html"
+  }, {
+    "id" : "fromCreationDate",
+    "column" : "fromCreationDate",
+    "ar" : "من تاريخ إنشاء",
+    "en" : "From Creation Date",
+    "type" : "Date"
   }, {
     "id" : "fromDoc",
     "columns" : [ "fromDoc_ActualCode", " fromDoc_Code", " fromDoc_type", " fromDoc_id" ],
@@ -512,6 +526,12 @@
     "id" : "termConfigXml",
     "column" : "termConfigXml",
     "type" : "BigText"
+  }, {
+    "id" : "toCreationDate",
+    "column" : "toCreationDate",
+    "ar" : "إلى تاريخ إنشاء",
+    "en" : "To Creation Date",
+    "type" : "Date"
   }, {
     "id" : "totalValue",
     "column" : "totalValue",

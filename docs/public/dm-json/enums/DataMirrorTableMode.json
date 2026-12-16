@@ -1,0 +1,12 @@
+{
+  "enum" : "DataMirrorTableMode",
+  "values" : [ {
+    "id" : "Entity",
+    "ar" : "سجل",
+    "en" : "Entity"
+  }, {
+    "id" : "Query",
+    "ar" : "استعلام",
+    "en" : "Query"
+  } ]
+}

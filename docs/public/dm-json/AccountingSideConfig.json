@@ -765,5 +765,119 @@
     "id" : "viewCapabilityId",
     "column" : "viewCapability_id",
     "type" : "ID"
+  } ],
+  "details" : [ {
+    "id" : "appliesTo",
+    "table" : "AccSideConfigAppliesToLine",
+    "joinColumn" : "accountingSideConfig_id",
+    "ar" : "يطبق على",
+    "en" : "Applies To",
+    "fields" : [ {
+      "id" : "appliesTo.analysisSet",
+      "column" : "analysisSet_id",
+      "ar" : "المجموعة التحليلية",
+      "en" : "Analysis set",
+      "type" : "Reference",
+      "refTo" : "AnalysisSet",
+      "refPath" : "/modules/basic/AnalysisSet.html"
+    }, {
+      "id" : "appliesTo.applyWhenQuery",
+      "column" : "applyWhenQuery",
+      "ar" : "تطبيق عند التوافق مع الاستعلام",
+      "en" : "Apply When Query",
+      "type" : "BigText"
+    }, {
+      "id" : "appliesTo.book",
+      "column" : "book_id",
+      "ar" : "الدفتر",
+      "en" : "Book",
+      "type" : "Reference",
+      "refTo" : "DocumentBook",
+      "refPath" : "/modules/basic/DocumentBook.html"
+    }, {
+      "id" : "appliesTo.branch",
+      "column" : "branch_id",
+      "ar" : "الفرع",
+      "en" : "Branch",
+      "type" : "Reference",
+      "refTo" : "Branch",
+      "refPath" : "/modules/basic/Branch.html"
+    }, {
+      "id" : "appliesTo.criteria",
+      "column" : "criteria_id",
+      "ar" : "المعايير",
+      "en" : "Criteria",
+      "type" : "Reference",
+      "refTo" : "CriteriaDefinition",
+      "refPath" : "/modules/basic/CriteriaDefinition.html"
+    }, {
+      "id" : "appliesTo.department",
+      "column" : "department_id",
+      "ar" : "الإدارة",
+      "en" : "Department",
+      "type" : "Reference",
+      "refTo" : "Department",
+      "refPath" : "/modules/basic/Department.html"
+    }, {
+      "id" : "appliesTo.doNotApplyWhenQuery",
+      "column" : "doNotApplyWhenQuery",
+      "ar" : "منع التطبيق عند التوافق مع الاستعلام",
+      "en" : "Do Not Apply When Query",
+      "type" : "BigText"
+    }, {
+      "id" : "appliesTo.entityType",
+      "column" : "entityType",
+      "ar" : "النوع",
+      "en" : "Entity Type",
+      "type" : "EntityType"
+    }, {
+      "id" : "appliesTo.id",
+      "column" : "id",
+      "type" : "ID"
+    }, {
+      "id" : "appliesTo.legalEntity",
+      "column" : "legalEntity_id",
+      "ar" : "الشركة",
+      "en" : "Legal Entity",
+      "type" : "Reference",
+      "refTo" : "LegalEntity",
+      "refPath" : "/modules/basic/LegalEntity.html"
+    }, {
+      "id" : "appliesTo.lineNumber",
+      "column" : "lineNumber",
+      "type" : "Integer"
+    }, {
+      "id" : "appliesTo.reverseCriteria",
+      "column" : "reverseCriteria_id",
+      "ar" : "معايير عكسية",
+      "en" : "Reverse Criteria",
+      "type" : "Reference",
+      "refTo" : "CriteriaDefinition",
+      "refPath" : "/modules/basic/CriteriaDefinition.html"
+    }, {
+      "id" : "appliesTo.sector",
+      "column" : "sector_id",
+      "ar" : "القطاع",
+      "en" : "Sector",
+      "type" : "Reference",
+      "refTo" : "Sector",
+      "refPath" : "/modules/basic/Sector.html"
+    }, {
+      "id" : "appliesTo.sideConfig",
+      "column" : "sideConfig_id",
+      "ar" : "الجانب المحاسبي",
+      "en" : "Side Configuration",
+      "type" : "Reference",
+      "refTo" : "AccountingSideConfig",
+      "refPath" : "/modules/basic/AccountingSideConfig.html"
+    }, {
+      "id" : "appliesTo.term",
+      "column" : "term_id",
+      "ar" : "توجيه المستند",
+      "en" : "Term",
+      "type" : "Reference",
+      "refTo" : "DocumentTerm",
+      "refPath" : "/modules/basic/DocumentTerm.html"
+    } ]
   } ]
 }

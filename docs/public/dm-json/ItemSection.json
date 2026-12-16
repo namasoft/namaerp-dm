@@ -521,6 +521,12 @@
     "column" : "lockVersion",
     "type" : "Integer"
   }, {
+    "id" : "logoUrl",
+    "column" : "logoUrl",
+    "ar" : "رابط الشعار",
+    "en" : "Logo URL",
+    "type" : "Text"
+  }, {
     "id" : "mainFile",
     "column" : "mainFile_id",
     "type" : "Binary",
@@ -811,6 +817,12 @@
     "ar" : "فترة الركود",
     "en" : "Slow moving period",
     "type" : "Decimal"
+  }, {
+    "id" : "slug",
+    "column" : "slug",
+    "ar" : "الاسم في الرابط",
+    "en" : "Slug",
+    "type" : "Text"
   }, {
     "id" : "stockAgesPolicy",
     "column" : "stockAgesPolicy",

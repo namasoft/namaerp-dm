@@ -1262,6 +1262,11 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [TrainingCourse](https://dm.namasoft.com/dm-json/TrainingCourse.json): Training Course / دورة تدريبية
 - [TrainingPlan](https://dm.namasoft.com/dm-json/TrainingPlan.json): Training Plan / خطة تدريب
 
+## Integrations (integrations)
+
+- [DataMirrorTable](https://dm.namasoft.com/dm-json/DataMirrorTable.json): Data Mirror Table / جدول مرآة البيانات
+- [DataMirrorTarget](https://dm.namasoft.com/dm-json/DataMirrorTarget.json): Data Mirror Target / وجهة مرآة البيانات
+
 ## Integrations Ksa Estidamah Eltezam (integrations-ksa-estidamah-eltezam)
 
 - [EltezamCodeTable](https://dm.namasoft.com/dm-json/EltezamCodeTable.json): MCS Eltezam Code Table / جدول أكواد التزام
@@ -2123,6 +2128,9 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [DLVDeliveryStatusEventLine](https://dm.namasoft.com/dm-json/DLVDeliveryStatusEventLine.json): DLV Delivery Status Event Line
 - [DLVDeliveryTransaction](https://dm.namasoft.com/dm-json/DLVDeliveryTransaction.json): DLV Delivery Transaction
 - [DMSHistoryLine](https://dm.namasoft.com/dm-json/DMSHistoryLine.json): DMS History Line
+- [DataMirrorEntry](https://dm.namasoft.com/dm-json/DataMirrorEntry.json): Data Mirror Entry / قيد مرآة البيانات
+- [DataMirrorIdRegistry](https://dm.namasoft.com/dm-json/DataMirrorIdRegistry.json): Data Mirror Id Registry / سجل أرقام مرآة البيانات
+- [DataMirrorTableState](https://dm.namasoft.com/dm-json/DataMirrorTableState.json): Data Mirror Table State / حالة جدول مرآة البيانات
 - [DatabaseCleanerFailureEntry](https://dm.namasoft.com/dm-json/DatabaseCleanerFailureEntry.json): Database Cleaner Failure Entry
 - [DatanuumRequestLog](https://dm.namasoft.com/dm-json/DatanuumRequestLog.json): Datanuum Request Log
 - [DayTicketEntry](https://dm.namasoft.com/dm-json/DayTicketEntry.json): Day Ticket Entry

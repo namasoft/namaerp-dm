@@ -1,0 +1,48 @@
+{
+  "enum" : "DataMirrorConverter",
+  "values" : [ {
+    "id" : "Text",
+    "ar" : "نص",
+    "en" : "Text"
+  }, {
+    "id" : "Number",
+    "ar" : "رقم",
+    "en" : "Number"
+  }, {
+    "id" : "Boolean",
+    "ar" : "صواب أو خطأ",
+    "en" : "Boolean"
+  }, {
+    "id" : "Date",
+    "ar" : "تاريخ",
+    "en" : "Date"
+  }, {
+    "id" : "DateTime",
+    "ar" : "Date Time",
+    "en" : "Date Time"
+  }, {
+    "id" : "Bilingual",
+    "ar" : "ثنائي اللغة",
+    "en" : "Bilingual"
+  }, {
+    "id" : "Reference",
+    "ar" : "Reference",
+    "en" : "Reference"
+  }, {
+    "id" : "ReferenceList",
+    "ar" : "قائمة مراجع",
+    "en" : "Reference List"
+  }, {
+    "id" : "Details",
+    "ar" : "التفاصيل",
+    "en" : "Details"
+  }, {
+    "id" : "Template",
+    "ar" : "Template",
+    "en" : "Template"
+  }, {
+    "id" : "Groovy",
+    "ar" : "Groovy",
+    "en" : "Groovy"
+  } ]
+}

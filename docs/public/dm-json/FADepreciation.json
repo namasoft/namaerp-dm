@@ -745,6 +745,12 @@
     "ar" : "التفاصيل",
     "en" : "Details",
     "fields" : [ {
+      "id" : "details.additionalDepreciation",
+      "column" : "additionalDepreciation",
+      "ar" : "إهلاك إضافي",
+      "en" : "Additional Depreciation",
+      "type" : "Decimal"
+    }, {
       "id" : "details.dimensions.analysisSet",
       "column" : "dimensionsAnalysisSet_id",
       "ar" : "المجموعة التحليلية",

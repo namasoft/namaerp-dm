@@ -1,0 +1,53 @@
+{
+  "entity" : "DataMirrorTableState",
+  "table" : "DataMirrorTableState",
+  "module" : "system-tables",
+  "ar" : "حالة جدول مرآة البيانات",
+  "arPlural" : "حالة جدول مرآة البيانات",
+  "en" : "Data Mirror Table State",
+  "enPlural" : "Data Mirror Table State",
+  "page" : "https://dm.namasoft.com/modules/system-tables/DataMirrorTableState.html",
+  "fields" : [ {
+    "id" : "compareRequested",
+    "column" : "compareRequested",
+    "ar" : "مطلوب المقارنة",
+    "en" : "Compare Requested",
+    "type" : "Boolean"
+  }, {
+    "id" : "deletesConfirmed",
+    "column" : "deletesConfirmed",
+    "ar" : "تم تأكيد الحذف",
+    "en" : "Deletes Confirmed",
+    "type" : "Boolean"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "lastCompareResult",
+    "column" : "lastCompareResult",
+    "ar" : "نتيجة آخر مقارنة",
+    "en" : "Last Compare Result",
+    "type" : "BigText"
+  }, {
+    "id" : "lastCompareTime",
+    "column" : "lastCompareTime",
+    "ar" : "وقت آخر مقارنة",
+    "en" : "Last Compare Time",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "mirrorTable",
+    "column" : "mirrorTable_id",
+    "ar" : "جدول مرآة البيانات",
+    "en" : "Data Mirror Table",
+    "type" : "Reference",
+    "refTo" : "DataMirrorTable",
+    "refPath" : "/modules/integrations/DataMirrorTable.html"
+  }, {
+    "id" : "pendingDeleteCount",
+    "column" : "pendingDeleteCount",
+    "ar" : "حذف ينتظر التأكيد",
+    "en" : "Deletes Waiting Confirmation",
+    "type" : "Integer"
+  } ]
+}

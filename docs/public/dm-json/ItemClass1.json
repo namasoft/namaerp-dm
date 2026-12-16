@@ -530,6 +530,12 @@
     "column" : "sector_id",
     "type" : "ID"
   }, {
+    "id" : "slug",
+    "column" : "slug",
+    "ar" : "الاسم في الرابط",
+    "en" : "Slug",
+    "type" : "Text"
+  }, {
     "id" : "systemGeneratedCodePrefix",
     "column" : "systemGeneratedCodePrefix",
     "ar" : "System Generated Code Prefix",

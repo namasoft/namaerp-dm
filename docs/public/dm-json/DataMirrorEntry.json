@@ -1,0 +1,96 @@
+{
+  "entity" : "DataMirrorEntry",
+  "table" : "DataMirrorEntry",
+  "module" : "system-tables",
+  "ar" : "قيد مرآة البيانات",
+  "arPlural" : "قيود مرآة البيانات",
+  "en" : "Data Mirror Entry",
+  "enPlural" : "Data Mirror Entries",
+  "page" : "https://dm.namasoft.com/modules/system-tables/DataMirrorEntry.html",
+  "fields" : [ {
+    "id" : "errorDescription",
+    "column" : "errorDescription",
+    "ar" : "وصف الخطأ",
+    "en" : "Error Description",
+    "type" : "BigText"
+  }, {
+    "id" : "errorMessage",
+    "column" : "errorMessage",
+    "ar" : "رسالة الخطأ",
+    "en" : "Error Message",
+    "type" : "BigText"
+  }, {
+    "id" : "failedRequest",
+    "column" : "failedRequest",
+    "ar" : "الطلب الفاشل",
+    "en" : "Failed Request",
+    "type" : "BigText"
+  }, {
+    "id" : "failedResponse",
+    "column" : "failedResponse",
+    "ar" : "رد الطلب الفاشل",
+    "en" : "Failed Response",
+    "type" : "BigText"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "integerId",
+    "column" : "integerId",
+    "ar" : "المعرف الرقمي",
+    "en" : "Integer ID",
+    "type" : "Long"
+  }, {
+    "id" : "lastSendTime",
+    "column" : "lastSendTime",
+    "ar" : "وقت آخر إرسال",
+    "en" : "Last Send Time",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "lastSentHash",
+    "column" : "lastSentHash",
+    "ar" : "بصمة آخر صف مرسل",
+    "en" : "Last Sent Row Hash",
+    "type" : "Text"
+  }, {
+    "id" : "mirrorKey",
+    "column" : "mirrorKey",
+    "ar" : "قيمة المفتاح",
+    "en" : "Key Value",
+    "type" : "Text"
+  }, {
+    "id" : "mirrorTable",
+    "column" : "mirrorTable_id",
+    "ar" : "جدول مرآة البيانات",
+    "en" : "Data Mirror Table",
+    "type" : "Reference",
+    "refTo" : "DataMirrorTable",
+    "refPath" : "/modules/integrations/DataMirrorTable.html"
+  }, {
+    "id" : "nextTrialTime",
+    "column" : "nextTrialTime",
+    "ar" : "وقت المحاولة التالية",
+    "en" : "Next Trial Time",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "record",
+    "columns" : [ "recordActualCode", " recordCode", " recordEntityType", " recordId" ],
+    "ar" : "السجل",
+    "en" : "Record",
+    "type" : "Genericreference"
+  }, {
+    "id" : "status",
+    "column" : "status",
+    "ar" : "الحالة",
+    "en" : "Status",
+    "type" : "Enum",
+    "enum" : "TaskStatus"
+  }, {
+    "id" : "trials",
+    "column" : "trials",
+    "ar" : "عدد محاولات",
+    "en" : "Trials",
+    "type" : "Integer"
+  } ]
+}
