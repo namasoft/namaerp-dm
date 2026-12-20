@@ -415,6 +415,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [UserTimedQuery](https://dm.namasoft.com/dm-json/UserTimedQuery.json): User Timed Query / استعلام دوري
 - [UsersCounter](https://dm.namasoft.com/dm-json/UsersCounter.json): Users Counter / عداد مستخدمين
 - [VirtualEntity](https://dm.namasoft.com/dm-json/VirtualEntity.json): Virtual Entity / كيان افتراضي
+- [WebApp](https://dm.namasoft.com/dm-json/WebApp.json): Web App / تطبيق ويب
 - [WizardFile](https://dm.namasoft.com/dm-json/WizardFile.json): Wizard File
 - [WorkTask](https://dm.namasoft.com/dm-json/WorkTask.json): Work Task / مهمة عمل
 - [WorkTaskCategory](https://dm.namasoft.com/dm-json/WorkTaskCategory.json): Work Task Category / تصنيف مهمة عمل

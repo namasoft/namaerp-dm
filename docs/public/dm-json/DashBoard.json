@@ -285,6 +285,12 @@
     "column" : "groupIds",
     "type" : "BigText"
   }, {
+    "id" : "hideDashboardToolbar",
+    "column" : "hideDashboardToolbar",
+    "ar" : "إخفاء شريط أدوات اللوحة",
+    "en" : "Hide Dashboard Toolbar",
+    "type" : "Boolean"
+  }, {
     "id" : "id",
     "column" : "id",
     "type" : "ID"

@@ -48,5 +48,9 @@
     "id" : "UserFavourites",
     "ar" : "مفضلة مستخدم",
     "en" : "User Favourites"
+  }, {
+    "id" : "WebApp",
+    "ar" : "تطبيق ويب",
+    "en" : "Web App"
   } ]
 }

@@ -872,6 +872,8 @@
     "id" : "files",
     "table" : "AUAuditingFileLine",
     "joinColumn" : "aUAuditingFile_id",
+    "ar" : "الملفات",
+    "en" : "Files",
     "fields" : [ {
       "id" : "files.createdDocument",
       "columns" : [ "createdDocumentActualCode", " createdDocumentCode", " createdDocumentEntityType", " createdDocumentId" ],

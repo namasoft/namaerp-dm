@@ -64,6 +64,8 @@
   }, {
     "id" : "fileSize",
     "column" : "fileSize",
+    "ar" : "حجم الملف (بايت)",
+    "en" : "File Size (Bytes)",
     "type" : "Long"
   }, {
     "id" : "generationType",

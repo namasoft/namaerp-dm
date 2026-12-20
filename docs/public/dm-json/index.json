@@ -22306,6 +22306,19 @@
     "module" : "system-tables",
     "en" : "Wathq Call Info"
   }, {
+    "name" : "WebApp",
+    "table" : "WebApp",
+    "module" : "basic",
+    "ar" : "تطبيق ويب",
+    "en" : "Web App",
+    "details" : [ {
+      "id" : "accessControl",
+      "table" : "WebAppAccessLine"
+    }, {
+      "id" : "files",
+      "table" : "WebAppFile"
+    } ]
+  }, {
     "name" : "WebEngageSentEvent",
     "table" : "WebEngageSentEvent",
     "module" : "system-tables",
