@@ -3191,6 +3191,22 @@
       "type" : "Decimal",
       "feature" : "PaymentMethod"
     }, {
+      "id" : "payments.attachment1",
+      "column" : "attachment1_id",
+      "ar" : "مرفق 1",
+      "en" : "Attachment 1",
+      "type" : "Binary",
+      "refTo" : "LargeData",
+      "refPath" : "/modules/system-tables/LargeData.html"
+    }, {
+      "id" : "payments.attachment2",
+      "column" : "attachment2_id",
+      "ar" : "مرفق 2",
+      "en" : "Attachment 2",
+      "type" : "Binary",
+      "refTo" : "LargeData",
+      "refPath" : "/modules/system-tables/LargeData.html"
+    }, {
       "id" : "payments.authorizationNumber",
       "column" : "authorizationNumber",
       "ar" : "رقم العملية",

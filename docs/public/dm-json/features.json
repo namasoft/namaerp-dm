@@ -180,6 +180,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "CRTNSalesInvoice",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "CRTNSalesInvoice",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "CRTNSalesInvoice",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "CRTNSalesInvoice",
@@ -384,6 +390,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "CouponsSalesOrder",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "CouponsSalesOrder",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "CouponsSalesOrder",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "CouponsSalesOrder",
@@ -454,6 +466,12 @@
     }, {
       "entity" : "CouponsSalesOrderReturn",
       "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "CouponsSalesOrderReturn",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "CouponsSalesOrderReturn",
+      "field" : "paymentLines.attachment2"
     }, {
       "entity" : "CouponsSalesOrderReturn",
       "field" : "paymentLines.authorizationNumber"
@@ -2109,6 +2127,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "ProformaSalesInvoice",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "ProformaSalesInvoice",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "ProformaSalesInvoice",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "ProformaSalesInvoice",
@@ -2562,6 +2586,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SIInsurancePolicyDelivery",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SIInsurancePolicyDelivery",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SIInsurancePolicyDelivery",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SIInsurancePolicyDelivery",
@@ -2634,6 +2664,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SIInsurancePolicyDeliveryCancel",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SIInsurancePolicyDeliveryCancel",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SIInsurancePolicyDeliveryCancel",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SIInsurancePolicyDeliveryCancel",
@@ -2706,6 +2742,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SIInsurancePurchaseInvoice",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SIInsurancePurchaseInvoice",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SIInsurancePurchaseInvoice",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SIInsurancePurchaseInvoice",
@@ -2776,6 +2818,12 @@
     }, {
       "entity" : "SIInsurancePurchaseReturn",
       "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SIInsurancePurchaseReturn",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SIInsurancePurchaseReturn",
+      "field" : "paymentLines.attachment2"
     }, {
       "entity" : "SIInsurancePurchaseReturn",
       "field" : "paymentLines.authorizationNumber"
@@ -2866,6 +2914,12 @@
     }, {
       "entity" : "SIProformaSalesInvoice",
       "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SIProformaSalesInvoice",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SIProformaSalesInvoice",
+      "field" : "paymentLines.attachment2"
     }, {
       "entity" : "SIProformaSalesInvoice",
       "field" : "paymentLines.authorizationNumber"
@@ -3081,6 +3135,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SISalesInvoice",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SISalesInvoice",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SISalesInvoice",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SISalesInvoice",
@@ -3268,6 +3328,12 @@
     }, {
       "entity" : "SISalesReturn",
       "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SISalesReturn",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SISalesReturn",
+      "field" : "paymentLines.attachment2"
     }, {
       "entity" : "SISalesReturn",
       "field" : "paymentLines.authorizationNumber"
@@ -3375,6 +3441,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SalesInvoice",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesInvoice",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SalesInvoice",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SalesInvoice",
@@ -3447,6 +3519,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SalesOrder",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesOrder",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SalesOrder",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SalesOrder",
@@ -3519,6 +3597,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SalesOrderReturn",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesOrderReturn",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SalesOrderReturn",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SalesOrderReturn",
@@ -3589,6 +3673,12 @@
     }, {
       "entity" : "SalesOrderReturnRequest",
       "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SalesOrderReturnRequest",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesOrderReturnRequest",
+      "field" : "paymentLines.attachment2"
     }, {
       "entity" : "SalesOrderReturnRequest",
       "field" : "paymentLines.authorizationNumber"
@@ -3687,6 +3777,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SalesReplacement",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesReplacement",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SalesReplacement",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SalesReplacement",
@@ -3759,6 +3855,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SalesReplacementReq",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesReplacementReq",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SalesReplacementReq",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SalesReplacementReq",
@@ -3831,6 +3933,12 @@
       "field" : "paymentLines.afterFeesValue"
     }, {
       "entity" : "SalesReturn",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesReturn",
+      "field" : "paymentLines.attachment2"
+    }, {
+      "entity" : "SalesReturn",
       "field" : "paymentLines.authorizationNumber"
     }, {
       "entity" : "SalesReturn",
@@ -3901,6 +4009,12 @@
     }, {
       "entity" : "SalesReturnRequest",
       "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SalesReturnRequest",
+      "field" : "paymentLines.attachment1"
+    }, {
+      "entity" : "SalesReturnRequest",
+      "field" : "paymentLines.attachment2"
     }, {
       "entity" : "SalesReturnRequest",
       "field" : "paymentLines.authorizationNumber"

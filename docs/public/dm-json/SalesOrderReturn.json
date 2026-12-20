@@ -3038,6 +3038,24 @@
       "type" : "Decimal",
       "feature" : "PaymentMethod"
     }, {
+      "id" : "paymentLines.attachment1",
+      "column" : "attachment1_id",
+      "ar" : "مرفق 1",
+      "en" : "Attachment 1",
+      "type" : "Binary",
+      "refTo" : "LargeData",
+      "refPath" : "/modules/system-tables/LargeData.html",
+      "feature" : "PaymentMethod"
+    }, {
+      "id" : "paymentLines.attachment2",
+      "column" : "attachment2_id",
+      "ar" : "مرفق 2",
+      "en" : "Attachment 2",
+      "type" : "Binary",
+      "refTo" : "LargeData",
+      "refPath" : "/modules/system-tables/LargeData.html",
+      "feature" : "PaymentMethod"
+    }, {
       "id" : "paymentLines.authorizationNumber",
       "column" : "authorizationNumber",
       "ar" : "رقم العملية",

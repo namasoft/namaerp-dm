@@ -1278,6 +1278,12 @@
       "column" : "id",
       "type" : "ID"
     }, {
+      "id" : "terms.initialQuantity",
+      "column" : "initialQuantity",
+      "ar" : "الكمية المبدئية",
+      "en" : "Initial Quantity",
+      "type" : "Decimal"
+    }, {
       "id" : "terms.item",
       "column" : "item_id",
       "ar" : "الصنف",
@@ -1696,6 +1702,12 @@
       "column" : "quantity",
       "ar" : "الكمية | المتعاقد عليها",
       "en" : "Quantity | Contracted",
+      "type" : "Decimal"
+    }, {
+      "id" : "terms.quantityDifference",
+      "column" : "quantityDifference",
+      "ar" : "الفرق في الكمية",
+      "en" : "Quantity Difference",
       "type" : "Decimal"
     }, {
       "id" : "terms.quantityFromCostExecution",

@@ -303,6 +303,10 @@
     "en" : "Name2",
     "type" : "Text"
   }, {
+    "id" : "otherAddressesJson",
+    "column" : "otherAddressesJson",
+    "type" : "Text"
+  }, {
     "id" : "phoneNumber",
     "column" : "phoneNumber",
     "ar" : "رقم الهاتف",
