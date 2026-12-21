@@ -146,6 +146,10 @@
     "en" : "Selected",
     "type" : "Boolean"
   }, {
+    "id" : "translationContextKey",
+    "column" : "translationContextKey",
+    "type" : "Text"
+  }, {
     "id" : "writeFailures",
     "column" : "writeFailures",
     "type" : "Integer"

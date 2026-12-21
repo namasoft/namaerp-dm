@@ -21870,6 +21870,12 @@
       "table" : "TrainingPlanSkillLine"
     } ]
   }, {
+    "name" : "TranslationContext",
+    "table" : "TranslationContext",
+    "module" : "basic",
+    "ar" : "مميز الترجمة",
+    "en" : "Translation Context"
+  }, {
     "name" : "TranslationOverRider",
     "table" : "TranslationOverRider",
     "module" : "basic",

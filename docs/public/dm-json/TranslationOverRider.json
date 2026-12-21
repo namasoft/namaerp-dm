@@ -441,6 +441,14 @@
     "en" : "System Generated Code Prefix",
     "type" : "Text"
   }, {
+    "id" : "translationContext",
+    "column" : "translationContext_id",
+    "ar" : "مميز الترجمة",
+    "en" : "Translation Context",
+    "type" : "Reference",
+    "refTo" : "TranslationContext",
+    "refPath" : "/modules/basic/TranslationContext.html"
+  }, {
     "id" : "updateCapability",
     "column" : "updateCapability_id",
     "ar" : "صلاحية التعديل",

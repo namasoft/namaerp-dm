@@ -17,7 +17,9 @@
     "ar" : "فشل",
     "en" : "Failed"
   }, {
-    "id" : "Blocked"
+    "id" : "Blocked",
+    "ar" : "موقوف",
+    "en" : "Blocked"
   }, {
     "id" : "PostPoned",
     "ar" : "مؤجلة",

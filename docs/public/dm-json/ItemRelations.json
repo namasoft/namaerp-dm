@@ -20,6 +20,12 @@
     "column" : "analysisSet_id",
     "type" : "ID"
   }, {
+    "id" : "bothWaysSubstitutes",
+    "column" : "bothWaysSubstitutes",
+    "ar" : "يستخدم بدائل الأصناف في الاتجاهين",
+    "en" : "Substitutes Work Both Ways",
+    "type" : "Boolean"
+  }, {
     "id" : "branch",
     "column" : "branch_id",
     "ar" : "الفرع",
@@ -920,6 +926,14 @@
       "type" : "Reference",
       "refTo" : "InvItem",
       "refPath" : "/modules/supplychain/InvItem.html"
+    }, {
+      "id" : "relationDetails.toItemsGroup",
+      "column" : "toItemsGroup_id",
+      "ar" : "الصنف الثاني (مجموعة أصناف)",
+      "en" : "Second Item (Items Group)",
+      "type" : "Reference",
+      "refTo" : "FreeItemGroup",
+      "refPath" : "/modules/supplychain-sales/FreeItemGroup.html"
     } ]
   } ]
 }

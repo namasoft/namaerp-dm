@@ -406,6 +406,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [TaxPlan](https://dm.namasoft.com/dm-json/TaxPlan.json): Tax Plan / سياسة الضريبة
 - [ThirdParty](https://dm.namasoft.com/dm-json/ThirdParty.json): Third Party / جهة ذات صلة
 - [TooltipDefinition](https://dm.namasoft.com/dm-json/TooltipDefinition.json): Tooltip Definition / تعريف مساعدة سريعة
+- [TranslationContext](https://dm.namasoft.com/dm-json/TranslationContext.json): Translation Context / مميز الترجمة
 - [TranslationOverRider](https://dm.namasoft.com/dm-json/TranslationOverRider.json): Translation Overrider / تغيير ترجمة
 - [UpdateCustomerInfo](https://dm.namasoft.com/dm-json/UpdateCustomerInfo.json): Update Customer Information / تحديث بيانات عميل
 - [UserFavourites](https://dm.namasoft.com/dm-json/UserFavourites.json): User Favourites / مفضلة مستخدم

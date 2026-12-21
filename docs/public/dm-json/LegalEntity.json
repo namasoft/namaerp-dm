@@ -830,6 +830,14 @@
     "en" : "Tax Registration Number",
     "type" : "Text"
   }, {
+    "id" : "info.translationContext",
+    "column" : "translationContext_id",
+    "ar" : "مميز الترجمة",
+    "en" : "Translation Context",
+    "type" : "Reference",
+    "refTo" : "TranslationContext",
+    "refPath" : "/modules/basic/TranslationContext.html"
+  }, {
     "id" : "info.useLogoForPublic",
     "column" : "useLogoForPublic",
     "ar" : "استعمال لوجو هذه الشركة عند الدخول بالعام",

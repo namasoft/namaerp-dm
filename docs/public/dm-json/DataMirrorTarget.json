@@ -34,7 +34,7 @@
   }, {
     "id" : "batchSize",
     "column" : "batchSize",
-    "ar" : "كمية الشحنة",
+    "ar" : "حجم الدفعة",
     "en" : "Batch Size",
     "type" : "Integer"
   }, {

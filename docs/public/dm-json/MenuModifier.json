@@ -891,6 +891,14 @@
       "ar" : "معرف العنوان",
       "en" : "Title ID",
       "type" : "Text"
+    }, {
+      "id" : "updatedItems.translationContext",
+      "column" : "translationContext_id",
+      "ar" : "مميز الترجمة",
+      "en" : "Translation Context",
+      "type" : "Reference",
+      "refTo" : "TranslationContext",
+      "refPath" : "/modules/basic/TranslationContext.html"
     } ]
   } ]
 }

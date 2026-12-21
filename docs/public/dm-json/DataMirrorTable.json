@@ -540,7 +540,7 @@
     "fields" : [ {
       "id" : "mirrorColumns.columnName",
       "column" : "columnName",
-      "ar" : "الحقل",
+      "ar" : "اسم العمود",
       "en" : "Column Name",
       "type" : "Text"
     }, {
