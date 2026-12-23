@@ -566,6 +566,8 @@
     }, {
       "id" : "details.weekDay",
       "column" : "weekDay",
+      "ar" : "يوم الأسبوع",
+      "en" : "Week Day",
       "type" : "Enum",
       "enum" : "HMSWeekDay"
     } ]

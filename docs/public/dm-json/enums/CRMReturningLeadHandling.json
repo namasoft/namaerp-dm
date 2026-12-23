@@ -1,0 +1,16 @@
+{
+  "enum" : "CRMReturningLeadHandling",
+  "values" : [ {
+    "id" : "NoSpecialHandling",
+    "ar" : "بدون معاملة خاصة",
+    "en" : "No Special Handling"
+  }, {
+    "id" : "SameEmployee",
+    "ar" : "نفس الموظف السابق",
+    "en" : "Same Employee"
+  }, {
+    "id" : "DifferentEmployee",
+    "ar" : "موظف مختلف",
+    "en" : "Different Employee"
+  } ]
+}

@@ -44,6 +44,8 @@
   }, {
     "id" : "ownerEntry",
     "column" : "ownerEntry_id",
+    "ar" : "موظف مسئول",
+    "en" : "Is Responsible Employee",
     "type" : "",
     "refTo" : "EntitySystemEntry",
     "refPath" : "/modules/system-tables/EntitySystemEntry.html"

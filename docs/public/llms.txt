@@ -656,7 +656,10 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [CRMFollowUp](https://dm.namasoft.com/dm-json/CRMFollowUp.json): Follow Up Document / سند متابعة
 - [CRMIndustry](https://dm.namasoft.com/dm-json/CRMIndustry.json): CRM Industry / مجال خيط البيع
 - [CRMLead](https://dm.namasoft.com/dm-json/CRMLead.json): CRM Lead / خيط بيع
+- [CRMLeadAssignmentRequest](https://dm.namasoft.com/dm-json/CRMLeadAssignmentRequest.json): Lead Assignment Request / طلب إسناد عميل مرتقب
+- [CRMLeadAssignmentRule](https://dm.namasoft.com/dm-json/CRMLeadAssignmentRule.json): Lead Assignment Rule / قاعدة توزيع العملاء المرتقبين
 - [CRMLeadClassification](https://dm.namasoft.com/dm-json/CRMLeadClassification.json): Lead Classification / تصنيف العميل المرتقب
+- [CRMLeadStage](https://dm.namasoft.com/dm-json/CRMLeadStage.json): Lead Stage / مرحلة العميل المرتقب
 - [CRMMainCategory](https://dm.namasoft.com/dm-json/CRMMainCategory.json): Main Category / التصنيف الرئيسي
 - [CRMMarketingPlan](https://dm.namasoft.com/dm-json/CRMMarketingPlan.json): Marketing Plan document / خطة تسويق
 - [CRMMediator](https://dm.namasoft.com/dm-json/CRMMediator.json): mediator / وسيط
@@ -1996,6 +1999,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [ProformaSalesInvoice](https://dm.namasoft.com/dm-json/ProformaSalesInvoice.json): Proforma Sales Invoice / فاتورة بيع مبدئية
 - [ReservationCancellationDoc](https://dm.namasoft.com/dm-json/ReservationCancellationDoc.json): Reservation Cancellation Document / سند إلغاء حجز
 - [ReservationDocument](https://dm.namasoft.com/dm-json/ReservationDocument.json): Reservation Document / سند حجز
+- [SalesAdditionalCost](https://dm.namasoft.com/dm-json/SalesAdditionalCost.json): Sales Additional Cost / تكاليف مبيعات إضافية
 - [SalesCouponsCodingMethod](https://dm.namasoft.com/dm-json/SalesCouponsCodingMethod.json): Sales Coupons Coding Method / طريقة تكويد قسائم البيع
 - [SalesForecast](https://dm.namasoft.com/dm-json/SalesForecast.json): Sales Forecast / موازنة المبيعات
 - [SalesInvoice](https://dm.namasoft.com/dm-json/SalesInvoice.json): Sales Invoice / فاتورة مبيعات
@@ -2091,6 +2095,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [CRMAssigningToSysEntry](https://dm.namasoft.com/dm-json/CRMAssigningToSysEntry.json): CRM Assigning To Sys Entry
 - [CRMComplianSourceLine](https://dm.namasoft.com/dm-json/CRMComplianSourceLine.json): CRM Complian Source Line
 - [CRMLeadMovement](https://dm.namasoft.com/dm-json/CRMLeadMovement.json): CRM Lead Movement
+- [CRMLeadStageHistory](https://dm.namasoft.com/dm-json/CRMLeadStageHistory.json): CRM Lead Stage History
 - [CapabilityUsageSysLine](https://dm.namasoft.com/dm-json/CapabilityUsageSysLine.json): Capability Usage Sys Line
 - [CashierTransactionEntry](https://dm.namasoft.com/dm-json/CashierTransactionEntry.json): Cashier Transaction Entry
 - [ChartTree](https://dm.namasoft.com/dm-json/ChartTree.json): Chart Tree
@@ -2381,6 +2386,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [SalarySheetLine](https://dm.namasoft.com/dm-json/SalarySheetLine.json): Salary Sheet Line Ref
 - [SalarySheetTermLine](https://dm.namasoft.com/dm-json/SalarySheetTermLine.json): Salary Sheet Term Line
 - [SalasaRequestLog](https://dm.namasoft.com/dm-json/SalasaRequestLog.json): Salasa Request Log
+- [SalesAddCostSysEntry](https://dm.namasoft.com/dm-json/SalesAddCostSysEntry.json): Sales Add Cost Sys Entry
 - [SalesOrderCouponSysEntry](https://dm.namasoft.com/dm-json/SalesOrderCouponSysEntry.json): Sales Order Coupon Sys Entry
 - [SalesPriceSysLine](https://dm.namasoft.com/dm-json/SalesPriceSysLine.json): Sales Price Sys Line
 - [SavedBusinessRequest](https://dm.namasoft.com/dm-json/SavedBusinessRequest.json): Saved Business Request

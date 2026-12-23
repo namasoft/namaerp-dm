@@ -8,6 +8,12 @@
   "enPlural" : " CRM Lead",
   "page" : "https://dm.namasoft.com/modules/crm/CRMLead.html",
   "fields" : [ {
+    "id" : "actionDueOn",
+    "column" : "actionDueOn",
+    "ar" : "آخر موعد لاتخاذ إجراء",
+    "en" : "Action Due",
+    "type" : "DateAndTime"
+  }, {
     "id" : "activityType",
     "column" : "activityType_id",
     "ar" : "نوع النشاط للفرع",
@@ -39,6 +45,14 @@
     "ar" : "المساحة",
     "en" : "Area",
     "type" : "Text"
+  }, {
+    "id" : "assignmentRule",
+    "column" : "assignmentRule_id",
+    "ar" : "قاعدة التوزيع",
+    "en" : "Assignment Rule",
+    "type" : "Reference",
+    "refTo" : "CRMLeadAssignmentRule",
+    "refPath" : "/modules/crm/CRMLeadAssignmentRule.html"
   }, {
     "id" : "attachment",
     "column" : "attachment_id",
@@ -87,6 +101,12 @@
     "type" : "Binary",
     "refTo" : "LargeData",
     "refPath" : "/modules/system-tables/LargeData.html"
+  }, {
+    "id" : "autoTransferCount",
+    "column" : "autoTransferCount",
+    "ar" : "عدد مرات النقل التلقائي",
+    "en" : "Automatic Transfers",
+    "type" : "Integer"
   }, {
     "id" : "branch",
     "column" : "branch_id",
@@ -298,6 +318,12 @@
     "type" : "Reference",
     "refTo" : "NaMaUser",
     "refPath" : "/modules/system-tables/NaMaUser.html"
+  }, {
+    "id" : "enteredStageOn",
+    "column" : "enteredStageOn",
+    "ar" : "وقت دخول المرحلة",
+    "en" : "Entered Stage On",
+    "type" : "DateAndTime"
   }, {
     "id" : "entitySystemEntryId",
     "column" : "entitySystemEntry_id",
@@ -551,6 +577,14 @@
     "type" : "Enum",
     "enum" : "LeadSource"
   }, {
+    "id" : "leadStage",
+    "column" : "leadStage_id",
+    "ar" : "مرحلة العميل المرتقب",
+    "en" : "Lead Stage",
+    "type" : "Reference",
+    "refTo" : "CRMLeadStage",
+    "refPath" : "/modules/crm/CRMLeadStage.html"
+  }, {
     "id" : "leadType",
     "column" : "leadType",
     "ar" : "نوع العميل المرتقب",
@@ -653,6 +687,12 @@
     "ar" : "الاسم 5",
     "en" : "Name 5",
     "type" : "Text"
+  }, {
+    "id" : "ownerAssignedOn",
+    "column" : "ownerAssignedOn",
+    "ar" : "وقت الإسناد",
+    "en" : "Assigned On",
+    "type" : "DateAndTime"
   }, {
     "id" : "parentCode",
     "column" : "parentCode",
@@ -800,6 +840,18 @@
     "id" : "sectorId",
     "column" : "sector_id",
     "type" : "ID"
+  }, {
+    "id" : "stageChangeReason",
+    "column" : "stageChangeReason",
+    "ar" : "سبب تغيير المرحلة",
+    "en" : "Stage Change Reason",
+    "type" : "BigText"
+  }, {
+    "id" : "stageDueDate",
+    "column" : "stageDueDate",
+    "ar" : "آخر موعد لإنهاء المرحلة",
+    "en" : "Stage Due Date",
+    "type" : "Date"
   }, {
     "id" : "status",
     "column" : "status",

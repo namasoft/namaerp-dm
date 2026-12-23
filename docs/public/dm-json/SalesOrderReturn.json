@@ -8,6 +8,12 @@
   "enPlural" : "Sales Order Returns",
   "page" : "https://dm.namasoft.com/modules/supplychain-sales/SalesOrderReturn.html",
   "fields" : [ {
+    "id" : "actualSellingExpenses",
+    "column" : "actualSellingExpenses",
+    "ar" : "مصاريف البيع الفعلية",
+    "en" : "Actual Selling Expenses",
+    "type" : "Decimal"
+  }, {
     "id" : "allowEditingHdrTaxInDetails",
     "column" : "allowEditingHdrTaxInDetails",
     "ar" : "السماح بتعديل ضريبة الفاتورة في السطر",
@@ -493,6 +499,12 @@
     "ar" : "النوع",
     "en" : "Entity Type",
     "type" : "EntityType"
+  }, {
+    "id" : "estimatedSellingExpenses",
+    "column" : "estimatedSellingExpenses",
+    "ar" : "مصاريف البيع المتوقعة",
+    "en" : "Estimated Selling Expenses",
+    "type" : "Decimal"
   }, {
     "id" : "executedStockQty",
     "column" : "executedStockQty",

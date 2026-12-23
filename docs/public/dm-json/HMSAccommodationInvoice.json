@@ -2248,6 +2248,8 @@
     }, {
       "id" : "details.sourceDoc",
       "columns" : [ "sourceDocActualCode", " sourceDocCode", " sourceDocEntityType", " sourceDocId" ],
+      "ar" : "السند المصدر",
+      "en" : "Source Document",
       "type" : "Genericreference"
     } ]
   }, {

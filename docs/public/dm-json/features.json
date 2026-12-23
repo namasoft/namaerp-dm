@@ -43688,6 +43688,9 @@
       "entity" : "CRMFollowUp",
       "field" : "issueDate"
     }, {
+      "entity" : "CRMLeadAssignmentRequest",
+      "field" : "issueDate"
+    }, {
       "entity" : "CRMOffers",
       "field" : "issueDate"
     }, {
@@ -45513,6 +45516,9 @@
       "field" : "issueDate"
     }, {
       "entity" : "SalaryUnBlockDocument",
+      "field" : "issueDate"
+    }, {
+      "entity" : "SalesAdditionalCost",
       "field" : "issueDate"
     }, {
       "entity" : "SalesForecast",

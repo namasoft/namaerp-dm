@@ -1,0 +1,107 @@
+{
+  "entity" : "SalesAddCostSysEntry",
+  "table" : "SalesAddCostSysEntry",
+  "module" : "system-tables",
+  "en" : "Sales Add Cost Sys Entry",
+  "page" : "https://dm.namasoft.com/modules/system-tables/SalesAddCostSysEntry.html",
+  "fields" : [ {
+    "id" : "chargedValue",
+    "column" : "chargedValue",
+    "ar" : "القيمة المحمّلة",
+    "en" : "Charged Value",
+    "type" : "Decimal"
+  }, {
+    "id" : "cloned",
+    "column" : "cloned",
+    "ar" : "منسوخ",
+    "en" : "Cloned",
+    "type" : "Boolean"
+  }, {
+    "id" : "costDate",
+    "column" : "costDate",
+    "ar" : "التاريخ",
+    "en" : "Date",
+    "type" : "Date"
+  }, {
+    "id" : "costLineId",
+    "column" : "costLineId",
+    "ar" : "مُعرف سطر التكلفة",
+    "en" : "Cost Line ID",
+    "type" : "ID"
+  }, {
+    "id" : "costValue",
+    "column" : "costValue",
+    "ar" : "قيمة التكلفة",
+    "en" : "Cost Value",
+    "type" : "Decimal"
+  }, {
+    "id" : "currency",
+    "column" : "currency_id",
+    "ar" : "العملة",
+    "en" : "Currency",
+    "type" : "Reference",
+    "refTo" : "Currency",
+    "refPath" : "/modules/basic/Currency.html"
+  }, {
+    "id" : "expenseItem",
+    "column" : "expenseItem_id",
+    "ar" : "بند مصروف",
+    "en" : "Expense Item",
+    "type" : "Reference",
+    "refTo" : "AdditionalCost",
+    "refPath" : "/modules/basic/AdditionalCost.html"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "lineNumber",
+    "column" : "lineNumber",
+    "ar" : "رقم السطر",
+    "en" : "Line Number",
+    "type" : "Integer"
+  }, {
+    "id" : "netAfterTax",
+    "column" : "netAfterTax",
+    "ar" : "الصافي بعد الضريبة",
+    "en" : "Net After Tax",
+    "type" : "Decimal"
+  }, {
+    "id" : "owner",
+    "columns" : [ "ownerActualCode", " ownerCode", " ownerEntityType", " ownerId" ],
+    "ar" : " مالك المستند",
+    "en" : " Document Owner",
+    "type" : "Genericreference"
+  }, {
+    "id" : "salesCostType",
+    "column" : "salesCostType",
+    "ar" : "نوع التكلفة",
+    "en" : "Cost Type",
+    "type" : "Enum",
+    "enum" : "SalesCostType"
+  }, {
+    "id" : "sourceDoc",
+    "columns" : [ "sourceDocActualCode", " sourceDocCode", " sourceDocEntityType", " sourceDocId" ],
+    "ar" : "السند المصدر",
+    "en" : "Source Document",
+    "type" : "Genericreference"
+  }, {
+    "id" : "subsidiary",
+    "columns" : [ "subsidiaryActualCode", " subsidiaryCode", " subsidiaryEntityType", " subsidiaryId" ],
+    "ar" : "الذمة",
+    "en" : "Subsidiary",
+    "type" : "Genericreference"
+  }, {
+    "id" : "target",
+    "columns" : [ "targetActualCode", " targetCode", " targetEntityType", " targetId" ],
+    "ar" : "الجهة",
+    "en" : "Target",
+    "type" : "Genericreference"
+  }, {
+    "id" : "taxValue",
+    "column" : "taxValue",
+    "ar" : "الضريبة | القيمة",
+    "en" : "Tax value",
+    "type" : "Decimal"
+  } ]
+}

@@ -1,0 +1,20 @@
+{
+  "enum" : "CRMLeadStageType",
+  "values" : [ {
+    "id" : "Open",
+    "ar" : "مفتوحة",
+    "en" : "Open"
+  }, {
+    "id" : "OnHold",
+    "ar" : "معلقة",
+    "en" : "On Hold"
+  }, {
+    "id" : "Won",
+    "ar" : "تم الفوز",
+    "en" : "Won"
+  }, {
+    "id" : "Lost",
+    "ar" : "فقد",
+    "en" : "Lost"
+  } ]
+}

@@ -1,0 +1,12 @@
+{
+  "enum" : "CRMLeadStageMoveDirection",
+  "values" : [ {
+    "id" : "MoveToStage",
+    "ar" : "الانتقال إلى المرحلة",
+    "en" : "Move To Stage"
+  }, {
+    "id" : "MoveFromStage",
+    "ar" : "الانتقال من المرحلة",
+    "en" : "Move From Stage"
+  } ]
+}

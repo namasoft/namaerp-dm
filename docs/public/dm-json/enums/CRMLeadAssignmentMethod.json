@@ -1,0 +1,16 @@
+{
+  "enum" : "CRMLeadAssignmentMethod",
+  "values" : [ {
+    "id" : "ByTurn",
+    "ar" : "بالدور",
+    "en" : "By Turn"
+  }, {
+    "id" : "FewestOpenLeads",
+    "ar" : "الأقل في عدد العملاء المفتوحين",
+    "en" : "Fewest Open Leads"
+  }, {
+    "id" : "LeaveUnassigned",
+    "ar" : "بدون إسناد",
+    "en" : "Leave Unassigned"
+  } ]
+}

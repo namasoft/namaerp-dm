@@ -1,0 +1,64 @@
+{
+  "entity" : "CRMLeadStageHistory",
+  "table" : "CRMLeadStageHistory",
+  "module" : "system-tables",
+  "en" : "CRM Lead Stage History",
+  "page" : "https://dm.namasoft.com/modules/system-tables/CRMLeadStageHistory.html",
+  "fields" : [ {
+    "id" : "daysInStage",
+    "column" : "daysInStage",
+    "ar" : "عدد الأيام في المرحلة",
+    "en" : "Days In Stage",
+    "type" : "Decimal"
+  }, {
+    "id" : "enteredStageOn",
+    "column" : "enteredStageOn",
+    "ar" : "وقت دخول المرحلة",
+    "en" : "Entered Stage On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "lead",
+    "column" : "lead_id",
+    "ar" : "الخيط",
+    "en" : "Lead",
+    "type" : "Reference",
+    "refTo" : "CRMLead",
+    "refPath" : "/modules/crm/CRMLead.html"
+  }, {
+    "id" : "leadStage",
+    "column" : "leadStage_id",
+    "ar" : "مرحلة العميل المرتقب",
+    "en" : "Lead Stage",
+    "type" : "Reference",
+    "refTo" : "CRMLeadStage",
+    "refPath" : "/modules/crm/CRMLeadStage.html"
+  }, {
+    "id" : "leftStageOn",
+    "column" : "leftStageOn",
+    "ar" : "وقت مغادرة المرحلة",
+    "en" : "Left Stage On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "movedInBy",
+    "columns" : [ "movedInByActualCode", " movedInByCode", " movedInByEntityType", " movedInById" ],
+    "ar" : "أدخله إلى المرحلة",
+    "en" : "Moved In By",
+    "type" : "Genericreference"
+  }, {
+    "id" : "movedOutBy",
+    "columns" : [ "movedOutByActualCode", " movedOutByCode", " movedOutByEntityType", " movedOutById" ],
+    "ar" : "أخرجه من المرحلة",
+    "en" : "Moved Out By",
+    "type" : "Genericreference"
+  }, {
+    "id" : "stageChangeReason",
+    "column" : "stageChangeReason",
+    "ar" : "سبب تغيير المرحلة",
+    "en" : "Stage Change Reason",
+    "type" : "BigText"
+  } ]
+}

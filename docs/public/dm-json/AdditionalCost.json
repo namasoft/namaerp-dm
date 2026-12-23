@@ -623,6 +623,12 @@
     "id" : "viewCapabilityId",
     "column" : "viewCapability_id",
     "type" : "ID"
+  }, {
+    "id" : "worksAsSales",
+    "column" : "worksAsSales",
+    "ar" : "يعمل كمبيعات",
+    "en" : "Works As Sales",
+    "type" : "Boolean"
   } ],
   "details" : [ {
     "id" : "lines",

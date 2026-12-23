@@ -1,0 +1,20 @@
+{
+  "enum" : "CRMLeadAssignmentReason",
+  "values" : [ {
+    "id" : "AssignedManually",
+    "ar" : "إسناد يدوي",
+    "en" : "Assigned Manually"
+  }, {
+    "id" : "AssignedByRule",
+    "ar" : "إسناد حسب القاعدة",
+    "en" : "Assigned By Rule"
+  }, {
+    "id" : "AutoTransferred",
+    "ar" : "نقل تلقائي لعدم اتخاذ إجراء",
+    "en" : "Transferred: No Action In Time"
+  }, {
+    "id" : "AssignedByRequest",
+    "ar" : "إسناد بناء على طلب",
+    "en" : "Assigned By Request"
+  } ]
+}

@@ -706,17 +706,17 @@
     "ar" : "التفاصيل",
     "en" : "Details",
     "fields" : [ {
-      "id" : "details.day",
-      "column" : "day",
-      "ar" : "اليوم",
-      "en" : "Day",
-      "type" : "Date"
-    }, {
       "id" : "details.fromDateTime",
       "column" : "fromDateTime",
       "ar" : "من تاريخ - وقت",
       "en" : "From Date Time",
       "type" : "DateAndTime"
+    }, {
+      "id" : "details.fromDay",
+      "column" : "fromDay",
+      "ar" : "من يوم",
+      "en" : "From Day",
+      "type" : "Date"
     }, {
       "id" : "details.fromTime",
       "column" : "fromTime",
@@ -751,6 +751,12 @@
       "ar" : "إلى تاريخ - وقت",
       "en" : "To Date Time",
       "type" : "DateAndTime"
+    }, {
+      "id" : "details.toDay",
+      "column" : "toDay",
+      "ar" : "إلى يوم",
+      "en" : "To Day",
+      "type" : "Date"
     }, {
       "id" : "details.toTime",
       "column" : "toTime",

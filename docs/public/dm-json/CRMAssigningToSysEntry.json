@@ -17,6 +17,27 @@
     "en" : "Assigning By",
     "type" : "Genericreference"
   }, {
+    "id" : "assignmentRemarks",
+    "column" : "assignmentRemarks",
+    "ar" : "ملاحظات الإسناد",
+    "en" : "Assignment Remarks",
+    "type" : "BigText"
+  }, {
+    "id" : "assignmentRule",
+    "column" : "assignmentRule_id",
+    "ar" : "قاعدة التوزيع",
+    "en" : "Assignment Rule",
+    "type" : "Reference",
+    "refTo" : "CRMLeadAssignmentRule",
+    "refPath" : "/modules/crm/CRMLeadAssignmentRule.html"
+  }, {
+    "id" : "assignmentType",
+    "column" : "assignmentType",
+    "ar" : "نوع الإسناد",
+    "en" : "Assignment Type",
+    "type" : "Enum",
+    "enum" : "CRMLeadAssignmentReason"
+  }, {
     "id" : "employee",
     "column" : "employee_id",
     "ar" : "الموظف",
@@ -35,10 +56,22 @@
     "en" : " Document Owner",
     "type" : "Genericreference"
   }, {
+    "id" : "ownerEntry",
+    "column" : "ownerEntry",
+    "ar" : "موظف مسئول",
+    "en" : "Is Responsible Employee",
+    "type" : "Boolean"
+  }, {
     "id" : "toDate",
     "column" : "toDate",
     "ar" : "إلى تاريخ",
     "en" : "To Date",
     "type" : "Date"
+  }, {
+    "id" : "turnNumber",
+    "column" : "turnNumber",
+    "ar" : "رقم الدور",
+    "en" : "Turn Number",
+    "type" : "Integer"
   } ]
 }

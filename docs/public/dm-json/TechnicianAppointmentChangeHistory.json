@@ -22,10 +22,10 @@
     "column" : "id",
     "type" : "ID"
   }, {
-    "id" : "newDay",
-    "column" : "newDay",
-    "ar" : "اليوم الجديد",
-    "en" : "New Day",
+    "id" : "newFromDay",
+    "column" : "newFromDay",
+    "ar" : "من يوم جديد",
+    "en" : "New From-Day",
     "type" : "Date"
   }, {
     "id" : "newFromTime",
@@ -34,16 +34,22 @@
     "en" : "New From-Time",
     "type" : "Time"
   }, {
+    "id" : "newToDay",
+    "column" : "newToDay",
+    "ar" : "إلى يوم جديد",
+    "en" : "New To-Day",
+    "type" : "Date"
+  }, {
     "id" : "newToTime",
     "column" : "newToTime",
     "ar" : "إلى وقت جديد",
     "en" : "New To-Time",
     "type" : "Time"
   }, {
-    "id" : "oldDay",
-    "column" : "oldDay",
-    "ar" : "اليوم السابق",
-    "en" : "Old Day",
+    "id" : "oldFromDay",
+    "column" : "oldFromDay",
+    "ar" : "من يوم سابق",
+    "en" : "Old From-Day",
     "type" : "Date"
   }, {
     "id" : "oldFromTime",
@@ -51,6 +57,12 @@
     "ar" : "من وقت سابق",
     "en" : "Old From-Time",
     "type" : "Time"
+  }, {
+    "id" : "oldToDay",
+    "column" : "oldToDay",
+    "ar" : "إلى يوم سابق",
+    "en" : "Old To-Day",
+    "type" : "Date"
   }, {
     "id" : "oldToTime",
     "column" : "oldToTime",
