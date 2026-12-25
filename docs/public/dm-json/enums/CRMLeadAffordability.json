@@ -1,0 +1,16 @@
+{
+  "enum" : "CRMLeadAffordability",
+  "values" : [ {
+    "id" : "High",
+    "ar" : "مرتفعة",
+    "en" : "High"
+  }, {
+    "id" : "Medium",
+    "ar" : "متوسطة",
+    "en" : "Medium"
+  }, {
+    "id" : "Low",
+    "ar" : "منخفضة",
+    "en" : "Low"
+  } ]
+}

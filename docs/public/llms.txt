@@ -337,6 +337,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [LegalEntity](https://dm.namasoft.com/dm-json/LegalEntity.json): Legal Entity / شركة
 - [LegalLicense](https://dm.namasoft.com/dm-json/LegalLicense.json): Legal Entity License / ترخيص شركة
 - [LimitUserToYear](https://dm.namasoft.com/dm-json/LimitUserToYear.json): Limit User To Year / قصر المستخدم على سنة مالية
+- [ListBoardConfig](https://dm.namasoft.com/dm-json/ListBoardConfig.json): List Board Config / إعدادات لوحة القائمة
 - [MasterGroup](https://dm.namasoft.com/dm-json/MasterGroup.json): Group / مجموعة
 - [MeetingRemark](https://dm.namasoft.com/dm-json/MeetingRemark.json): Meeting Remark / ملحوظات اجتماع
 - [MenuDefinition](https://dm.namasoft.com/dm-json/MenuDefinition.json): Menu Definition / تعريف قائمة

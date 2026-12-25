@@ -8,6 +8,12 @@
   "page" : "https://dm.namasoft.com/modules/supplychain/Locator.html",
   "feature" : "scLocation",
   "fields" : [ {
+    "id" : "altCode",
+    "column" : "altCode",
+    "ar" : "الكود الإنجليزي",
+    "en" : "English Code",
+    "type" : "Text"
+  }, {
     "id" : "analysisSet",
     "column" : "analysisSet_id",
     "ar" : "المجموعة التحليلية",

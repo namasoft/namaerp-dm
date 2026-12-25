@@ -1110,6 +1110,12 @@
     "ar" : "المنتجات",
     "en" : "Products",
     "fields" : [ {
+      "id" : "products.color",
+      "column" : "color",
+      "ar" : "اللون",
+      "en" : "Color",
+      "type" : "Text"
+    }, {
       "id" : "products.competitorCompany",
       "column" : "competitorCompany_id",
       "ar" : "الشركة المنافسة",
@@ -1208,6 +1214,12 @@
       "en" : "Product",
       "type" : "Genericreference"
     }, {
+      "id" : "products.quantity",
+      "column" : "quantity",
+      "ar" : "الكمية",
+      "en" : "Quantity",
+      "type" : "Decimal"
+    }, {
       "id" : "products.ref1",
       "columns" : [ "ref1ActualCode", " ref1Code", " ref1EntityType", " ref1Id" ],
       "ar" : "مرجع 1",
@@ -1281,6 +1293,18 @@
       "ar" : "نص 5",
       "en" : "text5",
       "type" : "Text"
+    }, {
+      "id" : "products.totalPrice",
+      "column" : "totalPrice",
+      "ar" : "إجمالي السعر",
+      "en" : "  Total",
+      "type" : "Decimal"
+    }, {
+      "id" : "products.unitPrice",
+      "column" : "unitPrice",
+      "ar" : "سعر الوحدة",
+      "en" : "Unit Price",
+      "type" : "Decimal"
     } ]
   } ]
 }

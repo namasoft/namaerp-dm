@@ -34,6 +34,12 @@
     "en" : "Branch ID",
     "type" : "ID"
   }, {
+    "id" : "changeReasonRequired",
+    "column" : "changeReasonRequired",
+    "ar" : "سبب تغيير المرحلة إجباري",
+    "en" : "Requires Change Reason",
+    "type" : "Boolean"
+  }, {
     "id" : "code",
     "column" : "code",
     "ar" : "الكود",
@@ -198,6 +204,12 @@
     "ar" : "النوع",
     "en" : "Entity Type",
     "type" : "EntityType"
+  }, {
+    "id" : "financeMaxDaysInStage",
+    "column" : "financeMaxDaysInStage",
+    "ar" : "أقصى عدد أيام في المرحلة لعملاء التمويل",
+    "en" : "Maximum Days In Stage For Finance Leads",
+    "type" : "Integer"
   }, {
     "id" : "firstAuthor",
     "column" : "firstAuthor_id",

@@ -1,0 +1,12 @@
+{
+  "enum" : "CRMLeadPaymentType",
+  "values" : [ {
+    "id" : "Cash",
+    "ar" : "نقدي",
+    "en" : "Cash"
+  }, {
+    "id" : "Finance",
+    "ar" : "تمويل",
+    "en" : "Finance"
+  } ]
+}

@@ -266,6 +266,18 @@
     "column" : "lastChangeVersion",
     "type" : "Integer"
   }, {
+    "id" : "lastGatewayPullDateTime",
+    "column" : "lastGatewayPullDateTime",
+    "ar" : "تاريخ ووقت آخر اتصال للقراءة من البوابة",
+    "en" : "Last Gateway Pull Date Time",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "lastGatewayReadDateTime",
+    "column" : "lastGatewayReadDateTime",
+    "ar" : "تاريخ ووقت آخر قراءة من البوابة",
+    "en" : "Last Gateway Read Date Time",
+    "type" : "DateAndTime"
+  }, {
     "id" : "lastModifyTransactionId",
     "column" : "LastModifyTransactionId",
     "type" : "Text"

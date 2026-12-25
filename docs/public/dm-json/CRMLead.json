@@ -22,6 +22,13 @@
     "refTo" : "CRMActivityType",
     "refPath" : "/modules/crm/CRMActivityType.html"
   }, {
+    "id" : "affordabilityGrade",
+    "column" : "affordabilityGrade",
+    "ar" : "تصنيف القدرة الشرائية",
+    "en" : "Affordability Grade",
+    "type" : "Enum",
+    "enum" : "CRMLeadAffordability"
+  }, {
     "id" : "altCode",
     "column" : "altCode",
     "ar" : "الكود الإنجليزي",
@@ -301,6 +308,12 @@
     "type" : "Enum",
     "enum" : "DocumentFileStatus"
   }, {
+    "id" : "downPayment",
+    "column" : "downPayment",
+    "ar" : "الدفعة المقدمة",
+    "en" : "Down Payment",
+    "type" : "Decimal"
+  }, {
     "id" : "draftCreated",
     "column" : "draftCreated",
     "ar" : "تم إنشاء مسودة",
@@ -334,6 +347,12 @@
     "ar" : "النوع",
     "en" : "Entity Type",
     "type" : "EntityType"
+  }, {
+    "id" : "financeMonths",
+    "column" : "financeMonths",
+    "ar" : "عدد أشهر التمويل",
+    "en" : "Finance Months",
+    "type" : "Integer"
   }, {
     "id" : "firstAuthor",
     "column" : "firstAuthor_id",
@@ -614,10 +633,22 @@
     "refTo" : "LargeData",
     "refPath" : "/modules/system-tables/LargeData.html"
   }, {
+    "id" : "mainProduct",
+    "columns" : [ "mainProductActualCode", " mainProductCode", " mainProductEntityType", " mainProductId" ],
+    "ar" : "المنتج الرئيسي",
+    "en" : "Main Product",
+    "type" : "Genericreference"
+  }, {
+    "id" : "maxAffordablePrice",
+    "column" : "maxAffordablePrice",
+    "ar" : "أعلى سعر يتحمله العميل",
+    "en" : "Highest Affordable Price",
+    "type" : "Decimal"
+  }, {
     "id" : "money.amount",
     "column" : "moneyAmount",
-    "ar" : " المبلغ",
-    "en" : " Amount",
+    "ar" : "قيمة الصفقة",
+    "en" : "Deal Value",
     "type" : "Decimal"
   }, {
     "id" : "money.currency",
@@ -627,6 +658,18 @@
     "type" : "Reference",
     "refTo" : "Currency",
     "refPath" : "/modules/basic/Currency.html"
+  }, {
+    "id" : "monthlyObligations",
+    "column" : "monthlyObligations",
+    "ar" : "الالتزامات الشهرية",
+    "en" : "Monthly Obligations",
+    "type" : "Decimal"
+  }, {
+    "id" : "monthlySalary",
+    "column" : "monthlySalary",
+    "ar" : "الراتب الشهري",
+    "en" : "Monthly Salary",
+    "type" : "Decimal"
   }, {
     "id" : "n1",
     "column" : "n1",
@@ -697,6 +740,13 @@
     "id" : "parentCode",
     "column" : "parentCode",
     "type" : "Text"
+  }, {
+    "id" : "paymentType",
+    "column" : "paymentType",
+    "ar" : "طريقة السداد",
+    "en" : "Payment Type",
+    "type" : "Enum",
+    "enum" : "CRMLeadPaymentType"
   }, {
     "id" : "plannedReCallDate",
     "column" : "plannedReCallDate",
@@ -1202,6 +1252,12 @@
     "ar" : "المنتجات",
     "en" : "Products",
     "fields" : [ {
+      "id" : "products.color",
+      "column" : "color",
+      "ar" : "اللون",
+      "en" : "Color",
+      "type" : "Text"
+    }, {
       "id" : "products.competitorCompany",
       "column" : "competitorCompany_id",
       "ar" : "الشركة المنافسة",
@@ -1300,6 +1356,12 @@
       "en" : "Product",
       "type" : "Genericreference"
     }, {
+      "id" : "products.quantity",
+      "column" : "quantity",
+      "ar" : "الكمية",
+      "en" : "Quantity",
+      "type" : "Decimal"
+    }, {
       "id" : "products.ref1",
       "columns" : [ "ref1ActualCode", " ref1Code", " ref1EntityType", " ref1Id" ],
       "ar" : "مرجع 1",
@@ -1373,6 +1435,18 @@
       "ar" : "نص 5",
       "en" : "text5",
       "type" : "Text"
+    }, {
+      "id" : "products.totalPrice",
+      "column" : "totalPrice",
+      "ar" : "إجمالي السعر",
+      "en" : "  Total",
+      "type" : "Decimal"
+    }, {
+      "id" : "products.unitPrice",
+      "column" : "unitPrice",
+      "ar" : "سعر الوحدة",
+      "en" : "Unit Price",
+      "type" : "Decimal"
     } ]
   } ]
 }

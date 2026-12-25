@@ -1888,6 +1888,29 @@
       "type" : "FieldID"
     } ]
   }, {
+    "id" : "listBoards",
+    "table" : "ScreenModifierListBoard",
+    "joinColumn" : "screenModifier_id",
+    "ar" : "لوحات القائمة",
+    "en" : "List Boards",
+    "fields" : [ {
+      "id" : "listBoards.id",
+      "column" : "id",
+      "type" : "ID"
+    }, {
+      "id" : "listBoards.lineNumber",
+      "column" : "lineNumber",
+      "type" : "Integer"
+    }, {
+      "id" : "listBoards.listBoardConfig",
+      "column" : "listBoardConfig_id",
+      "ar" : "إعدادات لوحة القائمة",
+      "en" : "List Board Config",
+      "type" : "Reference",
+      "refTo" : "ListBoardConfig",
+      "refPath" : "/modules/basic/ListBoardConfig.html"
+    } ]
+  }, {
     "id" : "modifiedGrids",
     "table" : "ScreenGridModifier",
     "joinColumn" : "screenModifier_id",
