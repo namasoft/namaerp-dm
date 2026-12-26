@@ -1,0 +1,73 @@
+{
+  "entity" : "CRMLeadContactAttempt",
+  "table" : "CRMLeadContactAttempt",
+  "module" : "system-tables",
+  "en" : "CRM Lead Contact Attempt",
+  "page" : "https://dm.namasoft.com/modules/system-tables/CRMLeadContactAttempt.html",
+  "fields" : [ {
+    "id" : "attemptedBy",
+    "columns" : [ "attemptedByActualCode", " attemptedByCode", " attemptedByEntityType", " attemptedById" ],
+    "ar" : "سجلها",
+    "en" : "Logged By",
+    "type" : "Genericreference"
+  }, {
+    "id" : "attemptedOn",
+    "column" : "attemptedOn",
+    "ar" : "وقت المحاولة",
+    "en" : "Attempted On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "callDocument",
+    "column" : "callDocument_id",
+    "ar" : "سند الاتصال",
+    "en" : "Call Document",
+    "type" : "Reference",
+    "refTo" : "CRMCall",
+    "refPath" : "/modules/crm/CRMCall.html"
+  }, {
+    "id" : "contactChannel",
+    "column" : "contactChannel",
+    "ar" : "وسيلة التواصل",
+    "en" : "Contact Channel",
+    "type" : "Enum",
+    "enum" : "CRMContactChannel"
+  }, {
+    "id" : "contactRemarks",
+    "column" : "contactRemarks",
+    "ar" : "ملاحظات التواصل",
+    "en" : "Contact Remarks",
+    "type" : "BigText"
+  }, {
+    "id" : "contactResult",
+    "column" : "contactResult",
+    "ar" : "نتيجة التواصل",
+    "en" : "Contact Result",
+    "type" : "Enum",
+    "enum" : "CRMContactResult"
+  }, {
+    "id" : "countedAttempt",
+    "column" : "countedAttempt",
+    "ar" : "محسوبة",
+    "en" : "Counted",
+    "type" : "Boolean"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "lead",
+    "column" : "lead_id",
+    "ar" : "الخيط",
+    "en" : "Lead",
+    "type" : "Reference",
+    "refTo" : "CRMLead",
+    "refPath" : "/modules/crm/CRMLead.html"
+  }, {
+    "id" : "notCountedReason",
+    "column" : "notCountedReason",
+    "ar" : "سبب عدم الاحتساب",
+    "en" : "Not Counted Because",
+    "type" : "Enum",
+    "enum" : "CRMAttemptNotCountedReason"
+  } ]
+}

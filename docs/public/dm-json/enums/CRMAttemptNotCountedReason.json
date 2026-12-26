@@ -1,0 +1,12 @@
+{
+  "enum" : "CRMAttemptNotCountedReason",
+  "values" : [ {
+    "id" : "TooEarly",
+    "ar" : "قبل الموعد",
+    "en" : "Too Early"
+  }, {
+    "id" : "SameHour",
+    "ar" : "في ساعة محاولة سابقة",
+    "en" : "Same Hour As A Previous Attempt"
+  } ]
+}

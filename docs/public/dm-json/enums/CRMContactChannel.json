@@ -1,0 +1,20 @@
+{
+  "enum" : "CRMContactChannel",
+  "values" : [ {
+    "id" : "Call",
+    "ar" : "مكالمة",
+    "en" : "Call"
+  }, {
+    "id" : "WhatsApp",
+    "ar" : "واتساب",
+    "en" : "WhatsApp"
+  }, {
+    "id" : "Email",
+    "ar" : "الإيميل",
+    "en" : "Email"
+  }, {
+    "id" : "Other",
+    "ar" : "أخرى",
+    "en" : "Other"
+  } ]
+}

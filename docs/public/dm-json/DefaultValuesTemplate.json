@@ -221,7 +221,7 @@
   }, {
     "id" : "fieldsMap",
     "column" : "fieldsMap",
-    "ar" : "Fields Map",
+    "ar" : "خريطة الحقول",
     "en" : "Fields Map",
     "type" : "BigText"
   }, {

@@ -161,6 +161,32 @@
     "en" : "Committed Before",
     "type" : "Boolean"
   }, {
+    "id" : "contactAttemptsCount",
+    "column" : "contactAttemptsCount",
+    "ar" : "عدد المحاولات المحسوبة",
+    "en" : "Counted Attempts",
+    "type" : "Integer"
+  }, {
+    "id" : "contactChannel",
+    "column" : "contactChannel",
+    "ar" : "وسيلة التواصل",
+    "en" : "Contact Channel",
+    "type" : "Enum",
+    "enum" : "CRMContactChannel"
+  }, {
+    "id" : "contactRemarks",
+    "column" : "contactRemarks",
+    "ar" : "ملاحظات التواصل",
+    "en" : "Contact Remarks",
+    "type" : "BigText"
+  }, {
+    "id" : "contactResult",
+    "column" : "contactResult",
+    "ar" : "نتيجة التواصل",
+    "en" : "Contact Result",
+    "type" : "Enum",
+    "enum" : "CRMContactResult"
+  }, {
     "id" : "contactsGroup",
     "column" : "contactsGroup_id",
     "ar" : "مجموعة تكويد جهات الاتصال المنشأة",
@@ -220,6 +246,12 @@
     "ar" : "تصنيف العميل",
     "en" : "Customer Classification",
     "type" : "Text"
+  }, {
+    "id" : "customerResponded",
+    "column" : "customerResponded",
+    "ar" : "رد العميل",
+    "en" : "Customer Responded",
+    "type" : "Boolean"
   }, {
     "id" : "date1",
     "column" : "date1",
@@ -557,6 +589,12 @@
     "column" : "lastChangeVersion",
     "type" : "Integer"
   }, {
+    "id" : "lastContactAttemptOn",
+    "column" : "lastContactAttemptOn",
+    "ar" : "آخر محاولة تواصل",
+    "en" : "Last Contact Attempt",
+    "type" : "DateAndTime"
+  }, {
     "id" : "lastModifyTransactionId",
     "column" : "LastModifyTransactionId",
     "type" : "Text"
@@ -730,6 +768,12 @@
     "ar" : "الاسم 5",
     "en" : "Name 5",
     "type" : "Text"
+  }, {
+    "id" : "nextContactAttemptDate",
+    "column" : "nextContactAttemptDate",
+    "ar" : "موعد المحاولة التالية",
+    "en" : "Next Attempt Date",
+    "type" : "Date"
   }, {
     "id" : "ownerAssignedOn",
     "column" : "ownerAssignedOn",

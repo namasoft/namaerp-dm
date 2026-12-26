@@ -1,0 +1,82 @@
+{
+  "entity" : "CRMIncomingLeadMessage",
+  "table" : "CRMIncomingLeadMessage",
+  "module" : "system-tables",
+  "ar" : "رسالة واردة لعميل مرتقب",
+  "arPlural" : "رسائل واردة لعملاء مرتقبين",
+  "en" : "Incoming Lead Message",
+  "enPlural" : "Incoming Lead Messages",
+  "page" : "https://dm.namasoft.com/modules/system-tables/CRMIncomingLeadMessage.html",
+  "fields" : [ {
+    "id" : "customer",
+    "column" : "customer_id",
+    "ar" : "العميل",
+    "en" : "Customer",
+    "type" : "Reference",
+    "refTo" : "Customer",
+    "refPath" : "/modules/basic/Customer.html"
+  }, {
+    "id" : "errorMessage",
+    "column" : "errorMessage",
+    "ar" : "رسالة الخطأ",
+    "en" : "Error Message",
+    "type" : "BigText"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "lead",
+    "column" : "lead_id",
+    "ar" : "الخيط",
+    "en" : "Lead",
+    "type" : "Reference",
+    "refTo" : "CRMLead",
+    "refPath" : "/modules/crm/CRMLead.html"
+  }, {
+    "id" : "leadChannel",
+    "column" : "leadChannel_id",
+    "ar" : "قناة الاستقبال",
+    "en" : "Lead Channel",
+    "type" : "Reference",
+    "refTo" : "CRMLeadChannel",
+    "refPath" : "/modules/crm/CRMLeadChannel.html"
+  }, {
+    "id" : "messageBody",
+    "column" : "messageBody",
+    "ar" : "نص الرسالة",
+    "en" : "Message Body",
+    "type" : "BigText"
+  }, {
+    "id" : "phoneNumber",
+    "column" : "phoneNumber",
+    "ar" : "رقم الهاتف",
+    "en" : "Phone Number",
+    "type" : "Text"
+  }, {
+    "id" : "processedOn",
+    "column" : "processedOn",
+    "ar" : "تاريخ المعالجة",
+    "en" : "Processed On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "processingResult",
+    "column" : "processingResult",
+    "ar" : "نتيجة المعالجة",
+    "en" : "Processing Result",
+    "type" : "Enum",
+    "enum" : "CRMLeadMessageStatus"
+  }, {
+    "id" : "receivedOn",
+    "column" : "receivedOn",
+    "ar" : "تاريخ الاستلام",
+    "en" : "Received On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "senderMessageId",
+    "column" : "senderMessageId",
+    "ar" : "معرف الرسالة لدى المرسل",
+    "en" : "Sender Message ID",
+    "type" : "Text"
+  } ]
+}

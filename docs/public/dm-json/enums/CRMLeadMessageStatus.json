@@ -1,0 +1,28 @@
+{
+  "enum" : "CRMLeadMessageStatus",
+  "values" : [ {
+    "id" : "NotProcessedYet",
+    "ar" : "لم تعالج بعد",
+    "en" : "Not Processed Yet"
+  }, {
+    "id" : "LeadCreated",
+    "ar" : "أنشأت عميلا مرتقبا",
+    "en" : "Lead Created"
+  }, {
+    "id" : "AddedToLead",
+    "ar" : "أضيفت إلى عميل مرتقب",
+    "en" : "Added To Lead"
+  }, {
+    "id" : "LoggedOnly",
+    "ar" : "سجلت فقط",
+    "en" : "Logged Only"
+  }, {
+    "id" : "Ignored",
+    "ar" : "تجاهل",
+    "en" : "Ignored"
+  }, {
+    "id" : "Failed",
+    "ar" : "فشل",
+    "en" : "Failed"
+  } ]
+}
