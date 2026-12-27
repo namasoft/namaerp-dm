@@ -109,6 +109,8 @@
   }, {
     "id" : "b6",
     "column" : "b6",
+    "ar" : "Boolean 6",
+    "en" : "Boolean 6",
     "type" : "Boolean"
   }, {
     "id" : "b7",

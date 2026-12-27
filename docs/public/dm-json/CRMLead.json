@@ -873,6 +873,24 @@
     "en" : "Description",
     "type" : "BigText"
   }, {
+    "id" : "reminderNotifiedOn",
+    "column" : "reminderNotifiedOn",
+    "ar" : "وقت إرسال التذكير",
+    "en" : "Reminder Sent On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "reminderOn",
+    "column" : "reminderOn",
+    "ar" : "موعد التذكير",
+    "en" : "Reminder Time",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "reminderReason",
+    "column" : "reminderReason",
+    "ar" : "سبب التذكير",
+    "en" : "Reminder Reason",
+    "type" : "BigText"
+  }, {
     "id" : "responsibleEmployee",
     "column" : "responsibleEmployee_id",
     "ar" : "الموظف المسئول",

@@ -1,0 +1,69 @@
+{
+  "entity" : "CRMLeadReminder",
+  "table" : "CRMLeadReminder",
+  "module" : "system-tables",
+  "en" : "CRM Lead Reminder",
+  "page" : "https://dm.namasoft.com/modules/system-tables/CRMLeadReminder.html",
+  "fields" : [ {
+    "id" : "automaticReminder",
+    "column" : "automaticReminder",
+    "ar" : "تذكير تلقائي",
+    "en" : "Automatic Reminder",
+    "type" : "Boolean"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "lead",
+    "column" : "lead_id",
+    "ar" : "الخيط",
+    "en" : "Lead",
+    "type" : "Reference",
+    "refTo" : "CRMLead",
+    "refPath" : "/modules/crm/CRMLead.html"
+  }, {
+    "id" : "reminderEndedBy",
+    "columns" : [ "reminderEndedByActualCode", " reminderEndedByCode", " reminderEndedByEntityType", " reminderEndedById" ],
+    "ar" : "أنهى التذكير",
+    "en" : "Ended By",
+    "type" : "Genericreference"
+  }, {
+    "id" : "reminderEndedOn",
+    "column" : "reminderEndedOn",
+    "ar" : "وقت إنهاء التذكير",
+    "en" : "Ended On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "reminderNotifiedOn",
+    "column" : "reminderNotifiedOn",
+    "ar" : "وقت إرسال التذكير",
+    "en" : "Reminder Sent On",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "reminderOn",
+    "column" : "reminderOn",
+    "ar" : "موعد التذكير",
+    "en" : "Reminder Time",
+    "type" : "DateAndTime"
+  }, {
+    "id" : "reminderReason",
+    "column" : "reminderReason",
+    "ar" : "سبب التذكير",
+    "en" : "Reminder Reason",
+    "type" : "BigText"
+  }, {
+    "id" : "reminderSetBy",
+    "columns" : [ "reminderSetByActualCode", " reminderSetByCode", " reminderSetByEntityType", " reminderSetById" ],
+    "ar" : "حدد التذكير",
+    "en" : "Set By",
+    "type" : "Genericreference"
+  }, {
+    "id" : "reminderStatus",
+    "column" : "reminderStatus",
+    "ar" : "حالة التذكير",
+    "en" : "Reminder Status",
+    "type" : "Enum",
+    "enum" : "CRMLeadReminderStatus"
+  } ]
+}

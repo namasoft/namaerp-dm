@@ -184,6 +184,8 @@
   }, {
     "id" : "b6",
     "column" : "b6",
+    "ar" : "Boolean 6",
+    "en" : "Boolean 6",
     "type" : "Boolean"
   }, {
     "id" : "b7",
@@ -1027,6 +1029,8 @@
   }, {
     "id" : "ref10",
     "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+    "ar" : "مرجع 10",
+    "en" : "Reference 10",
     "type" : "Genericreference"
   }, {
     "id" : "ref11",
@@ -1107,10 +1111,14 @@
   }, {
     "id" : "ref8",
     "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+    "ar" : "مرجع 8",
+    "en" : "Reference 8",
     "type" : "Genericreference"
   }, {
     "id" : "ref9",
     "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+    "ar" : "مرجع 9",
+    "en" : "Reference 9",
     "type" : "Genericreference"
   }, {
     "id" : "relatedEntity1",
@@ -1687,6 +1695,8 @@
     }, {
       "id" : "details.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details.ref2",
@@ -1727,10 +1737,14 @@
     }, {
       "id" : "details.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details.relatedEntity1",
@@ -2282,6 +2296,8 @@
     }, {
       "id" : "details10.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details10.ref2",
@@ -2322,10 +2338,14 @@
     }, {
       "id" : "details10.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details10.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details10.relatedEntity1",
@@ -2877,6 +2897,8 @@
     }, {
       "id" : "details11.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details11.ref2",
@@ -2917,10 +2939,14 @@
     }, {
       "id" : "details11.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details11.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details11.relatedEntity1",
@@ -3472,6 +3498,8 @@
     }, {
       "id" : "details12.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details12.ref2",
@@ -3512,10 +3540,14 @@
     }, {
       "id" : "details12.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details12.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details12.relatedEntity1",
@@ -4067,6 +4099,8 @@
     }, {
       "id" : "details13.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details13.ref2",
@@ -4107,10 +4141,14 @@
     }, {
       "id" : "details13.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details13.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details13.relatedEntity1",
@@ -4662,6 +4700,8 @@
     }, {
       "id" : "details14.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details14.ref2",
@@ -4702,10 +4742,14 @@
     }, {
       "id" : "details14.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details14.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details14.relatedEntity1",
@@ -5257,6 +5301,8 @@
     }, {
       "id" : "details15.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details15.ref2",
@@ -5297,10 +5343,14 @@
     }, {
       "id" : "details15.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details15.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details15.relatedEntity1",
@@ -5852,6 +5902,8 @@
     }, {
       "id" : "details16.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details16.ref2",
@@ -5892,10 +5944,14 @@
     }, {
       "id" : "details16.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details16.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details16.relatedEntity1",
@@ -6447,6 +6503,8 @@
     }, {
       "id" : "details17.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details17.ref2",
@@ -6487,10 +6545,14 @@
     }, {
       "id" : "details17.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details17.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details17.relatedEntity1",
@@ -7042,6 +7104,8 @@
     }, {
       "id" : "details18.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details18.ref2",
@@ -7082,10 +7146,14 @@
     }, {
       "id" : "details18.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details18.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details18.relatedEntity1",
@@ -7637,6 +7705,8 @@
     }, {
       "id" : "details19.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details19.ref2",
@@ -7677,10 +7747,14 @@
     }, {
       "id" : "details19.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details19.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details19.relatedEntity1",
@@ -8232,6 +8306,8 @@
     }, {
       "id" : "details2.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details2.ref2",
@@ -8272,10 +8348,14 @@
     }, {
       "id" : "details2.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details2.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details2.relatedEntity1",
@@ -8827,6 +8907,8 @@
     }, {
       "id" : "details20.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details20.ref2",
@@ -8867,10 +8949,14 @@
     }, {
       "id" : "details20.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details20.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details20.relatedEntity1",
@@ -9422,6 +9508,8 @@
     }, {
       "id" : "details3.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details3.ref2",
@@ -9462,10 +9550,14 @@
     }, {
       "id" : "details3.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details3.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details3.relatedEntity1",
@@ -10017,6 +10109,8 @@
     }, {
       "id" : "details4.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details4.ref2",
@@ -10057,10 +10151,14 @@
     }, {
       "id" : "details4.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details4.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details4.relatedEntity1",
@@ -10612,6 +10710,8 @@
     }, {
       "id" : "details5.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details5.ref2",
@@ -10652,10 +10752,14 @@
     }, {
       "id" : "details5.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details5.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details5.relatedEntity1",
@@ -11207,6 +11311,8 @@
     }, {
       "id" : "details6.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details6.ref2",
@@ -11247,10 +11353,14 @@
     }, {
       "id" : "details6.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details6.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details6.relatedEntity1",
@@ -11802,6 +11912,8 @@
     }, {
       "id" : "details7.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details7.ref2",
@@ -11842,10 +11954,14 @@
     }, {
       "id" : "details7.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details7.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details7.relatedEntity1",
@@ -12397,6 +12513,8 @@
     }, {
       "id" : "details8.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details8.ref2",
@@ -12437,10 +12555,14 @@
     }, {
       "id" : "details8.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details8.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details8.relatedEntity1",
@@ -12992,6 +13114,8 @@
     }, {
       "id" : "details9.ref10",
       "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+      "ar" : "مرجع 10",
+      "en" : "Reference 10",
       "type" : "Genericreference"
     }, {
       "id" : "details9.ref2",
@@ -13032,10 +13156,14 @@
     }, {
       "id" : "details9.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "details9.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "details9.relatedEntity1",

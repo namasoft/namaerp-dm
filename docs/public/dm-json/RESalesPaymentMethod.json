@@ -1100,10 +1100,14 @@
     }, {
       "id" : "installmentInfoLines.ref8",
       "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+      "ar" : "مرجع 8",
+      "en" : "Reference 8",
       "type" : "Genericreference"
     }, {
       "id" : "installmentInfoLines.ref9",
       "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+      "ar" : "مرجع 9",
+      "en" : "Reference 9",
       "type" : "Genericreference"
     }, {
       "id" : "installmentInfoLines.remarks",

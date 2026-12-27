@@ -2099,6 +2099,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [CRMIncomingLeadMessage](https://dm.namasoft.com/dm-json/CRMIncomingLeadMessage.json): Incoming Lead Message / رسالة واردة لعميل مرتقب
 - [CRMLeadContactAttempt](https://dm.namasoft.com/dm-json/CRMLeadContactAttempt.json): CRM Lead Contact Attempt
 - [CRMLeadMovement](https://dm.namasoft.com/dm-json/CRMLeadMovement.json): CRM Lead Movement
+- [CRMLeadReminder](https://dm.namasoft.com/dm-json/CRMLeadReminder.json): CRM Lead Reminder
 - [CRMLeadStageHistory](https://dm.namasoft.com/dm-json/CRMLeadStageHistory.json): CRM Lead Stage History
 - [CapabilityUsageSysLine](https://dm.namasoft.com/dm-json/CapabilityUsageSysLine.json): Capability Usage Sys Line
 - [CashierTransactionEntry](https://dm.namasoft.com/dm-json/CashierTransactionEntry.json): Cashier Transaction Entry

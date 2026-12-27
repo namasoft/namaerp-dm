@@ -411,6 +411,18 @@
     "column" : "legalEntity_id",
     "type" : "ID"
   }, {
+    "id" : "listReminderField",
+    "column" : "listReminderField",
+    "ar" : "حقل موعد التذكير في القائمة",
+    "en" : "List Reminder Time Field",
+    "type" : "FieldID"
+  }, {
+    "id" : "listReminderReasonField",
+    "column" : "listReminderReasonField",
+    "ar" : "حقل سبب التذكير في القائمة",
+    "en" : "List Reminder Reason Field",
+    "type" : "FieldID"
+  }, {
     "id" : "listViewAlwaysApplyDefaultCriteria",
     "column" : "listViewAlwaysApplyDefaultCriteria",
     "ar" : "تطبيق المعايير الافتراضية دائما للقائمة",

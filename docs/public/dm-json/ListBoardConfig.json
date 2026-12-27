@@ -440,6 +440,18 @@
     "en" : "Description",
     "type" : "BigText"
   }, {
+    "id" : "reminderField",
+    "column" : "reminderField",
+    "ar" : "حقل موعد التذكير",
+    "en" : "Reminder Time Field",
+    "type" : "FieldID"
+  }, {
+    "id" : "reminderReasonField",
+    "column" : "reminderReasonField",
+    "ar" : "حقل سبب التذكير",
+    "en" : "Reminder Reason Field",
+    "type" : "FieldID"
+  }, {
     "id" : "reviseLevel",
     "column" : "reviseLevel",
     "ar" : "مستوى المراجعة",

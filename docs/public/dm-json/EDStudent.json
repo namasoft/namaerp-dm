@@ -178,6 +178,8 @@
   }, {
     "id" : "b6",
     "column" : "b6",
+    "ar" : "Boolean 6",
+    "en" : "Boolean 6",
     "type" : "Boolean"
   }, {
     "id" : "birthDate",
@@ -257,6 +259,12 @@
     "en" : "Date 1",
     "type" : "Date"
   }, {
+    "id" : "date10",
+    "column" : "date10",
+    "ar" : "تاريخ 10",
+    "en" : "Date10",
+    "type" : "Date"
+  }, {
     "id" : "date2",
     "column" : "date2",
     "ar" : "تـــاريخ 2",
@@ -281,6 +289,30 @@
     "en" : "Date5",
     "type" : "Date"
   }, {
+    "id" : "date6",
+    "column" : "date6",
+    "ar" : "تاريخ 6",
+    "en" : "Date6",
+    "type" : "Date"
+  }, {
+    "id" : "date7",
+    "column" : "date7",
+    "ar" : "تاريخ 7",
+    "en" : "Date7",
+    "type" : "Date"
+  }, {
+    "id" : "date8",
+    "column" : "date8",
+    "ar" : "تاريخ 8",
+    "en" : "Date8",
+    "type" : "Date"
+  }, {
+    "id" : "date9",
+    "column" : "date9",
+    "ar" : "تاريخ 9",
+    "en" : "Date9",
+    "type" : "Date"
+  }, {
     "id" : "department",
     "column" : "department_id",
     "ar" : "الإدارة",
@@ -297,6 +329,12 @@
     "column" : "description1",
     "ar" : "الوصف 1",
     "en" : "description1",
+    "type" : "Text"
+  }, {
+    "id" : "description10",
+    "column" : "description10",
+    "ar" : "الوصف 10",
+    "en" : "description 10",
     "type" : "Text"
   }, {
     "id" : "description2",
@@ -321,6 +359,30 @@
     "column" : "description5",
     "ar" : "الوصف 5",
     "en" : "description5",
+    "type" : "Text"
+  }, {
+    "id" : "description6",
+    "column" : "description6",
+    "ar" : "الوصف 6",
+    "en" : "description 6",
+    "type" : "Text"
+  }, {
+    "id" : "description7",
+    "column" : "description7",
+    "ar" : "الوصف 7",
+    "en" : "description 7",
+    "type" : "Text"
+  }, {
+    "id" : "description8",
+    "column" : "description8",
+    "ar" : "الوصف 8",
+    "en" : "description 8",
+    "type" : "Text"
+  }, {
+    "id" : "description9",
+    "column" : "description9",
+    "ar" : "الوصف 9",
+    "en" : "description 9",
     "type" : "Text"
   }, {
     "id" : "docCategory",
@@ -594,6 +656,12 @@
     "en" : "Reference 1",
     "type" : "Genericreference"
   }, {
+    "id" : "ref10",
+    "columns" : [ "ref10ActualCode", " ref10Code", " ref10EntityType", " ref10Id" ],
+    "ar" : "مرجع 10",
+    "en" : "Reference 10",
+    "type" : "Genericreference"
+  }, {
     "id" : "ref2",
     "columns" : [ "ref2ActualCode", " ref2Code", " ref2EntityType", " ref2Id" ],
     "ar" : "مرجع 2",
@@ -616,6 +684,30 @@
     "columns" : [ "ref5ActualCode", " ref5Code", " ref5EntityType", " ref5Id" ],
     "ar" : "مرجع 5",
     "en" : "Reference 5",
+    "type" : "Genericreference"
+  }, {
+    "id" : "ref6",
+    "columns" : [ "ref6ActualCode", " ref6Code", " ref6EntityType", " ref6Id" ],
+    "ar" : "مرجع 6",
+    "en" : "Reference 6",
+    "type" : "Genericreference"
+  }, {
+    "id" : "ref7",
+    "columns" : [ "ref7ActualCode", " ref7Code", " ref7EntityType", " ref7Id" ],
+    "ar" : "مرجع 7",
+    "en" : "Reference 7",
+    "type" : "Genericreference"
+  }, {
+    "id" : "ref8",
+    "columns" : [ "ref8ActualCode", " ref8Code", " ref8EntityType", " ref8Id" ],
+    "ar" : "مرجع 8",
+    "en" : "Reference 8",
+    "type" : "Genericreference"
+  }, {
+    "id" : "ref9",
+    "columns" : [ "ref9ActualCode", " ref9Code", " ref9EntityType", " ref9Id" ],
+    "ar" : "مرجع 9",
+    "en" : "Reference 9",
     "type" : "Genericreference"
   }, {
     "id" : "religion",

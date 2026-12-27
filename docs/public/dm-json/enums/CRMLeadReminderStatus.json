@@ -1,0 +1,20 @@
+{
+  "enum" : "CRMLeadReminderStatus",
+  "values" : [ {
+    "id" : "Active",
+    "ar" : "قائم",
+    "en" : "Active"
+  }, {
+    "id" : "Done",
+    "ar" : "تم",
+    "en" : "Done"
+  }, {
+    "id" : "Rescheduled",
+    "ar" : "تغير الموعد",
+    "en" : "Rescheduled"
+  }, {
+    "id" : "Cancelled",
+    "ar" : "ملغي",
+    "en" : "Cancelled"
+  } ]
+}

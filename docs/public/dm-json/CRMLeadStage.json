@@ -428,6 +428,14 @@
     "en" : "Description",
     "type" : "BigText"
   }, {
+    "id" : "returnToStage",
+    "column" : "returnToStage_id",
+    "ar" : "الانتقال إلى مرحلة عند حلول التذكير",
+    "en" : "Return To Stage When Reminder Is Due",
+    "type" : "Reference",
+    "refTo" : "CRMLeadStage",
+    "refPath" : "/modules/crm/CRMLeadStage.html"
+  }, {
     "id" : "reviseLevel",
     "column" : "reviseLevel",
     "ar" : "مستوى المراجعة",
