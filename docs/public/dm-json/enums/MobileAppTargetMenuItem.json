@@ -422,5 +422,9 @@
     "id" : "SIAllocation",
     "ar" : "تخصيص سيارة",
     "en" : "Car Allocation"
+  }, {
+    "id" : "WebApp",
+    "ar" : "تطبيق ويب",
+    "en" : "Web App"
   } ]
 }

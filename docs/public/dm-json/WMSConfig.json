@@ -492,6 +492,12 @@
       "column" : "lineNumber",
       "type" : "Integer"
     }, {
+      "id" : "mobilePickingItemsDisplayConfig.lockPickingDocToOneUser",
+      "column" : "lockPickingDocToOneUser",
+      "ar" : "قصر سند التجهيز على مستخدم واحد",
+      "en" : "Lock Picking Document To One User",
+      "type" : "Boolean"
+    }, {
       "id" : "mobilePickingItemsDisplayConfig.packagingSortOrder",
       "column" : "packagingSortOrder",
       "ar" : "ترتيب التغليف الافتراضي",

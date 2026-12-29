@@ -1030,6 +1030,13 @@
     "column" : "usageCapability_id",
     "type" : "ID"
   }, {
+    "id" : "useOnlyWithPaymentGateway",
+    "column" : "useOnlyWithPaymentGateway",
+    "ar" : "تستخدم فقط مع بوابة الدفع (Payment Gateway)",
+    "en" : "Use Only With Payment Gateway",
+    "type" : "Boolean",
+    "feature" : "m:basic-payment-gateway"
+  }, {
     "id" : "useToSellAndPurchaseRewardPoints",
     "column" : "useToSellAndPurchaseRewardPoints",
     "ar" : "تستخدم لشراء وبيع نقاط الولاء",

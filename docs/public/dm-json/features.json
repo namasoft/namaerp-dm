@@ -47069,6 +47069,9 @@
       "entity" : "PGWMethodGroup",
       "field" : "details.pgwProperties.terminalId"
     }, {
+      "entity" : "PaymentMethod",
+      "field" : "useOnlyWithPaymentGateway"
+    }, {
       "entity" : "PaymentOrder",
       "field" : "paymentTerminal"
     }, {

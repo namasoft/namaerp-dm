@@ -767,6 +767,10 @@
     "en" : "Noon Contract Codes",
     "type" : "Text"
   }, {
+    "id" : "noonInvoiceNrLineFieldId",
+    "column" : "noonInvoiceNrLineFieldId",
+    "type" : "FieldID"
+  }, {
     "id" : "noonPrivateKey",
     "column" : "noonPrivateKey",
     "ar" : "المفتاح الخاص لنون",
