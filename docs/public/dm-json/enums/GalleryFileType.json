@@ -1,0 +1,40 @@
+{
+  "enum" : "GalleryFileType",
+  "values" : [ {
+    "id" : "Image",
+    "ar" : "الصورة",
+    "en" : "Image"
+  }, {
+    "id" : "Video",
+    "ar" : "Video",
+    "en" : "Video"
+  }, {
+    "id" : "Audio",
+    "ar" : "Audio",
+    "en" : "Audio"
+  }, {
+    "id" : "Pdf",
+    "ar" : "PDF",
+    "en" : "PDF"
+  }, {
+    "id" : "Document",
+    "ar" : "المستند",
+    "en" : "Document"
+  }, {
+    "id" : "Spreadsheet",
+    "ar" : "جدول بيانات",
+    "en" : "Spreadsheet"
+  }, {
+    "id" : "Presentation",
+    "ar" : "عرض تقديمي",
+    "en" : "Presentation"
+  }, {
+    "id" : "Archive",
+    "ar" : "أرشيف",
+    "en" : "Archive"
+  }, {
+    "id" : "Other",
+    "ar" : "أخرى",
+    "en" : "Other"
+  } ]
+}

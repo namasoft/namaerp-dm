@@ -1,0 +1,65 @@
+{
+  "entity" : "GalleryItem",
+  "table" : "GalleryItem",
+  "module" : "system-tables",
+  "en" : "Gallery Item",
+  "page" : "https://dm.namasoft.com/modules/system-tables/GalleryItem.html",
+  "fields" : [ {
+    "id" : "attachment",
+    "column" : "attachment_id",
+    "ar" : "مرفق",
+    "en" : "Attachment",
+    "type" : "Binary",
+    "refTo" : "LargeData",
+    "refPath" : "/modules/system-tables/LargeData.html"
+  }, {
+    "id" : "fileName",
+    "column" : "fileName",
+    "ar" : "اسم الملف",
+    "en" : "File Name",
+    "type" : "Text"
+  }, {
+    "id" : "fileSize",
+    "column" : "fileSize",
+    "ar" : "حجم الملف (بايت)",
+    "en" : "File Size (Bytes)",
+    "type" : "Long"
+  }, {
+    "id" : "fileType",
+    "column" : "fileType",
+    "ar" : "نوع الملف",
+    "en" : "File Type",
+    "type" : "Enum",
+    "enum" : "GalleryFileType"
+  }, {
+    "id" : "id",
+    "column" : "id",
+    "type" : "ID"
+  }, {
+    "id" : "owner",
+    "columns" : [ "ownerActualCode", " ownerCode", " ownerEntityType", " ownerId" ],
+    "ar" : " مالك المستند",
+    "en" : " Document Owner",
+    "type" : "Genericreference"
+  }, {
+    "id" : "sortOrder",
+    "column" : "sortOrder",
+    "ar" : "الترتيب",
+    "en" : "Sort Order",
+    "type" : "Integer"
+  }, {
+    "id" : "uploadedBy",
+    "column" : "uploadedBy_id",
+    "ar" : "رفع بواسطة",
+    "en" : "Uploaded By",
+    "type" : "Reference",
+    "refTo" : "NaMaUser",
+    "refPath" : "/modules/system-tables/NaMaUser.html"
+  }, {
+    "id" : "uploadedOn",
+    "column" : "uploadedOn",
+    "ar" : "تاريخ الرفع",
+    "en" : "Uploaded On",
+    "type" : "DateAndTime"
+  } ]
+}

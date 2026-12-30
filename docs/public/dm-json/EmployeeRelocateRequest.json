@@ -92,6 +92,22 @@
     "refTo" : "ApprovalCase",
     "refPath" : "/modules/system-tables/ApprovalCase.html"
   }, {
+    "id" : "currentDepartmentSection",
+    "column" : "currentDepartmentSection_id",
+    "ar" : "القسم الوظيفي الحالي",
+    "en" : "Current Department Section",
+    "type" : "Reference",
+    "refTo" : "DepartmentSection",
+    "refPath" : "/modules/basic/DepartmentSection.html"
+  }, {
+    "id" : "currentEmployeeDepartment",
+    "column" : "currentEmployeeDepartment_id",
+    "ar" : "إدارة الموظف الحالية",
+    "en" : "Current Employee Department",
+    "type" : "Reference",
+    "refTo" : "EmployeeDepartment",
+    "refPath" : "/modules/basic/EmployeeDepartment.html"
+  }, {
     "id" : "currentVersion",
     "column" : "currentVersion",
     "ar" : "النسخة الحالية",
@@ -297,6 +313,12 @@
     "refTo" : "FiscalYear",
     "refPath" : "/modules/basic/FiscalYear.html"
   }, {
+    "id" : "fromDate",
+    "column" : "fromDate",
+    "ar" : "من تاريخ",
+    "en" : "From Date",
+    "type" : "Date"
+  }, {
     "id" : "fromDoc",
     "columns" : [ "fromDoc_ActualCode", " fromDoc_Code", " fromDoc_type", " fromDoc_id" ],
     "ar" : "بناءً على",
@@ -412,6 +434,14 @@
     "ar" : "رقم 5",
     "en" : "Number 5",
     "type" : "Decimal"
+  }, {
+    "id" : "newDepartmentSection",
+    "column" : "newDepartmentSection_id",
+    "ar" : "القسم الوظيفي الجديد",
+    "en" : "New Department Section",
+    "type" : "Reference",
+    "refTo" : "DepartmentSection",
+    "refPath" : "/modules/basic/DepartmentSection.html"
   }, {
     "id" : "newEmpDimensions.analysisSet",
     "column" : "newEmpDimsAnalysisSet_id",
@@ -586,6 +616,12 @@
     "column" : "sector_id",
     "type" : "ID"
   }, {
+    "id" : "temporaryRelocation",
+    "column" : "temporaryRelocation",
+    "ar" : "نقل مؤقت",
+    "en" : "Temporary Relocation",
+    "type" : "Boolean"
+  }, {
     "id" : "term",
     "column" : "term_id",
     "ar" : "توجيه المستند",
@@ -597,6 +633,12 @@
     "id" : "termConfigXml",
     "column" : "termConfigXml",
     "type" : "BigText"
+  }, {
+    "id" : "toDate",
+    "column" : "toDate",
+    "ar" : "إلى تاريخ",
+    "en" : "To Date",
+    "type" : "Date"
   }, {
     "id" : "updateCapability",
     "column" : "updateCapability_id",

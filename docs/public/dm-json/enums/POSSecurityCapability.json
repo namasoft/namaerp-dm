@@ -392,5 +392,9 @@
     "id" : "CanOpenNewPOSScreen",
     "ar" : "إمكانية فتح شاشة نقاط البيع الجديدة",
     "en" : "Can Open New POS Screen"
+  }, {
+    "id" : "PreventDuplicatingLines",
+    "ar" : "منع تكرار سطور الأصناف",
+    "en" : "Prevent Duplicating Item Lines"
   } ]
 }

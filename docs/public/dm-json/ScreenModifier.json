@@ -1196,6 +1196,52 @@
       "type" : "BigText"
     } ]
   }, {
+    "id" : "addedBlocks",
+    "table" : "ScreenBlockAdder",
+    "joinColumn" : "screenModifier_id",
+    "ar" : "إضافة بلوكات",
+    "en" : "Add Blocks",
+    "fields" : [ {
+      "id" : "addedBlocks.arTitle",
+      "column" : "arTitle",
+      "ar" : "العنوان العربي",
+      "en" : "Arabic Title",
+      "type" : "Text"
+    }, {
+      "id" : "addedBlocks.blockOrder",
+      "column" : "blockOrder",
+      "ar" : "الترتيب",
+      "en" : "Order",
+      "type" : "Integer"
+    }, {
+      "id" : "addedBlocks.blockType",
+      "column" : "blockType",
+      "ar" : "نوع البلوك",
+      "en" : "Block Type",
+      "type" : "Enum",
+      "enum" : "ScreenAddedBlockType"
+    }, {
+      "id" : "addedBlocks.enTitle",
+      "column" : "enTitle",
+      "ar" : "العنوان الإنجليزي",
+      "en" : "English Title",
+      "type" : "Text"
+    }, {
+      "id" : "addedBlocks.id",
+      "column" : "id",
+      "type" : "ID"
+    }, {
+      "id" : "addedBlocks.lineNumber",
+      "column" : "lineNumber",
+      "type" : "Integer"
+    }, {
+      "id" : "addedBlocks.pageNumber",
+      "column" : "pageNumber",
+      "ar" : "رقم الصفحة",
+      "en" : "Page Number",
+      "type" : "Text"
+    } ]
+  }, {
     "id" : "addedGrids",
     "table" : "ScreenGridAdder",
     "joinColumn" : "screenModifier_id",

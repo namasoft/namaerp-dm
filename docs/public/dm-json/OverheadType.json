@@ -205,6 +205,12 @@
     "column" : "firstAuthor_id",
     "type" : "ID"
   }, {
+    "id" : "fromDate",
+    "column" : "fromDate",
+    "ar" : "من تاريخ",
+    "en" : "From Date",
+    "type" : "Date"
+  }, {
     "id" : "generatedByLine",
     "column" : "generatedByLine",
     "ar" : "كود سطر الإنشاء",
@@ -429,6 +435,12 @@
     "en" : "System Generated Code Prefix",
     "type" : "Text"
   }, {
+    "id" : "toDate",
+    "column" : "toDate",
+    "ar" : "إلى تاريخ",
+    "en" : "To Date",
+    "type" : "Date"
+  }, {
     "id" : "updateCapability",
     "column" : "updateCapability_id",
     "ar" : "صلاحية التعديل",
@@ -624,6 +636,12 @@
       "refTo" : "ItemSection",
       "refPath" : "/modules/supplychain/ItemSection.html"
     }, {
+      "id" : "details.fromDate",
+      "column" : "fromDate",
+      "ar" : "من تاريخ",
+      "en" : "From Date",
+      "type" : "Date"
+    }, {
       "id" : "details.id",
       "column" : "id",
       "type" : "ID"
@@ -646,6 +664,12 @@
       "en" : "Name",
       "type" : "Text"
     }, {
+      "id" : "details.operationSeq",
+      "column" : "operationSeq",
+      "ar" : "م. العملية",
+      "en" : "Operation Seq.",
+      "type" : "Integer"
+    }, {
       "id" : "details.overheadCalcuationType",
       "column" : "overheadCalcuationType",
       "ar" : "النوع",
@@ -653,11 +677,23 @@
       "type" : "Enum",
       "enum" : "OverheadCalcuationType"
     }, {
+      "id" : "details.overheadWeightFactor",
+      "column" : "overheadWeightFactor",
+      "ar" : "معامل الوزن لاحتساب التكاليف غير المباشرة",
+      "en" : "Overhead Weight Factor",
+      "type" : "Decimal"
+    }, {
       "id" : "details.scriptStatment",
       "column" : "scriptStatment",
       "ar" : "سيناريو",
       "en" : "Script Statement",
       "type" : "Text"
+    }, {
+      "id" : "details.toDate",
+      "column" : "toDate",
+      "ar" : "إلى تاريخ",
+      "en" : "To Date",
+      "type" : "Date"
     }, {
       "id" : "details.value",
       "column" : "value",

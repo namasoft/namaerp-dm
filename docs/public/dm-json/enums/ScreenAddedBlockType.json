@@ -1,0 +1,12 @@
+{
+  "enum" : "ScreenAddedBlockType",
+  "values" : [ {
+    "id" : "Discussions",
+    "ar" : "نقاشات",
+    "en" : "Discussions"
+  }, {
+    "id" : "Gallery",
+    "ar" : "معرض الملفات",
+    "en" : "Gallery"
+  } ]
+}

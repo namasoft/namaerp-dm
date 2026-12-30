@@ -98,5 +98,9 @@
     "id" : "EscalateToDirectSupervisor",
     "ar" : "تصعيد إلى المشرف المباشر",
     "en" : "Escalate To Direct Supervisor"
+  }, {
+    "id" : "ModifiedGallery",
+    "ar" : "تعديل معرض الملفات",
+    "en" : "Gallery Modified"
   } ]
 }

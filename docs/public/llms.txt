@@ -2205,6 +2205,7 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [FinancialPaperStatusEntry](https://dm.namasoft.com/dm-json/FinancialPaperStatusEntry.json): Financial Paper Status Entry
 - [FixedDepositInterestEntry](https://dm.namasoft.com/dm-json/FixedDepositInterestEntry.json): Fixed Deposit Interest Entry
 - [FreeItemSysLine](https://dm.namasoft.com/dm-json/FreeItemSysLine.json): Free Item Sys Line
+- [GalleryItem](https://dm.namasoft.com/dm-json/GalleryItem.json): Gallery Item
 - [GoPayInvoiceEntry](https://dm.namasoft.com/dm-json/GoPayInvoiceEntry.json): Go Pay Invoice Entry
 - [GoPayPaymentEntry](https://dm.namasoft.com/dm-json/GoPayPaymentEntry.json): Go Pay Payment Entry
 - [GrantedDevice](https://dm.namasoft.com/dm-json/GrantedDevice.json): Granted Device
