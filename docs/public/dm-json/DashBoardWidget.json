@@ -818,6 +818,20 @@
     "column" : "viewCapability_id",
     "type" : "ID"
   }, {
+    "id" : "webApp",
+    "column" : "webApp_id",
+    "ar" : "تطبيق الويب",
+    "en" : "Web App",
+    "type" : "Reference",
+    "refTo" : "WebApp",
+    "refPath" : "/modules/basic/WebApp.html"
+  }, {
+    "id" : "webAppPage",
+    "column" : "webAppPage",
+    "ar" : "صفحة داخل تطبيق الويب",
+    "en" : "Web App Page",
+    "type" : "Text"
+  }, {
     "id" : "wizardDataSource",
     "column" : "wizardDataSource_id",
     "ar" : "مصدر بيانات المعالج",
