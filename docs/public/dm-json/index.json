@@ -19409,6 +19409,72 @@
       "table" : "SIPurchaseOrderPaySchedule"
     } ]
   }, {
+    "name" : "SIPurchaseQuotation",
+    "table" : "SIPurchaseQuotation",
+    "module" : "srvcenter-subitems",
+    "ar" : "عرض أسعار مشتريات سيارة",
+    "en" : "Car Purchase Quotation",
+    "details" : [ {
+      "id" : "details",
+      "table" : "SIPurchaseQuotationLine"
+    }, {
+      "id" : "externalPaymentLines",
+      "table" : "SIPurchaseQuotationExternalPayLine"
+    }, {
+      "id" : "paymentLines",
+      "table" : "SIPurchaseQuotationPaymentLine"
+    }, {
+      "id" : "purchaseTermsLines",
+      "table" : "SIPurchaseQuotationStandardTermsLine"
+    }, {
+      "id" : "scheduleLines",
+      "table" : "SIPurchaseQuotationPaySchedule"
+    } ]
+  }, {
+    "name" : "SIPurchaseQuotationRequest",
+    "table" : "SIPurchaseQuotationRequest",
+    "module" : "srvcenter-subitems",
+    "ar" : "طلب عرض أسعار مشتريات سيارة",
+    "en" : "Car Purchase Quotation Request",
+    "details" : [ {
+      "id" : "details",
+      "table" : "SIPurchaseQuotationRequestLine"
+    }, {
+      "id" : "externalPaymentLines",
+      "table" : "SIPurchaseQuotationRequestExternalPayLine"
+    }, {
+      "id" : "paymentLines",
+      "table" : "SIPurchaseQuotationRequestPaymentLine"
+    }, {
+      "id" : "purchaseTermsLines",
+      "table" : "SIPurchaseQuotationRequestStandardTermsLine"
+    }, {
+      "id" : "scheduleLines",
+      "table" : "SIPurchaseQuotationRequestPaySchedule"
+    } ]
+  }, {
+    "name" : "SIPurchaseRequest",
+    "table" : "SIPurchaseRequest",
+    "module" : "srvcenter-subitems",
+    "ar" : "طلب شراء سيارة",
+    "en" : "Car Purchase Request",
+    "details" : [ {
+      "id" : "details",
+      "table" : "SIPurchaseRequestLine"
+    }, {
+      "id" : "externalPaymentLines",
+      "table" : "SIPurchaseRequestExternalPayLine"
+    }, {
+      "id" : "paymentLines",
+      "table" : "SIPurchaseRequestPaymentLine"
+    }, {
+      "id" : "purchaseTermsLines",
+      "table" : "SIPurchaseRequestStandardTermsLine"
+    }, {
+      "id" : "scheduleLines",
+      "table" : "SIPurchaseRequestPaySchedule"
+    } ]
+  }, {
     "name" : "SIPurchaseReturn",
     "table" : "SIPurchaseReturn",
     "module" : "srvcenter-subitems",

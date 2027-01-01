@@ -769,6 +769,8 @@
   }, {
     "id" : "noonInvoiceNrLineFieldId",
     "column" : "noonInvoiceNrLineFieldId",
+    "ar" : "حقل رقم فاتورة نون في السطر",
+    "en" : "Noon Invoice Number Line Field Id",
     "type" : "FieldID"
   }, {
     "id" : "noonPrivateKey",

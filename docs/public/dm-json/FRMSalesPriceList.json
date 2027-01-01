@@ -754,11 +754,23 @@
       "refTo" : "Currency",
       "refPath" : "/modules/basic/Currency.html"
     }, {
+      "id" : "customClearanceDetails.priceListLine.estimatedDuration",
+      "column" : "estimatedDuration",
+      "ar" : "الفترة المتوقعة",
+      "en" : "Estimated Duration",
+      "type" : "Text"
+    }, {
       "id" : "customClearanceDetails.priceListLine.estimatedTime",
       "column" : "estimatedTime",
       "ar" : "الوقت المتوقع (يوم)",
       "en" : "Estimated Time (day/s)",
       "type" : "Decimal"
+    }, {
+      "id" : "customClearanceDetails.priceListLine.freeTime",
+      "column" : "freeTime",
+      "ar" : "فترة السماح",
+      "en" : "Free Time",
+      "type" : "Text"
     }, {
       "id" : "customClearanceDetails.priceListLine.frequency",
       "column" : "frequency",
@@ -1009,11 +1021,23 @@
       "refTo" : "Currency",
       "refPath" : "/modules/basic/Currency.html"
     }, {
+      "id" : "gensetDetails.priceListLine.estimatedDuration",
+      "column" : "estimatedDuration",
+      "ar" : "الفترة المتوقعة",
+      "en" : "Estimated Duration",
+      "type" : "Text"
+    }, {
       "id" : "gensetDetails.priceListLine.estimatedTime",
       "column" : "estimatedTime",
       "ar" : "الوقت المتوقع (يوم)",
       "en" : "Estimated Time (day/s)",
       "type" : "Decimal"
+    }, {
+      "id" : "gensetDetails.priceListLine.freeTime",
+      "column" : "freeTime",
+      "ar" : "فترة السماح",
+      "en" : "Free Time",
+      "type" : "Text"
     }, {
       "id" : "gensetDetails.priceListLine.frequency",
       "column" : "frequency",
@@ -1276,11 +1300,23 @@
       "refTo" : "Currency",
       "refPath" : "/modules/basic/Currency.html"
     }, {
+      "id" : "oceanFreightDetails.priceListLine.estimatedDuration",
+      "column" : "estimatedDuration",
+      "ar" : "الفترة المتوقعة",
+      "en" : "Estimated Duration",
+      "type" : "Text"
+    }, {
       "id" : "oceanFreightDetails.priceListLine.estimatedTime",
       "column" : "estimatedTime",
       "ar" : "الوقت المتوقع (يوم)",
       "en" : "Estimated Time (day/s)",
       "type" : "Decimal"
+    }, {
+      "id" : "oceanFreightDetails.priceListLine.freeTime",
+      "column" : "freeTime",
+      "ar" : "فترة السماح",
+      "en" : "Free Time",
+      "type" : "Text"
     }, {
       "id" : "oceanFreightDetails.priceListLine.frequency",
       "column" : "frequency",
@@ -1529,11 +1565,23 @@
       "refTo" : "Currency",
       "refPath" : "/modules/basic/Currency.html"
     }, {
+      "id" : "othersDetails.priceListLine.estimatedDuration",
+      "column" : "estimatedDuration",
+      "ar" : "الفترة المتوقعة",
+      "en" : "Estimated Duration",
+      "type" : "Text"
+    }, {
       "id" : "othersDetails.priceListLine.estimatedTime",
       "column" : "estimatedTime",
       "ar" : "الوقت المتوقع (يوم)",
       "en" : "Estimated Time (day/s)",
       "type" : "Decimal"
+    }, {
+      "id" : "othersDetails.priceListLine.freeTime",
+      "column" : "freeTime",
+      "ar" : "فترة السماح",
+      "en" : "Free Time",
+      "type" : "Text"
     }, {
       "id" : "othersDetails.priceListLine.frequency",
       "column" : "frequency",
@@ -1784,11 +1832,23 @@
       "refTo" : "Currency",
       "refPath" : "/modules/basic/Currency.html"
     }, {
+      "id" : "truckingDetails.priceListLine.estimatedDuration",
+      "column" : "estimatedDuration",
+      "ar" : "الفترة المتوقعة",
+      "en" : "Estimated Duration",
+      "type" : "Text"
+    }, {
       "id" : "truckingDetails.priceListLine.estimatedTime",
       "column" : "estimatedTime",
       "ar" : "الوقت المتوقع (يوم)",
       "en" : "Estimated Time (day/s)",
       "type" : "Decimal"
+    }, {
+      "id" : "truckingDetails.priceListLine.freeTime",
+      "column" : "freeTime",
+      "ar" : "فترة السماح",
+      "en" : "Free Time",
+      "type" : "Text"
     }, {
       "id" : "truckingDetails.priceListLine.frequency",
       "column" : "frequency",

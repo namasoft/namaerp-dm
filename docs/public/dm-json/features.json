@@ -3008,6 +3008,60 @@
       "entity" : "SIPurchaseOrder",
       "field" : "paymentLines.paymentValue"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.totalPaymentMethods"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.totalPaymentMethodShare"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.feesTaxValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.feesValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.paymentValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.totalPaymentMethods"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.totalPaymentMethodShare"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.feesTaxValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.feesValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.paymentValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.totalPaymentMethods"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.totalPaymentMethodShare"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.afterFeesValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.feesTaxValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.feesValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.paymentValue"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "money.totalPaymentMethods"
     }, {
@@ -4677,6 +4731,15 @@
       "detail" : "scheduleLines"
     }, {
       "entity" : "SIPurchaseOrder",
+      "detail" : "scheduleLines"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "detail" : "scheduleLines"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "detail" : "scheduleLines"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "detail" : "scheduleLines"
     }, {
       "entity" : "SISalesApproval",
@@ -7552,6 +7615,240 @@
       "field" : "scheduleLines.text1"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "scheduleLines.text2"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.attachment"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.attachment1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.b1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.b2"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.b3"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.date1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.date2"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.id"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.installmentCode"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.installmentDescription"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.installmentDoc"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.n1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.n2"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.paid"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.paidValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.paymentDate"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.paymentPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.paymentValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.ref1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.ref2"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.remaining"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.remarks"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.selected"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.systemPaid"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.text1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "scheduleLines.text2"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.attachment"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.attachment1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.b1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.b2"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.b3"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.date1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.date2"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.id"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.installmentCode"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.installmentDescription"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.installmentDoc"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.n1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.n2"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.paid"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.paidValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.paymentDate"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.paymentPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.paymentValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.ref1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.ref2"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.remaining"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.remarks"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.selected"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.systemPaid"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.text1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "scheduleLines.text2"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.attachment"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.attachment1"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.b1"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.b2"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.b3"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.date1"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.date2"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.id"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.installmentCode"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.installmentDescription"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.installmentDoc"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.n1"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.n2"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.paid"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.paidValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.paymentDate"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.paymentPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.paymentValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.ref1"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.ref2"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.remaining"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.remarks"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.selected"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.systemPaid"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "scheduleLines.text1"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "scheduleLines.text2"
     }, {
       "entity" : "SISalesApproval",
@@ -10662,6 +10959,24 @@
       "field" : "details.specificDimensions.activePerc"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.specificDimensions.inactivePerc"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.activePerc"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.inactivePerc"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.activePerc"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.inactivePerc"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.activePerc"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.specificDimensions.inactivePerc"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -14865,6 +15180,60 @@
       "field" : "details.price.discount1.percentage"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.price.discount1.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount1Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount1.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount1.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount1.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount1.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount1Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount1.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount1.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount1.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount1.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount1"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount1Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount1.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount1.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount1.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.price.discount1.value"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -19298,6 +19667,60 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.price.discount2.value"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount2"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount2Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount2.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount2.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount2.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount2.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount2"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount2Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount2.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount2.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount2.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount2.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount2"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount2Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount2.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount2.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount2.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount2.value"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "money.afterDiscount2"
     }, {
@@ -23070,6 +23493,60 @@
       "field" : "details.price.discount3.percentage"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.price.discount3.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount3"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount3Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount3.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount3.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount3.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount3.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount3"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount3Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount3.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount3.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount3.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount3.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount3"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount3Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount3.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount3.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount3.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.price.discount3.value"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -26846,6 +27323,60 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.price.discount4.value"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount4"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount4Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount4.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount4.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount4.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount4.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount4"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount4Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount4.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount4.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount4.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount4.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount4"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount4Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount4.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount4.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount4.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount4.value"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "money.afterDiscount4"
     }, {
@@ -30582,6 +31113,60 @@
       "field" : "details.price.discount5.percentage"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.price.discount5.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount5"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount5Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount5.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount5.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount5.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount5.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount5"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount5Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount5.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount5.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount5.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount5.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount5"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount5Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount5.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount5.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount5.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.price.discount5.value"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -34322,6 +34907,60 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.price.discount6.value"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount6"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount6Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount6.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount6.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount6.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount6.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount6"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount6Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount6.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount6.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount6.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount6.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount6"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount6Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount6.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount6.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount6.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount6.value"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "money.afterDiscount6"
     }, {
@@ -38058,6 +38697,60 @@
       "field" : "details.price.discount7.percentage"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.price.discount7.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount7"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount7Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount7.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount7.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount7.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount7.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount7"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount7Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount7.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount7.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount7.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount7.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount7"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount7Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount7.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount7.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount7.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.price.discount7.value"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -41798,6 +42491,60 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.price.discount8.value"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterDiscount8"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.discount8Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount8.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount8.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount8.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.discount8.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterDiscount8"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.discount8Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount8.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount8.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount8.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.discount8.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterDiscount8"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.discount8Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount8.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount8.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount8.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.discount8.value"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "money.afterDiscount8"
     }, {
@@ -45455,6 +46202,15 @@
       "entity" : "SIPurchaseOrder",
       "field" : "issueDate"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "issueDate"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "issueDate"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "issueDate"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "issueDate"
     }, {
@@ -47658,6 +48414,123 @@
       "field" : "paymentLines.pgwProperties.stanNum"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "paymentLines.pgwProperties.terminalId"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.authCode"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.cardType"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.de55Response"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.ecrRefNum"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.failureMessage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.maskedCardNumber"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.merchantId"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.paidFromTerminal"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.panNum"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.respCode"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.schemeId"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.stanNum"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "paymentLines.pgwProperties.terminalId"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.authCode"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.cardType"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.de55Response"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.ecrRefNum"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.failureMessage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.maskedCardNumber"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.merchantId"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.paidFromTerminal"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.panNum"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.respCode"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.schemeId"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.stanNum"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "paymentLines.pgwProperties.terminalId"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.authCode"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.cardType"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.de55Response"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.ecrRefNum"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.failureMessage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.maskedCardNumber"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.merchantId"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.paidFromTerminal"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.panNum"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.respCode"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.schemeId"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "paymentLines.pgwProperties.stanNum"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "paymentLines.pgwProperties.terminalId"
     }, {
       "entity" : "SISalesApproval",
@@ -50701,6 +51574,33 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.quantity.quantity.secondQty.uom"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.baseQty.uom"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.quantity.primeQty.uom"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.quantity.secondQty.uom"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.baseQty.uom"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.quantity.primeQty.uom"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.quantity.secondQty.uom"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.baseQty.uom"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.quantity.primeQty.uom"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.quantity.secondQty.uom"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.quantity.baseQty.uom"
     }, {
@@ -53641,6 +54541,15 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.retestDate"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.retestDate"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.retestDate"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.retestDate"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.retestDate"
     }, {
@@ -56138,6 +57047,33 @@
       "field" : "details.productionDate"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.specificDimensions.lotId"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.expiryDate"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.productionDate"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.lotId"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.expiryDate"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.productionDate"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.lotId"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.expiryDate"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.productionDate"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.specificDimensions.lotId"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -61985,6 +62921,69 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.specificDimensions.measures"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.calculationFormula"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.measureQty"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.measures.clippedLength1"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.measures.length"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.measures.text"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.measures.width"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.measures"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.calculationFormula"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.measureQty"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.measures.clippedLength1"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.measures.length"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.measures.text"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.measures.width"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.measures"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.calculationFormula"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.measureQty"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.measures.clippedLength1"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.measures.length"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.measures.text"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.measures.width"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.measures"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.calculationFormula"
     }, {
@@ -64071,6 +65070,15 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.specificDimensions.box"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.box"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.box"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.box"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.specificDimensions.box"
     }, {
@@ -65838,6 +66846,24 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.specificDimensions.revisionId"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.revisionName"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.revisionId"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.revisionName"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.revisionId"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.revisionName"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.revisionId"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.revisionName"
     }, {
@@ -66665,6 +67691,18 @@
       "entity" : "ChargeItemInvoice",
       "field" : "details.price.tax4.value"
     }, {
+      "entity" : "ConsolidatedPVRequest",
+      "field" : "details.tax1Percentage"
+    }, {
+      "entity" : "ConsolidatedPVRequest",
+      "field" : "details.tax1Value"
+    }, {
+      "entity" : "ConsolidatedPVRequest",
+      "field" : "details.tax2Percentage"
+    }, {
+      "entity" : "ConsolidatedPVRequest",
+      "field" : "details.tax2Value"
+    }, {
       "entity" : "ConsolidatedPurchaseReq",
       "field" : "allowEditingHdrTaxInDetails"
     }, {
@@ -66793,6 +67831,18 @@
     }, {
       "entity" : "ConsolidatedPurchaseReq",
       "field" : "requestsLines.price.tax4.value"
+    }, {
+      "entity" : "ConsolidatedRVRequest",
+      "field" : "details.tax1Percentage"
+    }, {
+      "entity" : "ConsolidatedRVRequest",
+      "field" : "details.tax1Value"
+    }, {
+      "entity" : "ConsolidatedRVRequest",
+      "field" : "details.tax2Percentage"
+    }, {
+      "entity" : "ConsolidatedRVRequest",
+      "field" : "details.tax2Value"
     }, {
       "entity" : "ContrEmployeeEquipInvoice",
       "field" : "allowEditingHdrTaxInDetails"
@@ -78572,6 +79622,18 @@
       "entity" : "OutsourceRequest",
       "field" : "money.tax4Total"
     }, {
+      "entity" : "PVRequest",
+      "field" : "details.tax1Percentage"
+    }, {
+      "entity" : "PVRequest",
+      "field" : "details.tax1Value"
+    }, {
+      "entity" : "PVRequest",
+      "field" : "details.tax2Percentage"
+    }, {
+      "entity" : "PVRequest",
+      "field" : "details.tax2Value"
+    }, {
       "entity" : "PaymentOrder",
       "field" : "lines.tax1Percentage"
     }, {
@@ -80690,6 +81752,18 @@
       "entity" : "REWaiverDoc",
       "field" : "details.tax2.value"
     }, {
+      "entity" : "RVRequest",
+      "field" : "details.tax1Percentage"
+    }, {
+      "entity" : "RVRequest",
+      "field" : "details.tax1Value"
+    }, {
+      "entity" : "RVRequest",
+      "field" : "details.tax2Percentage"
+    }, {
+      "entity" : "RVRequest",
+      "field" : "details.tax2Value"
+    }, {
       "entity" : "RecallCampaign",
       "field" : "materials.tax1.afterValue"
     }, {
@@ -81987,6 +83061,249 @@
       "field" : "details.price.tax4.percentage"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.price.tax4.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "allowEditingHdrTaxInDetails"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "modifiableTax"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterHTaxValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.afterTaxValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.tax1Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.tax2Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.tax3Per"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.tax3Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.tax4Per"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "money.tax4Total"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "taxable"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax1.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax1.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax1.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax1.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax2.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax2.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax2.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax2.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax3.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax3.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax3.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax3.value"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax4.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax4.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax4.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.price.tax4.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "allowEditingHdrTaxInDetails"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "modifiableTax"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterHTaxValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.afterTaxValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.tax1Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.tax2Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.tax3Per"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.tax3Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.tax4Per"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "money.tax4Total"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "taxable"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax1.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax1.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax1.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax1.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax2.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax2.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax2.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax2.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax3.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax3.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax3.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax3.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax4.afterValue"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax4.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax4.percentage"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.price.tax4.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "allowEditingHdrTaxInDetails"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "modifiableTax"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterHTaxValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.afterTaxValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.tax1Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.tax2Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.tax3Per"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.tax3Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.tax4Per"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "money.tax4Total"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "taxable"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax1.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax1.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax1.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax1.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax2.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax2.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax2.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax2.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax3.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax3.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax3.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax3.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax4.afterValue"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax4.maxNormalPercent"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.price.tax4.percentage"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.price.tax4.value"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -86862,6 +88179,15 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.quantity.quantity.secondQty.value"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.quantity.secondQty.value"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.quantity.secondQty.value"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.quantity.quantity.secondQty.value"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.quantity.quantity.secondQty.value"
     }, {
@@ -88436,6 +89762,24 @@
       "field" : "details.specificDimensions.serialNumber"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.warrantyCode"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.serialNumber"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.warrantyCode"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.serialNumber"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.warrantyCode"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.serialNumber"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.warrantyCode"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -92251,6 +93595,51 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.theSize"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.colorName"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.sizeName"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.color"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.size"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.theSize"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.colorName"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.sizeName"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.color"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.size"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.theSize"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.colorName"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.sizeName"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.color"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.size"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.theSize"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.colorName"
     }, {
@@ -94023,6 +95412,15 @@
       "entity" : "SIPurchaseOrder",
       "field" : "details.specificDimensions.subItem"
     }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.subItem"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.subItem"
+    }, {
+      "entity" : "SIPurchaseRequest",
+      "field" : "details.specificDimensions.subItem"
+    }, {
       "entity" : "SIPurchaseReturn",
       "field" : "details.specificDimensions.subItem"
     }, {
@@ -94858,6 +96256,15 @@
       "field" : "details.quantity.measures.height"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.quantity.measures.height"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.quantity.measures.height"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.quantity.measures.height"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.quantity.measures.height"
     }, {
       "entity" : "SIPurchaseReturn",
@@ -95932,6 +97339,15 @@
       "field" : "details.specificDimensions.secondSerial"
     }, {
       "entity" : "SIPurchaseOrder",
+      "field" : "details.specificDimensions.secondSerial"
+    }, {
+      "entity" : "SIPurchaseQuotation",
+      "field" : "details.specificDimensions.secondSerial"
+    }, {
+      "entity" : "SIPurchaseQuotationRequest",
+      "field" : "details.specificDimensions.secondSerial"
+    }, {
+      "entity" : "SIPurchaseRequest",
       "field" : "details.specificDimensions.secondSerial"
     }, {
       "entity" : "SIPurchaseReturn",

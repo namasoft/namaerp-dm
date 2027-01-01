@@ -1042,6 +1042,12 @@
       "en" : "Number 5",
       "type" : "Decimal"
     }, {
+      "id" : "details.netValue",
+      "column" : "netValue",
+      "ar" : "الصافي",
+      "en" : "Net value",
+      "type" : "Decimal"
+    }, {
       "id" : "details.purposeType",
       "column" : "purposeType",
       "ar" : "الغرض",
@@ -1099,6 +1105,34 @@
       "en" : "Status",
       "type" : "Enum",
       "enum" : "RVPVReqStatus"
+    }, {
+      "id" : "details.tax1Percentage",
+      "column" : "tax1Percentage",
+      "ar" : "الضريبة الأولى",
+      "en" : "Tax1 Percentage",
+      "type" : "Decimal",
+      "feature" : "scSalesTax"
+    }, {
+      "id" : "details.tax1Value",
+      "column" : "tax1Value",
+      "ar" : "ضريبة 1 | قيمة",
+      "en" : "Tax 1 | Value",
+      "type" : "Decimal",
+      "feature" : "scSalesTax"
+    }, {
+      "id" : "details.tax2Percentage",
+      "column" : "tax2Percentage",
+      "ar" : "الضريبة الثانية",
+      "en" : "Tax2 Percentage",
+      "type" : "Decimal",
+      "feature" : "scSalesTax"
+    }, {
+      "id" : "details.tax2Value",
+      "column" : "tax2Value",
+      "ar" : "ضريبة 2 | قيمة",
+      "en" : "Tax 2 | value",
+      "type" : "Decimal",
+      "feature" : "scSalesTax"
     }, {
       "id" : "details.text1",
       "column" : "text1",

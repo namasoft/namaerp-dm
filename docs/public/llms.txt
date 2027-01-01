@@ -1762,6 +1762,9 @@ Entities are grouped below by module. Each heading carries the module slug, whic
 - [SIProformaSalesInvoice](https://dm.namasoft.com/dm-json/SIProformaSalesInvoice.json): Car Proforma Sales Invoice / فاتورة مبيعات سيارة مبدئية
 - [SIPurchaseInvoice](https://dm.namasoft.com/dm-json/SIPurchaseInvoice.json): Car Purchase Invoice / فاتورة شراء سيارة
 - [SIPurchaseOrder](https://dm.namasoft.com/dm-json/SIPurchaseOrder.json): Car Purchase Order / أمر شراء سيارة
+- [SIPurchaseQuotation](https://dm.namasoft.com/dm-json/SIPurchaseQuotation.json): Car Purchase Quotation / عرض أسعار مشتريات سيارة
+- [SIPurchaseQuotationRequest](https://dm.namasoft.com/dm-json/SIPurchaseQuotationRequest.json): Car Purchase Quotation Request / طلب عرض أسعار مشتريات سيارة
+- [SIPurchaseRequest](https://dm.namasoft.com/dm-json/SIPurchaseRequest.json): Car Purchase Request / طلب شراء سيارة
 - [SIPurchaseReturn](https://dm.namasoft.com/dm-json/SIPurchaseReturn.json): Car Purchase Return / مردود مشتريات سيارة
 - [SIReceipt](https://dm.namasoft.com/dm-json/SIReceipt.json): Car Receipt / توريد سيارة
 - [SIReceiptCancel](https://dm.namasoft.com/dm-json/SIReceiptCancel.json): Car Receipt Cancel / إلغاء توريد سيارة

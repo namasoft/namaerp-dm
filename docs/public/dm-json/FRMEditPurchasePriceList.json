@@ -664,11 +664,23 @@
       "refTo" : "Currency",
       "refPath" : "/modules/basic/Currency.html"
     }, {
+      "id" : "editPPLDetails.priceListLine.estimatedDuration",
+      "column" : "estimatedDuration",
+      "ar" : "الفترة المتوقعة",
+      "en" : "Estimated Duration",
+      "type" : "Text"
+    }, {
       "id" : "editPPLDetails.priceListLine.estimatedTime",
       "column" : "estimatedTime",
       "ar" : "الوقت المتوقع (يوم)",
       "en" : "Estimated Time (day/s)",
       "type" : "Decimal"
+    }, {
+      "id" : "editPPLDetails.priceListLine.freeTime",
+      "column" : "freeTime",
+      "ar" : "فترة السماح",
+      "en" : "Free Time",
+      "type" : "Text"
     }, {
       "id" : "editPPLDetails.priceListLine.frequency",
       "column" : "frequency",
